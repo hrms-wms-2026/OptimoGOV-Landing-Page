@@ -3,6 +3,8 @@ import { join } from 'node:path';
 
 import express, { type RequestHandler, Router } from 'express';
 
+import { setRoute } from '../middleware/request-log';
+
 export interface PageRouterOptions {
   /** Folder that holds the built browser files. */
   readonly browserDir: string;
@@ -22,6 +24,7 @@ export function createPageRouter(options: PageRouterOptions): Router {
   const router = Router({ caseSensitive: true, strict: true });
 
   router.get('/index.html', (request, response) => {
+    setRoute(response, 'redirect');
     const query = request.originalUrl.indexOf('?');
     response.redirect(301, query === -1 ? '/' : `/${request.originalUrl.slice(query)}`);
   });
@@ -31,6 +34,7 @@ export function createPageRouter(options: PageRouterOptions): Router {
     index: false,
     redirect: false,
     setHeaders: (response, path) => {
+      response.locals['route'] = 'file';
       response.setHeader('Cache-Control', HASHED_FILE.test(path) ? IMMUTABLE : REVALIDATE);
     },
   });
@@ -49,6 +53,7 @@ export function createPageRouter(options: PageRouterOptions): Router {
       return;
     }
     if (isPage(request.path)) {
+      setRoute(response, request.path);
       response.setHeader('Cache-Control', REVALIDATE);
       renderPage(request, response, next);
       return;
@@ -57,6 +62,7 @@ export function createPageRouter(options: PageRouterOptions): Router {
   });
 
   router.use((request, response, next) => {
+    setRoute(response, 'not-found');
     response.status(404).setHeader('Cache-Control', REVALIDATE);
     const page = join(browserDir, '404.html', 'index.html');
     if (existsSync(page)) {

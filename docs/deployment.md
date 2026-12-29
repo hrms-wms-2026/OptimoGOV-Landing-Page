@@ -16,11 +16,14 @@ Node app ──► central logs, metrics and alerts
 - Node 24.15 or newer in the 24 line. Static-only hosting cannot run the forms.
 - One start command: `node dist/optimo-landing/server/server.mjs`, run from the release folder.
   The build output is self-contained, so the server needs no `node_modules`.
-- Settings from `.env.example`, with SMTP values from a secret store.
+- Settings from `.env.example`, with SMTP values from a secret store. A `.env` file in the folder the
+  server starts in works too.
+- `TRUST_PROXY` set to the number of proxies in front.
+- Outgoing access to the SMTP server, normally on port 587.
 - `NODE_ENV=production` and `PUBLIC_ORIGIN` set to the public address. The proxy must pass on the
   original `Host`, because other hosts are refused when a page is rendered.
 - `GET /api/health` as the liveness check. On SIGTERM the app finishes open requests, for up to
-  10 seconds.
+  20 seconds.
 - The same build in every environment, with the previous build kept for rollback.
 
 ## Edge, cache and log policy
@@ -34,9 +37,10 @@ Node app ──► central logs, metrics and alerts
 
 - Redirect HTTP to HTTPS and use one public host name.
 - Accept traffic to the app only from the CDN or proxy.
-- Limit how often `/api/forms/*` can be called. With more than one copy, the limit must be shared.
-- Log time, request id, path, status and duration. Never log form contents, email addresses or
-  credentials.
+- The app allows 20 forms in 15 minutes from one address. Each copy counts for itself, so with more
+  than one copy the proxy must set the limit.
+- Collect the JSON lines the app writes to its output, described in [operations](operations.md). Logs
+  of the proxy must also leave out form contents, email addresses and the query of an address.
 
 ## Decisions and owners
 

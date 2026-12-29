@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 
 import { type Page, expect, test } from '@playwright/test';
 
-import { openPage } from './helpers';
+import { emailsAbout, openPage, uniqueName } from './helpers';
 
 const accepted = { json: { ok: true, requestId: 'test' } };
 
@@ -160,4 +160,24 @@ test('still downloads when the email fails, and says so', async ({ page }) => {
   failing = false;
   await page.getByRole('button', { name: 'Send my details again' }).click();
   await expect(failure).toHaveCount(0);
+});
+
+test('the report arrives as one email, with the score worked out by the server', async ({
+  page,
+}) => {
+  const council = uniqueName('Report Council');
+  await start(page, ['Courses, classes and programs']);
+  await answer(page, 'ABCD');
+  await fillReport(page);
+  await page.getByLabel('Council', { exact: true }).fill(council);
+  await Promise.all([
+    page.waitForEvent('download'),
+    page.waitForResponse('/api/forms/health-check'),
+    page.getByRole('button', { name: 'Download my report' }).click(),
+  ]);
+  const mails = await emailsAbout(council);
+  expect(mails.map(({ headers }) => headers['subject'])).toEqual([
+    `Health Check report: ${council}, score 50/100`,
+  ]);
+  expect(mails[0].text).toContain('Services:          courses\n');
 });

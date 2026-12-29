@@ -23,6 +23,9 @@ import type { FailureReason } from '../../../core/interceptors/api-error.interce
           @case ('invalid_input') {
             Sorry, {{ what() }} did not send. Please check your details and try again, or email
           }
+          @case ('mail_unconfirmed') {
+            Sorry, {{ what() }} may not have reached us. Before you send it again, please check with
+          }
           @default {
             Sorry, {{ what() }} did not send. Please try again, or email
           }

@@ -3,10 +3,13 @@ import {
   Component,
   ElementRef,
   booleanAttribute,
+  computed,
   input,
   viewChild,
 } from '@angular/core';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
+
+import { FIELD_LIMITS } from '../../../../shared/data/form-limits';
 
 /** A labelled text box, long text box or list, with its error message. */
 @Component({
@@ -32,6 +35,7 @@ export class Field {
   /** True once the visitor has tried to send the form. */
   readonly checked = input(false, { transform: booleanAttribute });
 
+  protected readonly limit = computed(() => FIELD_LIMITS[this.type()]);
   private readonly box = viewChild.required<ElementRef<HTMLElement>>('box');
 
   focus(): void {

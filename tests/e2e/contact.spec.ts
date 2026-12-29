@@ -1,7 +1,7 @@
 import { type Page, expect, test } from '@playwright/test';
 
 import { SERVICE_AREAS } from '../../src/content/solutions/service-areas';
-import { openPage } from './helpers';
+import { emailsAbout, openPage, uniqueName } from './helpers';
 
 const accepted = { json: { ok: true, requestId: 'test' } };
 
@@ -168,6 +168,7 @@ test('an enquiry is sent and thanked by first name', async ({ page }) => {
 
 for (const [name, status, code, message] of [
   ['the mail service is down', 503, 'mail_unavailable', 'that did not send. Please try again'],
+  ['nobody knows if it was sent', 503, 'mail_unconfirmed', 'may not have reached us'],
   ['the server refuses the details', 400, 'invalid_input', 'Please check your details'],
   ['there were too many attempts', 429, 'throttled', 'too many attempts'],
 ] as const) {
@@ -200,4 +201,35 @@ test('a lost connection is not reported as sent', async ({ page }) => {
   await fillDemo(page);
   await page.getByRole('button', { name: 'Request my demo' }).click();
   await expect(page.getByRole('alert')).toContainText('did not send');
+});
+
+test('both forms arrive as one email each', async ({ page }) => {
+  const council = uniqueName('Demo Council');
+  await openPage(page, '/contact.html?solution=events&utm_source=news');
+  await fillDemo(page);
+  await page.locator('#dOrg').fill(council);
+  await page.locator('#dNotes').fill('Line one\nLine two');
+  await page.getByRole('button', { name: 'Request my demo' }).dblclick();
+  await expect(page.getByRole('heading', { name: 'Thank you, Sam.' })).toBeVisible();
+
+  await openPage(page, '/contact.html?topic=tender');
+  await page.getByLabel('Your name').fill('Sam Lee');
+  await page.locator('#eEmail').fill('sam@example.gov.au');
+  await page.locator('#eOrg').fill(council);
+  await page.getByLabel('Your message').fill('Hello');
+  await page.getByRole('button', { name: 'Send message' }).click();
+  await expect(page.getByRole('heading', { name: 'Thank you, Sam.' })).toBeVisible();
+
+  const mails = await emailsAbout(council);
+  expect(mails.map(({ headers }) => headers['subject'])).toEqual([
+    `Demo request: ${council}, Australia`,
+    `Enquiry (Tender or RFP): ${council}`,
+  ]);
+  expect(mails[0]).toMatchObject({
+    to: ['enquiry@optimogov.com'],
+    headers: { 'reply-to': 'sam@example.gov.au' },
+  });
+  expect(mails[0].text).toContain('Wants to see:      Event Management\n');
+  expect(mails[0].text).toContain('Notes:             Line one\nLine two\n');
+  expect(mails[0].text).toContain('Campaign:          news /');
 });

@@ -39,7 +39,7 @@ for (const [index, page] of ROUTED_PAGES.entries()) {
   expect(/content="noindex"/.test(html) !== page.indexable, `${page.path}: wrong robots tag`);
 }
 
-const SERVER_ONLY = ['SMTP_', 'MAIL_TO', 'FORMS_MODE', 'node:crypto', 'x-powered-by'];
+const SERVER_ONLY = ['SMTP_', 'nodemailer', 'MAIL_TO', 'FORMS_MODE', 'node:crypto', 'x-powered-by'];
 for (const file of built.filter((name) => name.endsWith('.js'))) {
   const code = readFileSync(join(browser, file), 'utf8');
   for (const marker of SERVER_ONLY) {

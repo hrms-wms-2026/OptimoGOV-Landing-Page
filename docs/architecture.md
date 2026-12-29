@@ -5,7 +5,7 @@ One Node process serves everything from one address.
 ```text
 Browser ── GET /page.html ──► Express ──► prerendered Angular HTML
         ── GET /assets/… ───► Express ──► files in dist/optimo-landing/browser
-        ── /api/… ──────────► Express ──► health and form routes ──► FormDelivery (SMTP in Phase 5)
+        ── /api/… ──────────► Express ──► health and form routes ──► SMTP
 ```
 
 ## Layers
@@ -57,12 +57,29 @@ The browser and the server share the request types in `src/shared/types`, the ch
    request go at a time. A thank-you appears only after the server has accepted the form.
 3. When sending fails, everything typed stays in place.
 
-The server accepts JSON up to 32 KB and hands it to a `FormDelivery`. Until SMTP is connected in
-Phase 5, that answers 503. `FORMS_MODE=mock` accepts forms without sending them and is refused in
-production. Field validation on the server, rate limits and email are Phase 5.
+On the server a form passes these steps, in `src/server`:
+
+1. `middleware/same-site`: only forms from our own pages. Another website gets 403.
+2. `middleware/rate-limit`: 20 forms in 15 minutes from one address, then 429.
+3. JSON up to 32 KB, then `validators/forms.validator` checks every field with Zod. Unknown fields,
+   line breaks in one-line fields and answers that do not match the chosen services are refused with
+   400 and a message for each field.
+4. `services/forms.service` fills one of the three templates in `mail/templates`.
+5. `mail/email.service` sends it once, to the address in the settings. A visitor can only set the reply
+   address. Success is reported only after the mail server has accepted the email.
+
+Email switches itself on when the SMTP settings are filled in. Until then forms answer 503. See
+[operations](operations.md) for the outcomes and the logs.
 
 `LeadSourceService` keeps the first page, the referrer without its query and three UTM values in
 session storage, and sends them only with a form.
+
+## Security headers
+
+`middleware/security-headers.ts` sets them for every answer. The content policy allows our own files
+and the exact small scripts Angular puts in the built pages, whose hashes are read at start-up. Google
+is allowed only when `analyticsId` is set. `ng serve` runs without these headers, because its live
+reload needs scripts the policy forbids.
 
 ## Health Check
 

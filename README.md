@@ -3,9 +3,9 @@
 The public OptimoGov website: Angular pages prerendered to HTML, and an Express server that
 delivers them and handles the forms, as one app on one address.
 
-**Status: Phase 4, all 59 pages.** Contact and the Health Check work in the browser, including the PDF
-report. The server does not email forms yet, so it answers 503 and the page says that nothing was
-sent. Email comes in Phase 5. See the [page inventory](docs/page-inventory.md).
+**Status: Phase 5, all 59 pages and the email server.** The contact forms and the Health Check report
+are emailed as soon as the SMTP settings are filled in. Until then the server answers 503, and the page
+says that nothing was sent. See the [page inventory](docs/page-inventory.md).
 
 ## Set up
 
@@ -19,18 +19,20 @@ npm run build             # checks the pages, writes the sitemap, builds and che
 npm run serve             # the production build, http://localhost:3000
 ```
 
-No settings are needed for local work. `.env.example` lists the ones the server reads.
+No settings are needed for local work. `.env.example` lists the ones the server reads. To send real
+emails, copy it to `.env`, fill in the SMTP lines and run `npm run serve`, see
+[operations](docs/operations.md#connect-email).
 
 ## Checks
 
-| Command                    | What it does                                                                                                   |
-| -------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| `npm run format:check`     | Formatting                                                                                                     |
-| `npm run lint`             | ESLint, including the layer boundaries                                                                         |
-| `npm run typecheck`        | Types, including templates, scripts and tests                                                                  |
-| `npm test`                 | Angular unit tests                                                                                             |
-| `npm run test:integration` | Express server, settings and lint boundary tests                                                               |
-| `npm run test:e2e`         | Playwright against the production build, so build first. The first time, run `npx playwright install chromium` |
+| Command                    | What it does                                                                                                                          |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run format:check`     | Formatting                                                                                                                            |
+| `npm run lint`             | ESLint, including the layer boundaries                                                                                                |
+| `npm run typecheck`        | Types, including templates, scripts and tests                                                                                         |
+| `npm test`                 | Angular unit tests                                                                                                                    |
+| `npm run test:integration` | Express server, email, settings and lint boundary tests                                                                               |
+| `npm run test:e2e`         | Playwright against the production build and a test mail server, so build first. The first time, run `npx playwright install chromium` |
 
 CI runs all of them on every push.
 
