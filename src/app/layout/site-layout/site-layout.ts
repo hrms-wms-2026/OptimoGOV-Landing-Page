@@ -1,8 +1,9 @@
 import { ViewportScroller } from '@angular/common';
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, afterNextRender, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
 import { AnalyticsService } from '../../core/services/analytics.service';
+import { LeadSourceService } from '../../core/services/lead-source.service';
 import { CookieBanner } from '../../shared/ui/cookie-banner/cookie-banner';
 import { Footer } from '../footer/footer';
 import { Header } from '../header/header';
@@ -19,6 +20,8 @@ export class SiteLayout {
   constructor() {
     // Starts listening for consent. It loads nothing by itself.
     inject(AnalyticsService);
+    const leadSource = inject(LeadSourceService);
+    afterNextRender(() => leadSource.remember());
     // Keeps linked sections clear of the fixed header.
     inject(ViewportScroller).setOffset([0, 90]);
   }

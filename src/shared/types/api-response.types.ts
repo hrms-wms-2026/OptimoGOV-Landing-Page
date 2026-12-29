@@ -1,4 +1,4 @@
-/** Answers every /api/forms/* route gives. Draft contract, final in Phase 5. */
+/** Answers every /api/forms/* route gives. */
 export type ApiErrorCode =
   | 'invalid_input' // 400
   | 'not_found' // 404

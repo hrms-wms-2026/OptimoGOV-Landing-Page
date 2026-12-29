@@ -49,10 +49,27 @@ The parts every page shares are listed in the [comparison checklist](comparison-
 
 ## Forms
 
-The types in `src/shared/types` are drafts of the three form requests. The routes accept JSON up to
-32 KB and hand it to a `FormDelivery`. Until SMTP is connected in Phase 5, that answers 503, so a
-visitor is never told that a lost message was sent. `FORMS_MODE=mock` accepts forms without sending
-them and is refused in production. Field validation, rate limits and email are Phase 5.
+The browser and the server share the request types in `src/shared/types`, the choices in
+`src/shared/data` and the Health Check scoring in `src/shared/utils`.
+
+1. A form checks its fields, then its API service adds where the visitor came from and posts JSON.
+2. `apiErrorInterceptor` turns every failure into one of a few reasons, and `Submission` lets only one
+   request go at a time. A thank-you appears only after the server has accepted the form.
+3. When sending fails, everything typed stays in place.
+
+The server accepts JSON up to 32 KB and hands it to a `FormDelivery`. Until SMTP is connected in
+Phase 5, that answers 503. `FORMS_MODE=mock` accepts forms without sending them and is refused in
+production. Field validation on the server, rate limits and email are Phase 5.
+
+`LeadSourceService` keeps the first page, the referrer without its query and three UTM values in
+session storage, and sends them only with a form.
+
+## Health Check
+
+Questions, services and score bands are data in `src/shared/data/health-check-questions.ts`. The score is
+never sent: the server works it out again from the answers. `HealthCheckStore` holds one visitor's
+progress and forgets it when they leave. The PDF is made in the browser, and its library is fetched
+only when a visitor downloads the report. The download does not depend on the email.
 
 ## Regions
 

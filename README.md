@@ -3,9 +3,9 @@
 The public OptimoGov website: Angular pages prerendered to HTML, and an Express server that
 delivers them and handles the forms, as one app on one address.
 
-**Status: Phase 3, all content pages.** 57 of the 59 pages are finished. Contact and Health Check
-come in Phase 4 and answer 404 until then. `npm run check:pages -- --release` fails until every page
-is built. See the [page inventory](docs/page-inventory.md).
+**Status: Phase 4, all 59 pages.** Contact and the Health Check work in the browser, including the PDF
+report. The server does not email forms yet, so it answers 503 and the page says that nothing was
+sent. Email comes in Phase 5. See the [page inventory](docs/page-inventory.md).
 
 ## Set up
 

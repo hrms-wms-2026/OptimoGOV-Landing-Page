@@ -7,7 +7,7 @@ export type HealthCheckServiceId =
 export type AnswerIndex = 0 | 1 | 2 | 3;
 
 /**
- * POST /api/forms/health-check. Draft contract, final in Phase 4.
+ * POST /api/forms/health-check. The comments give the field names in the handover email template.
  * It carries answers only. The server works out the score, band and quick wins itself.
  */
 export interface HealthCheckRequest {

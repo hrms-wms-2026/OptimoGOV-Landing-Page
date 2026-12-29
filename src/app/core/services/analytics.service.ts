@@ -29,6 +29,17 @@ export class AnalyticsService {
     });
   }
 
+  /** Counts an event. Never pass anything a visitor typed. Does nothing without consent. */
+  track(event: string, details: Readonly<Record<string, string | number>> = {}): void {
+    if (this.loaded && this.consent.analyticsAllowed()) {
+      (this.document.defaultView as (Window & AnalyticsWindow) | null)?.gtag?.(
+        'event',
+        event,
+        details,
+      );
+    }
+  }
+
   private load(): void {
     const view = this.document.defaultView as (Window & AnalyticsWindow) | null;
     if (this.loaded || !view) {

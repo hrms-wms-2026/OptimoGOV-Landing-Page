@@ -1,0 +1,84 @@
+<form novalidate [formGroup]="form" (ngSubmit)="submit()">
+  <div class="field-row">
+    <app-field
+      name="dFirst"
+      label="First name"
+      [control]="form.controls.firstName"
+      [checked]="checked()"
+      autocomplete="given-name"
+    />
+    <app-field
+      name="dLast"
+      label="Last name"
+      [control]="form.controls.lastName"
+      [checked]="checked()"
+      autocomplete="family-name"
+    />
+  </div>
+  <div class="field-row">
+    <app-field
+      name="dEmail"
+      label="Work email"
+      [control]="form.controls.email"
+      [checked]="checked()"
+      type="email"
+      autocomplete="email"
+      error="Please enter a valid email address."
+    />
+    <app-field
+      name="dPhone"
+      label="Phone"
+      [control]="form.controls.phone"
+      [checked]="checked()"
+      type="tel"
+      autocomplete="tel"
+      optional="(optional)"
+    />
+  </div>
+  <div class="field-row">
+    <app-field
+      name="dOrg"
+      label="Council or organisation"
+      [control]="form.controls.organisation"
+      [checked]="checked()"
+      autocomplete="organization"
+    />
+    <app-field
+      name="dRole"
+      label="Job title"
+      [control]="form.controls.jobTitle"
+      [checked]="checked()"
+      autocomplete="organization-title"
+      optional="(optional)"
+    />
+  </div>
+  <div class="field-row">
+    <app-field
+      name="dRegion"
+      label="Region"
+      [control]="form.controls.region"
+      [checked]="checked()"
+      [options]="countries"
+    />
+  </div>
+  <fieldset>
+    <legend>What would you like to see? <em>(optional)</em></legend>
+    <div>
+      @for (area of areas; track area) {
+        <button type="button" [attr.aria-pressed]="chosen().includes(area)" (click)="toggle(area)">
+          <svg appIcon="check"></svg>{{ area }}
+        </button>
+      }
+    </div>
+  </fieldset>
+  <app-field
+    name="dNotes"
+    label="Anything we should know?"
+    [control]="form.controls.notes"
+    [checked]="checked()"
+    type="long"
+    optional="(optional)"
+    placeholder="Systems you use today, timelines, number of venues"
+  />
+  <app-submit-row label="Request my demo" [submission]="submission" />
+</form>

@@ -1,3 +1,4 @@
+import { provideHttpClient, withInterceptors } from '@angular/common/http';
 import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { provideClientHydration, withEventReplay } from '@angular/platform-browser';
 import {
@@ -9,6 +10,7 @@ import {
 } from '@angular/router';
 
 import { routes } from './app.routes';
+import { apiErrorInterceptor } from './core/interceptors/api-error.interceptor';
 import { PageMetadataStrategy } from './core/services/page-metadata.strategy';
 
 export const appConfig: ApplicationConfig = {
@@ -21,6 +23,7 @@ export const appConfig: ApplicationConfig = {
       // Lets a second click on the same menu or logo link scroll there again.
       withRouterConfig({ onSameUrlNavigation: 'reload' }),
     ),
+    provideHttpClient(withInterceptors([apiErrorInterceptor])),
     provideClientHydration(withEventReplay()),
     { provide: TitleStrategy, useExisting: PageMetadataStrategy },
   ],

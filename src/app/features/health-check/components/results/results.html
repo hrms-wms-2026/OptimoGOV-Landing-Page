@@ -1,0 +1,73 @@
+<h2 class="visually-hidden">Your Booking Health Check results</h2>
+<div class="summary">
+  <div class="ring" role="img" [attr.aria-label]="'Score ' + result().score + ' out of 100'">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="52" />
+      <circle
+        class="filled"
+        cx="60"
+        cy="60"
+        r="52"
+        [style.stroke-dasharray]="ring"
+        [style.stroke-dashoffset]="gap()"
+      />
+    </svg>
+    <div>
+      <b>{{ score() }}</b><span>out of 100</span>
+    </div>
+  </div>
+  <div class="verdict">
+    <span>{{ result().band.name }}</span>
+    <h3 #heading tabindex="-1">{{ result().band.title }}</h3>
+    <p>{{ result().band.message }}</p>
+    <small>{{ store.council() }} · {{ today }}</small>
+  </div>
+</div>
+
+<div class="cards">
+  <div>
+    <h4>Your three areas</h4>
+    @for (category of result().categories; track category.id) {
+      <div class="category">
+        <span>{{ category.name }}</span><b>{{ category.score }}%</b>
+        <i><span [style.width.%]="category.score"></span></i>
+      </div>
+    }
+  </div>
+  <div>
+    <h4>Your three quick wins</h4>
+    <ol>
+      @for (win of quickWins(); track win.title) {
+        <li>
+          <b>{{ win.title }}</b><span>{{ win.text }}</span>
+        </li>
+      }
+    </ol>
+  </div>
+  <div>
+    <h4>What's working well</h4>
+    <ul>
+      @for (strength of strengths(); track strength) {
+        <li>{{ strength }}</li>
+      }
+    </ul>
+  </div>
+  <div>
+    <h4>How councils compare</h4>
+    @for (peer of peers(); track peer.value) {
+      <div class="peer">
+        <b>{{ peer.value }}</b><span>{{ peer.text }}</span
+        ><small>{{ peer.source }}</small>
+      </div>
+    }
+  </div>
+</div>
+
+<app-report-form [result]="result()" [date]="today" />
+
+<div class="next">
+  <a class="btn btn-primary" routerLink="/contact.html" [queryParams]="{ source: 'health-check' }"
+    >Book a demo</a
+  >
+  <button type="button" class="btn btn-outline" (click)="store.restart()">Start again</button>
+</div>

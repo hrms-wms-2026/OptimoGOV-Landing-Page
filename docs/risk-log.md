@@ -14,6 +14,7 @@ The site is being built as supplied. These need an answer from the content owner
 | C6  | No favicon was supplied. Can we have one?                                                                                                                                                                  | Phase 2   |
 | C7  | The home page has region wording that the other pages do not ("hire conditions" becomes "rental conditions"). It is now used on every page, because the others would say "rent conditions". Is that right? | P6.07     |
 | C8  | The US and Canada have no phone number. Is that intended?                                                                                                                                                  | P2.04     |
+| C9  | The approved design notes the first page, referrer and campaign of a visit in session storage before the cookie question is answered. They are only sent with a form. Is that covered by the privacy page? | P6.07     |
 
 ## Risks
 
