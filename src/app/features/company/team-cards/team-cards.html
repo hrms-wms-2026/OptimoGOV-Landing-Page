@@ -1,0 +1,30 @@
+@for (person of team; track person.name) {
+  <article>
+    <div class="portrait"><img [src]="person.photo" [alt]="person.name" loading="lazy" /></div>
+    <div class="person">
+      <h3>{{ person.name }}</h3>
+      <p class="role">{{ person.role }}</p>
+      @if (person.experience) {
+        <p class="experience">
+          <b>{{ person.experience }}</b> years’ experience
+        </p>
+      }
+    </div>
+    <p class="bio">{{ person.bio }}</p>
+    <div class="skills">
+      <small>Expertise</small>
+      <ul>
+        @for (skill of person.skills; track skill) {
+          <li>{{ skill }}</li>
+        }
+      </ul>
+    </div>
+    <a
+      [href]="'https://www.linkedin.com/in/' + person.linkedin + '/'"
+      target="_blank"
+      rel="noopener noreferrer"
+      [attr.aria-label]="person.name + ' on LinkedIn (opens in a new tab)'"
+      ><svg appIcon="linkedin"></svg>LinkedIn profile</a
+    >
+  </article>
+}

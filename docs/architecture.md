@@ -35,6 +35,10 @@ sitemap and the inventory all come from it. `npm run check:pages` compares it wi
 A page marked `planned` has no route and answers 404. When it is marked `foundation` or
 `migrated`, a missing component is a type error.
 
+48 of the pages use one layout, `src/app/shared/content-page`. Their text lives in `src/content` and is
+loaded only for the page being read, so adding such a page means adding its content, not a component.
+The parts every page shares are listed in the [comparison checklist](comparison-checklist.md).
+
 ## Requests
 
 1. `/api/*`: never cached, JSON only. An unknown address is a JSON 404.

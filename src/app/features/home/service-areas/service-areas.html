@@ -45,47 +45,4 @@
   </div>
 </section>
 
-<app-drawer labelledBy="service-area-title">
-  @let area = selected();
-  <div class="details">
-    <img [src]="area.image" alt="" loading="lazy" />
-    <h3 id="service-area-title">{{ area.name }}</h3>
-    <small>{{ area.tagline }}</small>
-    <p class="intro">{{ area.intro }}</p>
-    <ul>
-      @for (solution of area.solutions; track solution.name) {
-        <li>
-          @if (solution.path) {
-            <a [routerLink]="solution.path">
-              <span
-                >{{ solution.name }}
-                @if (solution.description) {
-                  <span class="description">{{ solution.description }}</span>
-                }
-              </span>
-              <svg appIcon="arrow-right"></svg>
-            </a>
-          } @else {
-            <div class="plain">
-              {{ solution.name }}
-              @if (solution.description) {
-                <span class="description">{{ solution.description }}</span>
-              }
-            </div>
-          }
-        </li>
-      }
-    </ul>
-    <p class="note">
-      Choose one solution or several, and add more from any service area when you are ready.
-    </p>
-    <div class="actions">
-      <a class="btn btn-primary" [routerLink]="area.path"
-        >Explore more {{ area.name }} <svg appIcon="arrow-right"></svg
-      ></a>
-      <a class="btn btn-outline" routerLink="/contact.html" [queryParams]="{ solution: area.id }"
-        >Book a demo</a
-      >
-    </div>
-  </div>
-</app-drawer>
+<app-detail-panel [detail]="detail()" />

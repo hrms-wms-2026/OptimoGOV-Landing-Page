@@ -1,0 +1,15 @@
+@for (item of items(); track item.title) {
+  <div [class.marked]="item.colour">
+    <b>
+      @if (item.colour) {
+        <i [style.background]="item.colour"></i>
+      }
+      @if (item.href; as href) {
+        <a [routerLink]="href | url">{{ item.title }}</a>
+      } @else {
+        {{ item.title }}
+      }
+    </b>
+    <span>{{ item.text }}</span>
+  </div>
+}

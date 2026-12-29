@@ -1,0 +1,14 @@
+<div class="badges" appRevealOnScroll>
+  @for (item of certifications; track item.name) {
+    <div>
+      <img
+        [src]="'/assets/images/awards/' + item.image + '.png'"
+        [alt]="item.name + ' logo'"
+        loading="lazy"
+      />
+      <b>{{ item.name }}</b>
+      <small>{{ item.status }}</small>
+    </div>
+  }
+</div>
+<p appRevealOnScroll>Hosted on Microsoft Azure</p>

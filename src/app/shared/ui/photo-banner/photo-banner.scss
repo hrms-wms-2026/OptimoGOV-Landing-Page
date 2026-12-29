@@ -1,0 +1,42 @@
+:host {
+  position: relative;
+  display: block;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.photo {
+  aspect-ratio: var(--photo-ratio, 16 / 7);
+  overflow: hidden;
+  background: var(--color-surface);
+  border-radius: var(--photo-radius, 36px);
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: var(--photo-focus, 50% 50%);
+    animation: settle 1.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+}
+
+.bar {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--bar-columns, repeat(3, 1fr));
+  width: var(--bar-width);
+  margin: var(--bar-top, -64px) auto 0;
+  text-align: left;
+  background: var(--color-white);
+  border-radius: 26px;
+  box-shadow:
+    0 30px 60px -34px rgb(27 35 45 / 45%),
+    0 0 0 1px #eeefec;
+}
+
+@keyframes settle {
+  from {
+    transform: scale(1.07);
+  }
+}

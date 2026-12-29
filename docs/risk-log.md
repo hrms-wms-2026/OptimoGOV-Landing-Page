@@ -17,15 +17,15 @@ The site is being built as supplied. These need an answer from the content owner
 
 ## Risks
 
-| #   | Risk                                                                                                                    | Handling                                                                  |
-| --- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| R1  | The repository is public, and holds client logos, photos and the brochure.                                              | Owner to confirm, or make it private. No credentials are committed.       |
-| R2  | Licences are recorded for nine photos only. The rest have no licence on file.                                           | Company to confirm its rights before launch.                              |
-| R3  | The source styles override each other from page to page, so one page can look right while another drifts.               | Compare every page at three widths before it is marked `migrated`.        |
-| R4  | The approved design links to `resources.html#video` 118 times, and a script turns that link into a video window.        | The video window is built. Resources opens it from that address in P3.07. |
-| R5  | `<base href="/">` makes a plain `#section` link leave the page.                                                         | Use router fragments. The skip link has its own handling and a test.      |
-| R6  | Forms cannot send until SMTP is approved.                                                                               | They answer 503. Request access early, see [deployment](deployment.md).   |
-| R7  | With no database or queue, a lead can be lost if mail fails.                                                            | Business decision, see [deployment](deployment.md).                       |
-| R8  | The media files are large.                                                                                              | Load the video only when asked for (P2.06).                               |
-| R10 | On phones and tablets, footer links are 34 pixels tall. The design meant them to be 44, but a later style cancels that. | Kept as approved. Review in P6.04.                                        |
-| R9  | Hosting, monitoring and recovery decisions are open.                                                                    | Tracked in [deployment](deployment.md). They block going live only.       |
+| #   | Risk                                                                                                                    | Handling                                                                        |
+| --- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| R1  | The repository is public, and holds client logos, photos and the brochure.                                              | Owner to confirm, or make it private. No credentials are committed.             |
+| R2  | Licences are recorded for nine photos only. The rest have no licence on file.                                           | Company to confirm its rights before launch.                                    |
+| R3  | The source styles override each other from page to page, so one page can look right while another drifts.               | Compare every page at three widths before it is marked `migrated`.              |
+| R4  | The approved design links to `resources.html#video` 118 times, and a script turns that link into a video window.        | Done. Resources opens the video window from that address, and a test covers it. |
+| R5  | `<base href="/">` makes a plain `#section` link leave the page.                                                         | Use router fragments. The skip link has its own handling and a test.            |
+| R6  | Forms cannot send until SMTP is approved.                                                                               | They answer 503. Request access early, see [deployment](deployment.md).         |
+| R7  | With no database or queue, a lead can be lost if mail fails.                                                            | Business decision, see [deployment](deployment.md).                             |
+| R8  | The media files are large.                                                                                              | Load the video only when asked for (P2.06).                                     |
+| R10 | On phones and tablets, footer links are 34 pixels tall. The design meant them to be 44, but a later style cancels that. | Kept as approved. Review in P6.04.                                              |
+| R9  | Hosting, monitoring and recovery decisions are open.                                                                    | Tracked in [deployment](deployment.md). They block going live only.             |

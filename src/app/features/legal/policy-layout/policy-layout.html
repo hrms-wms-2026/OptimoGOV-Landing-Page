@@ -1,0 +1,41 @@
+<section class="policy">
+  <div class="layout">
+    <nav class="policies reveal" aria-label="Policies">
+      <small>Policies</small>
+      <a routerLink="/privacy.html" routerLinkActive ariaCurrentWhenActive="page">Privacy</a>
+      <a routerLink="/accessibility.html" routerLinkActive ariaCurrentWhenActive="page"
+        >Accessibility</a
+      >
+      <a routerLink="/security.html" routerLinkActive ariaCurrentWhenActive="page">Trust Centre</a>
+    </nav>
+
+    <div class="content">
+      <h1 class="reveal">
+        <span class="heading-muted">{{ opening() }}</span>&ngsp;{{ title() }}
+      </h1>
+      <p class="lead reveal" style="--reveal-delay: 0.1s">{{ lead() }}</p>
+
+      <ol class="commitments reveal" style="--reveal-delay: 0.15s">
+        @for (item of items(); track item.title) {
+          <li>
+            <div>
+              <b>{{ item.title }}</b>
+              <span>{{ item.text }}</span>
+            </div>
+          </li>
+        }
+      </ol>
+
+      <div class="help reveal" style="--reveal-delay: 0.2s">
+        <span class="help-icon"><svg appIcon="mail"></svg></span>
+        <div>
+          <b>{{ help().title }}</b>
+          <small>{{ help().text }}</small>
+        </div>
+        <a class="btn btn-primary" [href]="'mailto:' + email">{{ email }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-cta-panel />

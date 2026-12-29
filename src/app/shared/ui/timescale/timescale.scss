@@ -1,0 +1,119 @@
+:host {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+  padding: clamp(28px, 4vw, 48px);
+  margin-top: clamp(36px, 5vw, 56px);
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+  border-radius: 28px;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.total {
+  b {
+    display: block;
+    font-size: clamp(56px, 7vw, 96px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -0.05em;
+  }
+
+  span {
+    display: block;
+    margin-top: 10px;
+    color: var(--color-muted);
+  }
+}
+
+.bar {
+  margin: 18px 0 22px;
+}
+
+.label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14.5px;
+
+  span {
+    color: var(--color-muted);
+  }
+
+  strong {
+    font-weight: 600;
+  }
+}
+
+.track {
+  height: 14px;
+  overflow: hidden;
+  background: #f1f2ef;
+  border-radius: 99px;
+
+  div {
+    height: 100%;
+    background: #c9ced4;
+    border-radius: 99px;
+  }
+}
+
+.ours .track div {
+  background: var(--color-yellow);
+}
+
+small {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+// Beside text: the total on one line, with the bars underneath.
+:host(.compact) {
+  display: block;
+  padding: clamp(24px, 3vw, 36px);
+  margin-top: 0;
+  border: 0;
+  border-radius: 26px;
+  box-shadow: 0 0 0 1px var(--color-line-warm);
+
+  .total {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+    margin-bottom: 49px;
+
+    @media (max-width: 700px) {
+      flex-direction: column;
+      gap: 6px;
+      align-items: flex-start;
+    }
+
+    b {
+      font-size: clamp(52px, 6vw, 76px);
+      line-height: 0.9;
+    }
+
+    span {
+      max-width: 12em;
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.35;
+    }
+  }
+
+  .bar {
+    margin: 23px 0 0;
+  }
+
+  small {
+    margin-top: 27px;
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+}

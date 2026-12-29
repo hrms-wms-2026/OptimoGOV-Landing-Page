@@ -1,0 +1,39 @@
+<section class="intro">
+  <h1 class="reveal"><span class="heading-muted">Stories, videos</span> and guides.</h1>
+  <p class="lead reveal" style="--reveal-delay: 0.1s">
+    See how councils run on OptimoGov, then take the details with you. Read council stories, watch
+    the platform overview, download guides for your evaluation panel and check how easy it is for
+    your community to book with you.
+  </p>
+  <app-photo-banner
+    class="reveal"
+    style="--reveal-delay: 0.2s"
+    src="/assets/images/photos/a-community-festival-in-a-local-park.webp"
+    alt="A community festival in a local park"
+  >
+    <a class="resource" routerLink="/resources.html" fragment="stories">
+      <span class="icon-square"><svg appIcon="book"></svg></span>
+      <span
+        ><b>Council stories</b><small>{{ storyCount }} published results</small></span
+      >
+      <svg appIcon="arrow-right"></svg>
+    </a>
+    <button type="button" class="resource" aria-haspopup="dialog" (click)="video.open()">
+      <span class="icon-square"><svg appIcon="video"></svg></span>
+      <span><b>Platform overview</b><small>Video, about two minutes</small></span>
+      <svg appIcon="arrow-right"></svg>
+    </button>
+    <a class="resource" routerLink="/resources.html" fragment="brochure">
+      <span class="icon-square"><svg appIcon="file"></svg></span>
+      <span><b>Platform brochure</b><small>PDF, 10 pages</small></span>
+      <svg appIcon="arrow-right"></svg>
+    </a>
+  </app-photo-banner>
+</section>
+
+<app-health-check-banner />
+
+<app-council-stories />
+<app-brochure />
+<app-cta-panel />
+<app-video-modal #video fragment="video" />

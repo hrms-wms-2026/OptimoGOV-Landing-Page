@@ -67,6 +67,52 @@ const shapes = {
   waste: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5',
   cemetery: 'M6 21V10a6 6 0 0 1 12 0v11M3 21h18M12 8v6M9.5 10.5h5',
   appts: box(4, 5, 16, 15, 2) + 'M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4',
+  plus: 'M12 5v14M5 12h14',
+  tick: 'm5 12.5 4.5 4.5L19 7.5',
+  target: circle(12, 12, 8) + circle(12, 12, 3),
+  linkedin: 'M6.5 9.5v8M6.5 6.5v.01M10.5 17.5v-4.6c0-1.8 1.1-3 2.7-3s2.3 1.1 2.3 3v4.6M10.5 9.5v8',
+  guide: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5',
+  flag: 'M5 21V4M5 4h11l-2 4 2 4H5',
+  path: circle(6, 18, 2) + circle(18, 6, 2) + 'M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6',
+  calendar: box(4, 5, 16, 16, 2) + 'M8 3v4M16 3v4M4 10h16',
+  settings:
+    circle(12, 12, 3) +
+    'M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1',
+  transfer: 'M4 7h13l-3-3M20 17H7l3 3',
+  link: 'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1',
+  training: 'm2 9 10-5 10 5-10 5zM6 11v5c2 2 10 2 12 0v-5',
+  launch: 'M5 19c3-1 5-3 6-6l3 3c-3 1-5 3-6 6zM14 16l6-6a5 5 0 0 0-6-6l-6 6',
+  finance: box(3, 6, 18, 12, 2) + 'M3 10h18M7 15h3',
+  card: box(2.5, 5, 19, 14, 2) + 'M2.5 9.5h19M6 15h4',
+  people:
+    circle(9, 8, 3.2) +
+    'M3 20c.8-3.3 3.2-5 6-5s5.2 1.7 6 5M16 5.5a3 3 0 0 1 0 5.5M18 15c1.6.6 2.7 2.2 3 5',
+  lock: box(5, 11, 14, 10, 2) + 'M8 11V8a4 4 0 0 1 8 0v3',
+  windows: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',
+  database:
+    'M5 6a7 3 0 1 1 14 0a7 3 0 1 1-14 0zM5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6',
+  gauge: 'M4 18a8 8 0 1 1 16 0M12 18l4-6' + circle(12, 18, 1.2),
+  accessibility: circle(12, 4.5, 1.8) + 'M5 8.5c2.3.7 4.6 1 7 1s4.7-.3 7-1M12 9.5V14M9 21l3-7 3 7',
+  upgrade: 'M12 19V5M6 11l6-6 6 6',
+  layers: 'm12 3 9 5-9 5-9-5zM3 13l9 5 9-5',
+  code: 'm8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14',
+  wrench: 'M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.6-.6-2.5z',
+  rosette: circle(12, 9, 6) + 'm9 14-1.5 7L12 19l4.5 2L15 14',
+  book: 'M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5',
+  file: 'M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4',
+  // The eight platform capabilities.
+  diary: box(4, 5, 16, 15, 2) + 'M4 10h16M8 3v4M16 3v4M8 14h3M8 17h6',
+  portal: box(3, 4, 18, 14, 2) + 'M3 8h18M8 21h8M12 18v3',
+  customers:
+    circle(9, 8, 3.5) +
+    'M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.6.8 2.6 2.6 3 5.2',
+  resources:
+    'M14.5 6.5a4 4 0 0 0-5.3 5.3L4 17l3 3 5.2-5.2a4 4 0 0 0 5.3-5.3l-2.4 2.4-2.6-.4-.4-2.6z',
+  payments: box(3, 6, 18, 13, 2) + 'M3 10h18M7 15h4',
+  connector: 'M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0zM12 16v5',
+  api: 'm8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14',
+  sparkle:
+    'M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4zM18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z',
 } as const satisfies Record<string, string | readonly IconShape[]>;
 
 export type IconName = keyof typeof shapes;

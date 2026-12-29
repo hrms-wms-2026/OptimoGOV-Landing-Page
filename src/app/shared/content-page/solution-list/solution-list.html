@@ -1,0 +1,27 @@
+@for (item of items(); track item.id; let index = $index) {
+  <article [id]="item.id" appRevealOnScroll>
+    <div class="photo"><img [src]="item.image" alt="" loading="lazy" /></div>
+    <div>
+      <span class="number">{{ index + 1 | number: '2.0' }}</span>
+      <h3>
+        <a [routerLink]="item.href | url">{{ item.name }}</a>
+      </h3>
+      <p>{{ item.text }}</p>
+      @if (item.points) {
+        <ul class="tick-list">
+          @for (point of item.points; track point) {
+            <li>{{ point }}</li>
+          }
+        </ul>
+      }
+      <div class="actions">
+        <a class="btn btn-primary" [routerLink]="item.href | url"
+          >{{ item.action }} <svg appIcon="arrow-right"></svg
+        ></a>
+        <a class="text-link" [routerLink]="demo() | url"
+          >Book a demo <svg appIcon="arrow-right"></svg
+        ></a>
+      </div>
+    </div>
+  </article>
+}

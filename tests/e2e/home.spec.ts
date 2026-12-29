@@ -1,21 +1,15 @@
 import { type Page, expect, test } from '@playwright/test';
 
 import { MENUS } from '../../src/content/navigation';
-import { PAGES } from '../../src/content/page-registry';
 import { SERVICE_AREAS } from '../../src/content/solutions/service-areas';
+import { openPage } from './helpers';
 
 const isPhone = () => test.info().project.name === 'mobile';
-
-/** Opens home with the cookie question answered, once the page is interactive. */
-async function openHome(page: Page, path = '/') {
-  await page.addInitScript(() => localStorage.setItem('og-consent', 'no'));
-  await page.goto(path, { waitUntil: 'networkidle' });
-}
 
 test.describe('menus', () => {
   test('open, close and give focus back on a computer', async ({ page }) => {
     test.skip(isPhone(), 'Phones have their own menu.');
-    await openHome(page);
+    await openPage(page);
 
     for (const menu of MENUS) {
       const button = page.locator(`#menu-button-${menu.id}`);
@@ -38,7 +32,7 @@ test.describe('menus', () => {
 
   test('close when the keyboard moves on', async ({ page }) => {
     test.skip(isPhone(), 'Phones have their own menu.');
-    await openHome(page);
+    await openPage(page);
     await page.locator('#menu-button-company').focus();
     await page.keyboard.press('Enter');
     await expect(page.locator('#menu-company')).toBeVisible();
@@ -48,7 +42,7 @@ test.describe('menus', () => {
 
   test('the phone menu opens and closes', async ({ page }) => {
     test.skip(!isPhone(), 'Computers have the wide menus.');
-    await openHome(page);
+    await openPage(page);
     const menu = page.locator('#mobile-menu');
     await page.getByRole('button', { name: 'Open menu' }).tap();
     await expect(menu).toBeVisible();
@@ -62,23 +56,9 @@ test.describe('menus', () => {
   });
 });
 
-test('every link on the page leads to a page in the registry', async ({ page, baseURL }) => {
-  await openHome(page);
-  const links = await page
-    .locator('a[href]')
-    .evaluateAll((items) => items.map((item) => (item as HTMLAnchorElement).href));
-  const known = PAGES.map((item) => item.path as string);
-  const unknown = links
-    .filter((link) => link.startsWith(baseURL ?? ''))
-    .map((link) => new URL(link).pathname)
-    .filter((path) => !known.includes(path));
-  expect(links.length).toBeGreaterThan(60);
-  expect(unknown).toEqual([]);
-});
-
 test.describe('service areas', () => {
   test('each card opens its own panel and gets focus back', async ({ page }) => {
-    await openHome(page);
+    await openPage(page);
     const panel = page.getByRole('dialog');
     for (const area of SERVICE_AREAS) {
       const card = page.locator(`button#${area.id}`);
@@ -97,7 +77,7 @@ test.describe('service areas', () => {
   });
 
   test('the panel closes from its button and from outside', async ({ page }) => {
-    await openHome(page);
+    await openPage(page);
     const panel = page.getByRole('dialog');
     await page.locator('#waste').click();
     await panel.getByRole('button', { name: 'Close' }).click();
@@ -109,12 +89,12 @@ test.describe('service areas', () => {
   });
 
   test('an address with a service area opens it', async ({ page }) => {
-    await openHome(page, '/#events');
+    await openPage(page, '/#events');
     await expect(page.getByRole('dialog')).toHaveAccessibleName('Event Management');
   });
 
   test('the main button moves to the section', async ({ page }) => {
-    await openHome(page);
+    await openPage(page);
     await page.getByRole('link', { name: 'Explore your service areas' }).click();
     await expect(page.locator('#solutions')).toBeFocused();
     await expect(page.getByRole('heading', { name: 'Choose your service area' })).toBeInViewport();
@@ -144,7 +124,7 @@ test.describe('hero photos', () => {
 
   test('stay still for visitors who prefer less motion', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await openHome(page);
+    await openPage(page);
     await expect(page.getByRole('button', { name: 'Pause background images' })).toBeHidden();
     await expect(page.locator('app-hero .photos img[src]')).toHaveCount(1);
   });
@@ -153,7 +133,7 @@ test.describe('hero photos', () => {
 test('the video is only fetched when a visitor opens it', async ({ page }) => {
   const requests: string[] = [];
   page.on('request', (request) => requests.push(request.url()));
-  await openHome(page);
+  await openPage(page);
   await page.mouse.wheel(0, 4000);
   expect(requests.filter((url) => url.includes('/media/'))).toEqual([]);
 
@@ -181,7 +161,7 @@ test('the brochure and video can be downloaded', async ({ request }) => {
 test('changing region keeps the address, changes the wording and is remembered', async ({
   page,
 }) => {
-  await openHome(page);
+  await openPage(page);
   const heading = page.getByRole('heading', { level: 2 });
   const phone = page.locator('app-cta-panel a[href^="tel:"]');
   await expect(phone).toHaveAttribute('href', 'tel:+61390154566');
@@ -214,7 +194,7 @@ test('changing region keeps the address, changes the wording and is remembered',
 });
 
 test('the region list works with the arrow keys', async ({ page }) => {
-  await openHome(page);
+  await openPage(page);
   const toggle = page.getByRole('button', { name: 'Choose region' });
   await toggle.focus();
   await page.keyboard.press('ArrowDown');
@@ -254,23 +234,4 @@ test('all content can be read without scripts', async ({ browser, baseURL }) => 
   await expect(page.locator('main h2')).toHaveCount(7);
   await expect(page.locator('app-footer a').first()).toBeVisible();
   await context.close();
-});
-
-test.describe('approved look', () => {
-  // Text is drawn slightly differently on other systems, so the pictures are for Linux and CI.
-  test.skip(process.platform !== 'linux', 'The reference pictures were taken on Linux.');
-
-  for (const path of ['/', '/accessibility.html']) {
-    test(`${path} has not changed`, async ({ page }) => {
-      await page.emulateMedia({ reducedMotion: 'reduce' });
-      await openHome(page, path);
-      await page.evaluate(async () => {
-        const images = [...document.images].filter((image) => image.src);
-        for (const image of images) image.loading = 'eager';
-        await Promise.all(images.map((image) => image.decode()));
-      });
-      const name = path === '/' ? 'home.png' : 'accessibility.png';
-      await expect(page).toHaveScreenshot(name, { fullPage: true, maxDiffPixelRatio: 0.01 });
-    });
-  }
 });

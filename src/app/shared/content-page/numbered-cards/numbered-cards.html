@@ -1,0 +1,8 @@
+<div class="cards" [class.three]="columns() === 3">
+  @for (item of items(); track item.title; let index = $index) {
+    <div>
+      <span>{{ index + 1 | number: '2.0' }}</span><b>{{ item.title }}</b>
+      <p>{{ item.text }}</p>
+    </div>
+  }
+</div>

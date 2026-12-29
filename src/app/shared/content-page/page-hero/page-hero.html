@@ -1,0 +1,30 @@
+<section>
+  <div class="inner">
+    <nav class="reveal" aria-label="Breadcrumb">
+      @for (link of hero().breadcrumbs; track link.href) {
+        <a [routerLink]="link.href | url">{{ link.label }}</a>
+        <span aria-hidden="true">/</span>
+      }
+      <span aria-current="page">{{ hero().title }}</span>
+    </nav>
+    <div class="columns">
+      <div class="reveal">
+        <h1>
+          <span class="heading-muted">{{ hero().opening }}</span>&ngsp;{{ hero().title }}
+        </h1>
+        <p class="lead">{{ hero().lead }}</p>
+        <div class="actions">
+          <a class="btn btn-primary" [routerLink]="hero().actions[0].href | url"
+            >{{ hero().actions[0].label }} <svg appIcon="arrow-right"></svg
+          ></a>
+          <a class="btn btn-outline" [routerLink]="hero().actions[1].href | url">{{
+            hero().actions[1].label
+          }}</a>
+        </div>
+      </div>
+      <div class="photo reveal" style="--reveal-delay: 0.12s">
+        <img [src]="hero().image.src" [alt]="hero().image.alt" fetchpriority="high" />
+      </div>
+    </div>
+  </div>
+</section>

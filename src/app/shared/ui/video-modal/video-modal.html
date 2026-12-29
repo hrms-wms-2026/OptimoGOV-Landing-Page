@@ -1,19 +1,18 @@
-<!-- Escape is handled by the dialog itself, so the click handler is for the backdrop only. -->
-<!-- eslint-disable-next-line @angular-eslint/template/click-events-have-key-events, @angular-eslint/template/interactive-supports-focus -->
-<dialog
-  #dialog
-  [attr.aria-label]="label()"
-  (click)="closeOnBackdrop($event)"
-  (close)="isOpen.set(false)"
+<app-dialog
+  look="video"
+  label="OptimoGov Ultimate platform video"
+  closeLabel="Close video"
+  (closed)="isOpen.set(false)"
 >
-  <div class="content">
-    <button type="button" class="close" aria-label="Close video" (click)="close()">
-      <svg appIcon="close"></svg>
-    </button>
-    <div class="frame">
-      @if (isOpen()) {
-        <video [src]="src()" [attr.aria-label]="label()" controls autoplay playsinline></video>
-      }
-    </div>
+  <div class="frame">
+    @if (isOpen()) {
+      <video
+        src="/media/optimogov-platform-explainer.mp4"
+        aria-label="OptimoGov Ultimate platform video"
+        controls
+        autoplay
+        playsinline
+      ></video>
+    }
   </div>
-</dialog>
+</app-dialog>

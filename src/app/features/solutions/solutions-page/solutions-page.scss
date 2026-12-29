@@ -1,0 +1,249 @@
+.intro {
+  padding: clamp(130px, 16vh, 170px) var(--gutter) 0;
+  text-align: center;
+}
+
+h1 {
+  max-width: 13em;
+  margin: 0 auto 18px;
+  text-wrap: balance;
+}
+
+.lead {
+  margin: 0 auto;
+}
+
+nav {
+  position: sticky;
+  top: 88px;
+  z-index: 20;
+  display: flex;
+  gap: 4px;
+  max-width: max-content;
+  padding: 5px;
+  margin: clamp(36px, 5vw, 56px) auto 0;
+  overflow-x: auto;
+  background: rgb(255 255 255 / 96%);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 14px 30px -22px rgb(27 35 45 / 40%);
+  scrollbar-width: none;
+
+  @media (max-width: 900px) {
+    top: 80px;
+    max-width: 100%;
+  }
+
+  a {
+    flex: 0 0 auto;
+    padding: 9px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-muted);
+    white-space: nowrap;
+    border-radius: var(--radius-pill);
+    transition:
+      background 0.25s,
+      color 0.25s;
+
+    &:hover {
+      color: var(--color-ink);
+    }
+
+    &.current {
+      color: var(--color-white);
+      background: var(--color-ink);
+    }
+  }
+}
+
+.areas {
+  padding: clamp(48px, 7vw, 96px) var(--gutter) 0;
+}
+
+h2 {
+  padding-top: clamp(40px, 6vw, 80px);
+  margin: clamp(40px, 6vw, 80px) 0 0;
+  text-align: center;
+  border-top: 1px solid #eeeeeb;
+}
+
+article {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 80px);
+  align-items: center;
+  padding: clamp(40px, 5vw, 64px) 0;
+  scroll-margin-top: 150px;
+  border-top: 1px solid #eeeeeb;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+
+  &:first-child {
+    padding-top: 0;
+  }
+
+  &:first-child,
+  h2 + & {
+    border-top: 0;
+  }
+
+  &:hover img {
+    transform: scale(1.04);
+  }
+}
+
+.photo {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--color-surface);
+  border-radius: 28px;
+
+  .flipped & {
+    order: 2;
+
+    @media (max-width: 900px) {
+      order: 0;
+    }
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+}
+
+.dot {
+  width: 46px;
+  height: 46px;
+  margin-bottom: 16px;
+  background: var(--color-yellow);
+}
+
+h3 {
+  margin: 0;
+  font-size: clamp(26px, 2.6vw, 34px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.tagline {
+  margin: 6px 0 14px;
+  color: var(--color-muted);
+}
+
+.summary {
+  max-width: 30em;
+  margin: 0 0 20px;
+  font-size: 16.5px;
+}
+
+ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 20px;
+  padding: 0;
+  margin: 0 0 24px;
+  list-style: none;
+
+  @media (max-width: 520px) {
+    grid-template-columns: 1fr;
+  }
+
+  &.detailed {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
+li {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  column-gap: 10px;
+  align-items: start;
+  font-size: 15px;
+  line-height: 1.45;
+
+  &::before {
+    width: 20px;
+    height: 20px;
+    margin-top: 1px;
+    content: '';
+    background: var(--color-yellow-tint) var(--tick) center / 11px no-repeat;
+    border-radius: 50%;
+  }
+
+  .detailed & {
+    column-gap: 12px;
+    font-size: 15.5px;
+    line-height: 1.65;
+
+    a {
+      font-weight: 600;
+    }
+  }
+
+  span {
+    grid-column: 2;
+    font-size: 14.5px;
+    color: var(--color-muted);
+  }
+
+  a {
+    text-decoration: underline 2px transparent;
+    text-underline-offset: 4px;
+    transition: text-decoration-color 0.25s;
+
+    @media (max-width: 1023px) {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+    }
+
+    &:hover,
+    &:focus-visible {
+      text-decoration-color: var(--color-yellow);
+
+      .icon {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  }
+
+  // The arrow only shows on the link under the pointer.
+  .icon {
+    width: 13px;
+    height: 13px;
+    margin-left: 5px;
+    vertical-align: -1px;
+    opacity: 0;
+    transform: translateX(-4px);
+    transition:
+      opacity 0.25s,
+      transform 0.25s;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  align-items: center;
+  margin-top: 6px;
+
+  .text-link .icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .text-link:hover .icon {
+    transform: translateX(4px);
+  }
+}

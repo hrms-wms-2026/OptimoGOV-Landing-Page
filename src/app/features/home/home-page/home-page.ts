@@ -1,10 +1,10 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 
 import { CtaPanel } from '../../../shared/ui/cta-panel/cta-panel';
+import { HealthCheckBanner } from '../../../shared/ui/health-check-banner/health-check-banner';
 import { Certifications } from '../certifications/certifications';
 import { CouncilLogos } from '../council-logos/council-logos';
 import { CouncilResults } from '../council-results/council-results';
-import { HealthCheckBanner } from '../health-check-banner/health-check-banner';
 import { Hero } from '../hero/hero';
 import { PlatformOverview } from '../platform-overview/platform-overview';
 import { ServiceAreas } from '../service-areas/service-areas';

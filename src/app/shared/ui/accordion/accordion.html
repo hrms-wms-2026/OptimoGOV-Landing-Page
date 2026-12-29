@@ -1,0 +1,8 @@
+@for (item of items(); track item.question; let first = $first) {
+  <details [open]="first">
+    <summary>
+      {{ item.question }}<i><svg appIcon="plus"></svg></i>
+    </summary>
+    <p>{{ item.answer }}</p>
+  </details>
+}

@@ -28,23 +28,42 @@ The approved design is the handover website (59 HTML files), the same content as
 
 ## Results so far
 
-| Page                     | Result                                                                                                                                                                                                  |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Home                     | No difference in the position, size, font or colour of any text, image or icon at 1440, 1180, 1100, 820 and 390 pixels wide. Fewer than 300 pixels of each full-page picture differ.                    |
-| Header and footer states | The five menus, phone menu, region list, cookie banner and video window match at desktop and phone widths, and so do the four service panels compared. The behaviour tests cover the other five panels. |
-| Regions                  | The wording of the home page in the UK, US and Canada matches the approved page.                                                                                                                        |
-| Accessibility            | Whole page: no difference at 1440 and 390 pixels wide.                                                                                                                                                  |
-| 404                      | Main section: no difference at 1440, 820 and 390 pixels wide.                                                                                                                                           |
+| Page                                              | Result                                                                                                                                                                                                                           |
+| ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Home                                              | No difference in the position, size, font or colour of any text, image or icon at 1440, 1180, 1100, 820 and 390 pixels wide. Fewer than 300 pixels of each full-page picture differ.                                             |
+| Header and footer states                          | The five menus, phone menu, region list, cookie banner and video window match at desktop and phone widths, and so do the four service panels compared. The behaviour tests cover the other five panels.                          |
+| Regions                                           | The wording of the home page in the UK, US and Canada matches the approved page.                                                                                                                                                 |
+| Accessibility                                     | Whole page: no difference at 1440 and 390 pixels wide.                                                                                                                                                                           |
+| 404                                               | Main section: no difference at 1440, 820 and 390 pixels wide.                                                                                                                                                                    |
+| Solution, service area, story and text pages (48) | No difference in the position, size, font or colour of any text, image or icon at 1440, 820 and 390 pixels wide.                                                                                                                 |
+| Solutions, privacy                                | No difference at the same three widths.                                                                                                                                                                                          |
+| Platform, why, company, resources                 | Position and height match at the same three widths. The small arrows and icons are drawn within 4 pixels of the original width, and the round arrow on the phone company page stays round (it is slightly oval in the original). |
+| Popups and tabs                                   | The capability windows, story panels, tabs and questions were compared as pictures at 1440 and 390 pixels wide and match.                                                                                                        |
 
-`npm run test:e2e` compares home and accessibility with stored pictures, so a later change to the
-shared styles can't alter them unnoticed. To accept an intended change, run
+`npm run test:e2e` compares one page of each layout with a stored picture, so a later change to the
+shared styles can't alter them unnoticed. Photos are left out of the pictures to keep them small, and
+another test checks that every photo loads. To accept an intended change, run
 `npx playwright test --update-snapshots` on Linux and look at the new pictures before committing.
 
 ## Repeated parts
 
-Built once and shared: header and menus, phone menu, region selector, footer, cookie banner,
-call-to-action panel, side panel, video window, icons and buttons. The FAQ accordion comes with the
-first page that uses it (Phase 3), and form fields come with the forms (Phase 4).
+Look here before building anything new. Each of these exists once, in `src/app/shared` or
+`src/app/layout`, and pages change its spacing with CSS custom properties instead of copying it.
+
+| Need                                          | Use                                                         |
+| --------------------------------------------- | ----------------------------------------------------------- |
+| Any popup, side panel or video window         | `ui/dialog`, with `look` set to `window`, `side` or `video` |
+| Service area or story details in a side panel | `ui/detail-panel`                                           |
+| Video                                         | `ui/video-modal`                                            |
+| Questions and answers                         | `ui/questions`, or `ui/accordion` for the list alone        |
+| Ticked list                                   | `ui/check-list`                                             |
+| Steps over time                               | `ui/timescale`                                              |
+| Certifications                                | `ui/certification-badges`                                   |
+| Closing call to action, Health Check banner   | `ui/cta-panel`, `ui/health-check-banner`                    |
+| Wide photo with text                          | `ui/photo-banner`                                           |
+| Tabs                                          | `appTabList` directive for the arrow keys                   |
+| Buttons, cards, chips, sections, grey bands   | Classes in `src/styles`                                     |
+| A page made of standard sections              | `content-page`, with the text in `src/content`              |
 
 ## Assets
 

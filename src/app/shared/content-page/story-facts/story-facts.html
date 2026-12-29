@@ -1,0 +1,16 @@
+<dl>
+  @for (fact of facts(); track fact.title) {
+    <div>
+      <dt>{{ fact.title }}</dt>
+      <dd>{{ fact.text }}</dd>
+    </div>
+  }
+</dl>
+<div>
+  <h3>Solutions in this story</h3>
+  <div class="chips">
+    @for (link of solutions(); track link.href) {
+      <a [routerLink]="link.href | url">{{ link.label }} <svg appIcon="arrow-right"></svg></a>
+    }
+  </div>
+</div>

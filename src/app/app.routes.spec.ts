@@ -1,6 +1,6 @@
 import { DOCUMENT } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
-import { TitleStrategy, provideRouter } from '@angular/router';
+import { TitleStrategy, provideRouter, withComponentInputBinding } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 
 import { PAGES, ROUTED_PAGES } from '../content/page-registry';
@@ -11,7 +11,7 @@ describe('routes', () => {
   beforeEach(() => {
     TestBed.configureTestingModule({
       providers: [
-        provideRouter(routes),
+        provideRouter(routes, withComponentInputBinding()),
         { provide: TitleStrategy, useExisting: PageMetadataStrategy },
       ],
     });
@@ -41,7 +41,7 @@ describe('routes', () => {
 
   it('clears the metadata of the page before when an address is unknown', async () => {
     const harness = await RouterTestingHarness.create('/accessibility.html');
-    const planned = PAGES.find((page) => page.id === 'platform');
+    const planned = PAGES.find((page) => page.id === 'contact');
     await harness.navigateByUrl(planned?.path ?? '');
     expect(harness.routeNativeElement?.querySelector('h1')?.textContent).toContain('This page');
     expect(attribute('meta[name="robots"]', 'content')).toBe('noindex');
