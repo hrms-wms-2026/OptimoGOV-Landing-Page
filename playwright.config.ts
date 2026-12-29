@@ -7,7 +7,13 @@ export default defineConfig({
   testDir: 'tests/e2e',
   forbidOnly: Boolean(process.env['CI']),
   reporter: process.env['CI'] ? [['github'], ['html', { open: 'never' }]] : 'list',
-  use: { baseURL: `http://localhost:${port}`, trace: 'retain-on-failure' },
+  use: {
+    baseURL: `http://localhost:${port}`,
+    trace: 'retain-on-failure',
+    // Without this, text is a little wider or narrower on each Linux version, and the stored
+    // pictures would only match the computer that took them.
+    launchOptions: { args: ['--font-render-hinting=none'] },
+  },
   projects: [
     { name: 'desktop', use: devices['Desktop Chrome'] },
     { name: 'mobile', use: devices['Pixel 7'] },
