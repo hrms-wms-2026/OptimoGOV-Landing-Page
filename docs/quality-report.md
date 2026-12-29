@@ -1,6 +1,6 @@
 # Quality report
 
-Release candidate of Phase 6, checked on 29 December 2026 against the production build. Everything here ran on
+Release candidate, checked on 29 December 2026 against the production build. Everything here ran on
 a development machine with a test mail server. Nothing has run on real hosting yet.
 
 ## Results

@@ -14,6 +14,7 @@
     "build": "ng build",
     "postbuild": "npm run check:build",
     "serve": "node dist/optimo-landing/server/server.mjs",
+    "smoke": "node scripts/smoke-test.ts",
     "check:pages": "node scripts/check-page-inventory.ts",
     "check:build": "node scripts/verify-build.ts",
     "sitemap": "node scripts/generate-sitemap.ts",

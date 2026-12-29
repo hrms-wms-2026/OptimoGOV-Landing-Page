@@ -5,7 +5,7 @@ import {
   writeResponseToNodeResponse,
 } from '@angular/ssr/node';
 import type { RequestHandler } from 'express';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { ROUTED_PAGES } from './content/page-registry';
@@ -17,6 +17,7 @@ import { Logger } from './server/observability/logger';
 import { Metrics } from './server/observability/metrics';
 
 const isServer = isMainModule(import.meta.url) || Boolean(process.env['pm_id']);
+const releaseFile = join(import.meta.dirname, '../release.txt');
 if (isServer && existsSync('.env')) {
   // Values the host has already set win over the file.
   process.loadEnvFile('.env');
@@ -81,7 +82,8 @@ if (isServer) {
 /** On a wrong setting, says which one without a page of code around it. */
 function startConfig(): ServerConfig {
   try {
-    return readConfig(process.env);
+    const release = existsSync(releaseFile) ? readFileSync(releaseFile, 'utf8').trim() : '';
+    return readConfig({ RELEASE: release, ...process.env });
   } catch (error) {
     if (!isServer) {
       throw error;
