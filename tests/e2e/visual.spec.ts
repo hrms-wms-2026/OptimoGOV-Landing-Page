@@ -27,8 +27,12 @@ test.describe('approved look', () => {
     test(`${name} has not changed`, async ({ page }) => {
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await openPage(page, path);
-      // Photos would make the pictures very large. content.spec.ts checks that they load.
-      await page.addStyleTag({ content: 'img { visibility: hidden !important; }' });
+      // Photos would make the pictures very large. content.spec.ts checks that they load. The shade
+      // over them goes too, because computers draw a long see-through gradient differently.
+      await page.addStyleTag({
+        content: `img { visibility: hidden !important; }
+          .photo-card::before { background: #1d2530 !important; }`,
+      });
       await page.evaluate(() => document.fonts.ready.then(() => undefined));
       await expect(page).toHaveScreenshot(`${name}.png`, {
         fullPage: true,
