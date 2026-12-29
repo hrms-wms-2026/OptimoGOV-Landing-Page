@@ -1,3 +1,4 @@
+import compression from 'compression';
 import express, { type Express } from 'express';
 
 import type { EmailService } from './mail/email.service';
@@ -31,6 +32,7 @@ export function createApp(options: AppOptions): Express {
   if (options.secureHeaders) {
     app.use(securityHeaders(options.browserDir));
   }
+  app.use(compression());
   app.use('/api', createApiRouter({ ...options, forms: new FormsService(emails) }));
   app.use(createPageRouter(options));
   app.use(pageErrorHandler(logger));

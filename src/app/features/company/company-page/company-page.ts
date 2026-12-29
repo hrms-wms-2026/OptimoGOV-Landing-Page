@@ -3,6 +3,7 @@ import { RouterLink } from '@angular/router';
 
 import type { IconName } from '../../../../content/icons';
 import type { TextItem } from '../../../../content/page-content.types';
+import { MainPhoto } from '../../../shared/directives/main-photo';
 import { RevealOnScroll } from '../../../shared/directives/reveal-on-scroll';
 import { CheckList } from '../../../shared/ui/check-list/check-list';
 import { CtaPanel } from '../../../shared/ui/cta-panel/cta-panel';
@@ -11,7 +12,7 @@ import { TeamCards } from '../team-cards/team-cards';
 
 @Component({
   selector: 'app-company-page',
-  imports: [CheckList, CtaPanel, Icon, RevealOnScroll, RouterLink, TeamCards],
+  imports: [CheckList, CtaPanel, Icon, MainPhoto, RevealOnScroll, RouterLink, TeamCards],
   templateUrl: './company-page.html',
   styleUrl: './company-page.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

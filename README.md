@@ -3,7 +3,7 @@
 The public OptimoGov website: Angular pages prerendered to HTML, and an Express server that
 delivers them and handles the forms, as one app on one address.
 
-**Status: Phase 5, all 59 pages and the email server.** The contact forms and the Health Check report
+**Status: Phase 6, all 59 pages and the email server, checked for release.** The contact forms and the Health Check report
 are emailed as soon as the SMTP settings are filled in. Until then the server answers 503, and the page
 says that nothing was sent. See the [page inventory](docs/page-inventory.md).
 
@@ -57,5 +57,6 @@ Exact versions are pinned in `package.json` and `package-lock.json`.
 - [Page inventory](docs/page-inventory.md)
 - [Comparison checklist](docs/comparison-checklist.md)
 - [Deployment requirements](docs/deployment.md)
+- [Quality report](docs/quality-report.md), with what still blocks going live
 - [Operations](docs/operations.md)
 - [Risk log](docs/risk-log.md)

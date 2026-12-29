@@ -12,6 +12,7 @@ import { FigureRow } from '../../../../shared/content-page/figure-row/figure-row
 import { IconTiles } from '../../../../shared/content-page/icon-tiles/icon-tiles';
 import { PageHero } from '../../../../shared/content-page/page-hero/page-hero';
 import { StepList } from '../../../../shared/content-page/step-list/step-list';
+import { MainPhoto } from '../../../../shared/directives/main-photo';
 import { RevealOnScroll } from '../../../../shared/directives/reveal-on-scroll';
 import { CtaPanel } from '../../../../shared/ui/cta-panel/cta-panel';
 import { Icon } from '../../../../shared/ui/icon/icon';
@@ -28,6 +29,7 @@ import { HealthCheckStore } from '../../state/health-check.store';
     FigureRow,
     Icon,
     IconTiles,
+    MainPhoto,
     PageHero,
     Questions,
     RevealOnScroll,

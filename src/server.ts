@@ -9,6 +9,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { ROUTED_PAGES } from './content/page-registry';
+import { REDIRECTS } from './content/redirects';
 import { createApp } from './server/app';
 import { type ServerConfig, readConfig } from './server/config/env';
 import { MailError, SmtpEmailService, createEmailService } from './server/mail/email.service';
@@ -44,6 +45,7 @@ const app = createApp({
   ...config,
   browserDir: join(import.meta.dirname, '../browser'),
   isPage: (path) => livePaths.has(path),
+  redirects: REDIRECTS,
   renderPage,
   emails,
   logger,

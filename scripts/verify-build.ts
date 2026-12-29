@@ -39,6 +39,35 @@ for (const [index, page] of ROUTED_PAGES.entries()) {
   expect(/content="noindex"/.test(html) !== page.indexable, `${page.path}: wrong robots tag`);
 }
 
+// Every link, picture and script on our own site has to lead somewhere, and #parts have to exist.
+const ids = new Map<string, Set<string>>();
+for (const [index, page] of ROUTED_PAGES.entries()) {
+  const html = readFileSync(join(browser, expected[index]), 'utf8');
+  ids.set(page.path, new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(([, id]) => id)));
+}
+/** Parts that a script on the page opens. */
+const OPENED_BY_SCRIPT = ['/resources.html#video', '/contact.html#enquire'];
+for (const [index, page] of ROUTED_PAGES.entries()) {
+  const html = readFileSync(join(browser, expected[index]), 'utf8');
+  const links = [...html.matchAll(/\s(?:href|src|poster)="([^"]+)"/g)].map(([, link]) => link);
+  for (const [, files] of html.matchAll(/\ssrcset="([^"]+)"/g)) {
+    links.push(...files.split(', ').map((file) => file.split(' ')[0]));
+  }
+  for (const link of links) {
+    const url = new URL(link.replaceAll('&amp;', '&'), `${SITE.origin}/`);
+    if (url.origin !== SITE.origin) continue;
+    const path = decodeURIComponent(url.pathname);
+    const parts = ids.get(path);
+    expect(Boolean(parts) || built.includes(path.slice(1)), `${page.path}: broken link ${link}`);
+    const known = !url.hash || OPENED_BY_SCRIPT.includes(path + url.hash);
+    expect(!parts || known || parts.has(url.hash.slice(1)), `${page.path}: no such part ${link}`);
+  }
+  for (const property of ['title', 'description', 'image', 'url']) {
+    const tag = `<meta property="og:${property}" content="`;
+    expect(html.includes(tag) || !page.indexable, `${page.path}: og:${property} is missing`);
+  }
+}
+
 const SERVER_ONLY = ['SMTP_', 'nodemailer', 'MAIL_TO', 'FORMS_MODE', 'node:crypto', 'x-powered-by'];
 for (const file of built.filter((name) => name.endsWith('.js'))) {
   const code = readFileSync(join(browser, file), 'utf8');
