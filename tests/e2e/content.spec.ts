@@ -136,7 +136,8 @@ test.describe('resources page', () => {
   });
 
   test('an address ending in #video opens the video', async ({ page }) => {
-    await openPage(page, '/resources.html#video');
+    // The video keeps the network busy, so this can't wait for it to go quiet.
+    await page.goto('/resources.html#video');
     await expect(
       page.getByRole('dialog', { name: 'OptimoGov Ultimate platform video' }),
     ).toBeVisible();
