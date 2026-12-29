@@ -1,0 +1,1487 @@
+{
+  "count": 148,
+  "photoLicences": [
+    {
+      "place": "resources: North Sydney story",
+      "source": "Unsplash",
+      "url": "https://images.unsplash.com/photo-1759791469476-603f332c3d00",
+      "licence": "Unsplash Licence"
+    },
+    {
+      "place": "why: top photo",
+      "source": "Unsplash",
+      "url": "https://images.unsplash.com/photo-1474899351970-ee05f7dd1334",
+      "licence": "Unsplash Licence"
+    },
+    {
+      "place": "resources: top photo",
+      "source": "Unsplash",
+      "url": "https://images.unsplash.com/photo-1635702786344-f09eff66e7c4",
+      "licence": "Unsplash Licence"
+    },
+    {
+      "place": "company: top photo",
+      "source": "Unsplash",
+      "url": "https://images.unsplash.com/photo-1758691737568-a1572060ce5a",
+      "licence": "Unsplash Licence"
+    },
+    {
+      "place": "contact: support photo",
+      "source": "Unsplash",
+      "url": "https://images.unsplash.com/photo-1766066014237-00645c74e9c6",
+      "licence": "Unsplash Licence"
+    },
+    {
+      "place": "venue-space-management: Learn to Swim",
+      "source": "Unsplash",
+      "url": "https://images.unsplash.com/photo-1678960591129-ff8db00462e2",
+      "licence": "Unsplash Licence"
+    },
+    {
+      "place": "parks-open-spaces",
+      "source": "Unsplash",
+      "url": "https://images.unsplash.com/photo-1610070835951-156b6921281d",
+      "licence": "Unsplash Licence"
+    },
+    {
+      "place": "health-check: park photo",
+      "source": "Unsplash",
+      "url": "https://images.unsplash.com/photo-1653664346737-485ad147ab18",
+      "licence": "Unsplash Licence"
+    },
+    {
+      "place": "iconic-venues: Membership management",
+      "source": "Unsplash",
+      "url": "https://images.unsplash.com/photo-1597953066321-9bf0e32348fb",
+      "licence": "Unsplash Licence"
+    }
+  ],
+  "assets": [
+    {
+      "source": "assets/fonts/poppins-bold.woff2",
+      "target": "assets/fonts/poppins-bold.woff2",
+      "bytes": 51016,
+      "sha256": "29492cd8336dbf87dc426d09f0174b844a0a1dd3042c2ebde96b57d167c695b7",
+      "usedBy": []
+    },
+    {
+      "source": "assets/fonts/poppins-medium.woff2",
+      "target": "assets/fonts/poppins-medium.woff2",
+      "bytes": 50828,
+      "sha256": "b6a322f254546c61bad616828b0ee816afc826ff7fa75c73d4e18a8246b3ee0e",
+      "usedBy": []
+    },
+    {
+      "source": "assets/fonts/poppins-regular.woff2",
+      "target": "assets/fonts/poppins-regular.woff2",
+      "bytes": 51524,
+      "sha256": "c379ab96036d30057cd10619aac7cd8c93e5f1ee56388b7d11d48ba5a7d17190",
+      "usedBy": []
+    },
+    {
+      "source": "assets/fonts/poppins-semibold.woff2",
+      "target": "assets/fonts/poppins-semibold.woff2",
+      "bytes": 51488,
+      "sha256": "73b54284a44cd26b58f2cac820ecf4a26f39dbfd51f9a35e0a02f11eb9162291",
+      "usedBy": []
+    },
+    {
+      "source": "assets/img/awards/corporate-livewire-innovation-and-excellence.png",
+      "target": "assets/images/awards/corporate-livewire-innovation-and-excellence.png",
+      "bytes": 21319,
+      "sha256": "65440657f8135af6eda4ebdd5a2e9c352985036a1a6247dac2da4807cfb2c9a0",
+      "usedBy": [
+        "company.html",
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/awards/corporate-vision-technology-innovator-awards.png",
+      "target": "assets/images/awards/corporate-vision-technology-innovator-awards.png",
+      "bytes": 35635,
+      "sha256": "c0a78f86591a765d338bdf7ced37271823517e0db7620d4fb51b2ff9c113da2b",
+      "usedBy": [
+        "company.html",
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/awards/global-100-2021-winner-badge.png",
+      "target": "assets/images/awards/global-100-2021-winner-badge.png",
+      "bytes": 19356,
+      "sha256": "4e86367b8c5c0f184017c9f5513c28295e5ee0298eda51dd354ad005b4ac279d",
+      "usedBy": [
+        "company.html",
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/awards/iso-27001-logo.png",
+      "target": "assets/images/awards/iso-27001-logo.png",
+      "bytes": 25739,
+      "sha256": "19691e922838d6bfffef655905deb5d765c2a276f946f900c456ea29ae72f5a6",
+      "usedBy": [
+        "index.html",
+        "platform.html",
+        "security.html",
+        "why.html"
+      ]
+    },
+    {
+      "source": "assets/img/awards/pci-dss-logo.png",
+      "target": "assets/images/awards/pci-dss-logo.png",
+      "bytes": 16599,
+      "sha256": "7c74be59af79516b62be5efc652cca17b10beaae607fab21aea91bc3a07a37af",
+      "usedBy": [
+        "index.html",
+        "platform.html",
+        "security.html",
+        "why.html"
+      ]
+    },
+    {
+      "source": "assets/img/awards/soc-1-type-i-logo.png",
+      "target": "assets/images/awards/soc-1-type-i-logo.png",
+      "bytes": 24236,
+      "sha256": "11d1bb6f179a2e461cd6c992633d7d3fb9ecdd1224ac1b02683b6332588d7133",
+      "usedBy": [
+        "index.html",
+        "platform.html",
+        "security.html",
+        "why.html"
+      ]
+    },
+    {
+      "source": "assets/img/awards/soc-2-type-ii-logo.png",
+      "target": "assets/images/awards/soc-2-type-ii-logo.png",
+      "bytes": 20013,
+      "sha256": "13b3ad55b98739c90e92fe42483b9b4efd1dec0fa2c14d9f05afe869329a6a7d",
+      "usedBy": [
+        "index.html",
+        "platform.html",
+        "security.html",
+        "why.html"
+      ]
+    },
+    {
+      "source": "assets/img/awards/west-london-business-awards-2023-winner.png",
+      "target": "assets/images/awards/west-london-business-awards-2023-winner.png",
+      "bytes": 29330,
+      "sha256": "4a710062ec44249cdba398aa0ae56b0c8c07fc92f11761ae3f789052c3b70996",
+      "usedBy": [
+        "company.html",
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/clients/christchurch-city-council.png",
+      "target": "assets/images/clients/christchurch-city-council.png",
+      "bytes": 2104,
+      "sha256": "cc3ff0ebf69bcc5165e022e6b978beb4dff2508009643f1f25815d565e3928b0",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/clients/city-of-melbourne.png",
+      "target": "assets/images/clients/city-of-melbourne.png",
+      "bytes": 1569,
+      "sha256": "1f96f2b3814e4da2fca6e323a7f3be6285dd45b10b2c14a2baf9b06cd9ecdefa",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/clients/city-of-port-phillip.png",
+      "target": "assets/images/clients/city-of-port-phillip.png",
+      "bytes": 2244,
+      "sha256": "9f670b4c0b9cb25d0f36b3ac8d44ff768420a8a7261fb27229e414e11cca2ae0",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/clients/city-of-stonnington.png",
+      "target": "assets/images/clients/city-of-stonnington.png",
+      "bytes": 3612,
+      "sha256": "0ca1bbc36c0c7efc8b8e79bf9cdc1bb4bfb0e1988beace4af9d08ebe02784a4d",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/clients/city-of-sydney.png",
+      "target": "assets/images/clients/city-of-sydney.png",
+      "bytes": 1521,
+      "sha256": "baf8bed94c3f13be678f196f4b0bc58f9d46d2c4fc09efb9a3e741d1b2c4802d",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/clients/inner-west-council.png",
+      "target": "assets/images/clients/inner-west-council.png",
+      "bytes": 2846,
+      "sha256": "e0b331663389157e2c87fa451323391dc6d2372bf1039dbc695c4a0184381b5f",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/clients/mildura-rural-city-council.png",
+      "target": "assets/images/clients/mildura-rural-city-council.png",
+      "bytes": 6092,
+      "sha256": "b26e64184b38a3a9d4edde623adc26365b8c2027ef879e65bd8c863d7b420080",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/clients/northern-beaches-council.png",
+      "target": "assets/images/clients/northern-beaches-council.png",
+      "bytes": 2634,
+      "sha256": "ce26eb3a48814ef14782a4299857fffb6d795de21c1d4b7aa424fe1eb27114a8",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/clients/penrith-city-council.png",
+      "target": "assets/images/clients/penrith-city-council.png",
+      "bytes": 1437,
+      "sha256": "ec50fd71f03b75d249f89cbb0adb1d17cd90bca39825361ca8cfa313ad3c87f0",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/clients/wyndham-city-council.png",
+      "target": "assets/images/clients/wyndham-city-council.png",
+      "bytes": 3347,
+      "sha256": "6f1edc4a1e81db0d28fe4ec05452462f2a691c381db18e757925277d8b6f5350",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/hero/hero-appts.webp",
+      "target": "assets/images/hero/hero-appts.webp",
+      "bytes": 41310,
+      "sha256": "4f62f20d1130e0d539ff78e89d2d6d985eb3331c7db9cd8568a17b3ebd586da1",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/hero/hero-cemetery.webp",
+      "target": "assets/images/hero/hero-cemetery.webp",
+      "bytes": 172554,
+      "sha256": "d03d265d5de179c58b01068b70d3cbd2c62af4790cc1d63670273a783f58750d",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/hero/hero-events.webp",
+      "target": "assets/images/hero/hero-events.webp",
+      "bytes": 86094,
+      "sha256": "1c002d2cc965f55425ff2159cd0ef0cdd3622964a28c4970a6e7afecea697b1a",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/hero/hero-iconic.webp",
+      "target": "assets/images/hero/hero-iconic.webp",
+      "bytes": 97444,
+      "sha256": "1ed1286e044e4b8f0d827bd6d1a5392db68f38e4880e9b9f538598f56ee5b893",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/hero/hero-permits.webp",
+      "target": "assets/images/hero/hero-permits.webp",
+      "bytes": 67722,
+      "sha256": "cfe363047178391464eb8b72a5539891ed1fed509ba175ceabfb9727977cdc56",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/hero/hero-schools.webp",
+      "target": "assets/images/hero/hero-schools.webp",
+      "bytes": 88000,
+      "sha256": "d069b29e8824b8cef537f35ba50daea8a4831e8d8af55b2018d26768650a3380",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/hero/hero-tickets.webp",
+      "target": "assets/images/hero/hero-tickets.webp",
+      "bytes": 56642,
+      "sha256": "4854d6a755ed10680f5c4ed4e50df4dab92bf96e71a97a9f2e160b5c2568b61b",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/hero/hero-venues.webp",
+      "target": "assets/images/hero/hero-venues.webp",
+      "bytes": 104416,
+      "sha256": "28f11122cc17eed93e6d0cd485a2a04dcf56f908f64e5b102520be3e468c536e",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/hero/hero-waste.webp",
+      "target": "assets/images/hero/hero-waste.webp",
+      "bytes": 89360,
+      "sha256": "45891a0e9beabcc6ae5e304113e99eaae8fa88509e5278eb418c2b61f4b0b93a",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/logo/optimogov-logo.png",
+      "target": "assets/images/brand/optimogov-logo.png",
+      "bytes": 10967,
+      "sha256": "7395b479646284baf2f3c69c85224d218cbec88be38bb231eb071d48acbb458b",
+      "usedBy": [
+        "404.html",
+        "accessibility.html",
+        "activities-experiences.html",
+        "banners-advertisements.html",
+        "bulky-waste.html",
+        "camping.html",
+        "casual-sports.html",
+        "cemetery-management.html",
+        "community-venues.html",
+        "company.html",
+        "contact.html",
+        "council-events.html",
+        "courses-classes.html",
+        "event-management.html",
+        "event-ticketing.html",
+        "general-waste.html",
+        "health-check.html",
+        "hospitality-management.html",
+        "how-to-buy.html",
+        "iconic-ticketing.html",
+        "iconic-venue-hire.html",
+        "iconic-venues.html",
+        "implementation.html",
+        "index.html",
+        "integrations.html",
+        "internal-bookings.html",
+        "investor-enquiries.html",
+        "library-rooms.html",
+        "parks-open-spaces.html",
+        "partners-ambassadors.html",
+        "planning-approvals-permits.html",
+        "platform.html",
+        "privacy.html",
+        "railway-storage.html",
+        "resources.html",
+        "school-events.html",
+        "school-facilities.html",
+        "schools-education.html",
+        "seasonal-sports.html",
+        "security.html",
+        "solutions.html",
+        "staff-appointments.html",
+        "story-albury.html",
+        "story-cardinia.html",
+        "story-christchurch.html",
+        "story-mildura-rcc.html",
+        "story-mildura-sp.html",
+        "story-port-phillip.html",
+        "story-toowoomba.html",
+        "story-wangaratta.html",
+        "story-wyndham.html",
+        "support.html",
+        "theatre-venue-hire.html",
+        "third-party-events.html",
+        "ticketing-courses-classes.html",
+        "venue-space-management.html",
+        "waste-management.html",
+        "watercraft-storage.html",
+        "why.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-bright-meeting-room-with-chairs-and-tall-2.webp",
+      "target": "assets/images/photos/a-bright-meeting-room-with-chairs-and-tall-2.webp",
+      "bytes": 57032,
+      "sha256": "435c8690d8d0ef6efee92e080f9aa2bf7164eba5faa31e6576f54909101dd325",
+      "usedBy": [
+        "story-toowoomba.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-bright-meeting-room-with-chairs-and-tall.webp",
+      "target": "assets/images/photos/a-bright-meeting-room-with-chairs-and-tall.webp",
+      "bytes": 58598,
+      "sha256": "2899402886efa83ca5c14947de37ae3ab4476cfae68a36b99058abd8c6cdae5c",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-community-festival-in-a-local-park.webp",
+      "target": "assets/images/photos/a-community-festival-in-a-local-park.webp",
+      "bytes": 425080,
+      "sha256": "a3042fbc0046504531ff0381a40df80834b5f00f260bce94011e14149b4eb560",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-community-football-team-training-on-a-2.webp",
+      "target": "assets/images/photos/a-community-football-team-training-on-a-2.webp",
+      "bytes": 233068,
+      "sha256": "62f73837a1e911e1e749916e2f3f1527cb2eabce4a7a420b3245bbb0c2062889",
+      "usedBy": [
+        "story-mildura-rcc.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-community-football-team-training-on-a.webp",
+      "target": "assets/images/photos/a-community-football-team-training-on-a.webp",
+      "bytes": 305476,
+      "sha256": "a419eb981e55e1c8b6871390d6a26a60d57a49a99832d87ab4c6e3ef9a19c8e9",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-family-sharing-a-picnic-in-a-park.webp",
+      "target": "assets/images/photos/a-family-sharing-a-picnic-in-a-park.webp",
+      "bytes": 86478,
+      "sha256": "88d6957a9ac2f41895cdfb757398f3742ba5a596c76d00d13ff18299305621bd",
+      "usedBy": [
+        "story-albury.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-heritage-theatre-building-lined-with-palm.webp",
+      "target": "assets/images/photos/a-heritage-theatre-building-lined-with-palm.webp",
+      "bytes": 81932,
+      "sha256": "32cd379602c5695b4e8dad0792e62bd3f5ee73275523eaf5177df334433463f7",
+      "usedBy": [
+        "story-port-phillip.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-library-study-space.webp",
+      "target": "assets/images/photos/a-library-study-space.webp",
+      "bytes": 71162,
+      "sha256": "5c414ecf39f634e5d7961c0f85fdfe367d6299d86519f8f78685c9ce8bfebbea",
+      "usedBy": [
+        "health-check.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-person-working-on-a-laptop-at-a-white-desk.webp",
+      "target": "assets/images/photos/a-person-working-on-a-laptop-at-a-white-desk.webp",
+      "bytes": 47746,
+      "sha256": "49c1a98099a316dcd92d15a1561b3dfcdd3e76d4dd45e5b5b8146b6233e9d72e",
+      "usedBy": [
+        "integrations.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-project-team-planning-together-around-a.webp",
+      "target": "assets/images/photos/a-project-team-planning-together-around-a.webp",
+      "bytes": 112056,
+      "sha256": "b139933ac2f1aa7e13f640cfb2a86875f6f6308f1508845248af9a219e4ab571",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-project-team-planning-together-in-a-bright.webp",
+      "target": "assets/images/photos/a-project-team-planning-together-in-a-bright.webp",
+      "bytes": 63462,
+      "sha256": "5d6a48f53d4d652a19e208c55cb643cbc86f735468ca7cec45894d874895b7c8",
+      "usedBy": [
+        "implementation.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-row-of-heritage-shopfronts-against-a-blue-2.webp",
+      "target": "assets/images/photos/a-row-of-heritage-shopfronts-against-a-blue-2.webp",
+      "bytes": 104796,
+      "sha256": "03289075634ef7604915a814b7c9ddb48c5096e0d6a3d0f873614c4f6302eb1d",
+      "usedBy": [
+        "story-christchurch.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-row-of-heritage-shopfronts-against-a-blue.webp",
+      "target": "assets/images/photos/a-row-of-heritage-shopfronts-against-a-blue.webp",
+      "bytes": 60294,
+      "sha256": "3941f2d6c416382ed9a86314e8da078cae0e22c4c39f6d81b9f6fdb373c10fea",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-smiling-support-specialist-wearing-a.webp",
+      "target": "assets/images/photos/a-smiling-support-specialist-wearing-a.webp",
+      "bytes": 63646,
+      "sha256": "139e54a45021fa5d9580079013e095b46edd337a87fac61e3c6464ed60d0b166",
+      "usedBy": [
+        "support.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-smiling-support-team-member-wearing-a.webp",
+      "target": "assets/images/photos/a-smiling-support-team-member-wearing-a.webp",
+      "bytes": 103018,
+      "sha256": "ccae6d5434f0790eccafec1b1bc3f902990c79bc004b024c4eaf0eed1472002e",
+      "usedBy": [
+        "contact.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-swimmer-in-a-pool.webp",
+      "target": "assets/images/photos/a-swimmer-in-a-pool.webp",
+      "bytes": 67958,
+      "sha256": "91a52e255d12de4bc2bfa70cfdcd51530ebb06f1101c4f9d1b13253f952df7d6",
+      "usedBy": [
+        "story-wyndham.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-team-meeting-around-a-table.webp",
+      "target": "assets/images/photos/a-team-meeting-around-a-table.webp",
+      "bytes": 34220,
+      "sha256": "649425905fad941fb823bdc319349214329be4e98886388747aa370a9b7faefb",
+      "usedBy": [
+        "company.html",
+        "investor-enquiries.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-team-meeting-around-a-whiteboard-in-a.webp",
+      "target": "assets/images/photos/a-team-meeting-around-a-whiteboard-in-a.webp",
+      "bytes": 221958,
+      "sha256": "706298ee3ee9eda311ad7b3453387eaa170a1b1ec69da6ba204e3dbe38fd9b4f",
+      "usedBy": [
+        "how-to-buy.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-theatre-with-rows-of-red-seats-facing-the-2.webp",
+      "target": "assets/images/photos/a-theatre-with-rows-of-red-seats-facing-the-2.webp",
+      "bytes": 40298,
+      "sha256": "e812e303e7eccc8e3f2b211b27cf70c036f10fcf15de4ccff253f58f93acf9a5",
+      "usedBy": [
+        "story-cardinia.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/a-theatre-with-rows-of-red-seats-facing-the.webp",
+      "target": "assets/images/photos/a-theatre-with-rows-of-red-seats-facing-the.webp",
+      "bytes": 28130,
+      "sha256": "f072420dc4982a2e00789b051a7765b6254acd4e43f3b068bee87ed8b9be61c1",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/activities-experiences.webp",
+      "target": "assets/images/photos/activities-experiences.webp",
+      "bytes": 72390,
+      "sha256": "901dce79e28744b9f8c90e33d897ab682fa0efc5c9edb83e165e4383e90f1d39",
+      "usedBy": [
+        "activities-experiences.html",
+        "iconic-venues.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/an-indoor-sports-hall-with-a-basketball-hoop.webp",
+      "target": "assets/images/photos/an-indoor-sports-hall-with-a-basketball-hoop.webp",
+      "bytes": 67186,
+      "sha256": "afe309a4b062d80c254128190eef828246a93861b5856f05c05806da360f6150",
+      "usedBy": [
+        "story-mildura-sp.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/aquatics-and-leisure.webp",
+      "target": "assets/images/photos/aquatics-and-leisure.webp",
+      "bytes": 68474,
+      "sha256": "3f5ea28d7c12ff0c67c501cbd17ef3097b22c10eae75e547151dbbd61c31b1a5",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/banners-advertisements.jpg",
+      "target": "assets/images/photos/banners-advertisements.jpg",
+      "bytes": 35671,
+      "sha256": "98b03474e59c7beb4933b8e0f226d89c1b3564bdacf835df6cef06edb277f42e",
+      "usedBy": [
+        "banners-advertisements.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/bulky-waste-collection.webp",
+      "target": "assets/images/photos/bulky-waste-collection.webp",
+      "bytes": 67846,
+      "sha256": "ed977dec0ac9dafe3297240c38b69955ef051b41690d45866ee1081df741df13",
+      "usedBy": [
+        "bulky-waste.html",
+        "waste-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/camping.jpg",
+      "target": "assets/images/photos/camping.jpg",
+      "bytes": 208870,
+      "sha256": "48f648006ee17d5c9f036b0ddf9b9d9a5ac51875e2304055ed35078a62676c18",
+      "usedBy": [
+        "camping.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/casual-sports-recreation.webp",
+      "target": "assets/images/photos/casual-sports-recreation.webp",
+      "bytes": 42244,
+      "sha256": "1b6516b9f772ea316f04a69baa579d8f1b9775a24b025e0d352ec0584f609c49",
+      "usedBy": [
+        "casual-sports.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/cemetery-management.webp",
+      "target": "assets/images/photos/cemetery-management.webp",
+      "bytes": 181772,
+      "sha256": "c64968ccda2ef7b9ceb2b0a8db51e55115690babc233595c725dc53ab76d758e",
+      "usedBy": [
+        "cemetery-management.html",
+        "solutions.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/community-halls.webp",
+      "target": "assets/images/photos/community-halls.webp",
+      "bytes": 72124,
+      "sha256": "8ddbfaa5720fb9a305f9be621e225004756bfddc1e1953e63430a6ff42fa3e20",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/community-venues.webp",
+      "target": "assets/images/photos/community-venues.webp",
+      "bytes": 61302,
+      "sha256": "f6ff53e4a0870c141875c8b38857aa201c235bd18cbdade7133b3d4aae8b1114",
+      "usedBy": [
+        "community-venues.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/council-run-events.webp",
+      "target": "assets/images/photos/council-run-events.webp",
+      "bytes": 98852,
+      "sha256": "7ebb18b70d99bfd3157d729521ec4b3ab64ff408b572358039430534e9b6baf9",
+      "usedBy": [
+        "council-events.html",
+        "event-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/courses-and-classes-registration.webp",
+      "target": "assets/images/photos/courses-and-classes-registration.webp",
+      "bytes": 110226,
+      "sha256": "f0747fbca5e8c0d5a10b6744619b7643bdfe8f067444d85556e8ee8ecf152c58",
+      "usedBy": [
+        "courses-classes.html",
+        "ticketing-courses-classes.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/cover-of-the-optimogov-platform-overview.webp",
+      "target": "assets/images/photos/cover-of-the-optimogov-platform-overview.webp",
+      "bytes": 61636,
+      "sha256": "db1715e92de9e7910a3e365ae67a501f64beceedab6faa19ee23dbc7ab1b363f",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/event-management-2.webp",
+      "target": "assets/images/photos/event-management-2.webp",
+      "bytes": 107930,
+      "sha256": "0ef9c3da8a0769ce3a04da8d098174f32f144e4e0578e3f0ca6437e08a9b6f88",
+      "usedBy": [
+        "event-management.html",
+        "third-party-events.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/event-management.webp",
+      "target": "assets/images/photos/event-management.webp",
+      "bytes": 84336,
+      "sha256": "0585e7953f9ea2dc3918395e59b9e59381922fbbe92594666c5ebce756660fee",
+      "usedBy": [
+        "event-management.html",
+        "solutions.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/event-ticketing.webp",
+      "target": "assets/images/photos/event-ticketing.webp",
+      "bytes": 30786,
+      "sha256": "addd58ad2e5b4d67ac0e39fc0d04c97334b9d1740081e5496bc7c2c27605a292",
+      "usedBy": [
+        "event-ticketing.html",
+        "ticketing-courses-classes.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/events-and-markets.webp",
+      "target": "assets/images/photos/events-and-markets.webp",
+      "bytes": 117126,
+      "sha256": "f868b974dbc7b12e3124f7700a7e9496b0f1a788e5a9d856b49cb90ff9eedad5",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/facility-and-space-management-for-multiple.webp",
+      "target": "assets/images/photos/facility-and-space-management-for-multiple.webp",
+      "bytes": 84172,
+      "sha256": "bc8da20d747489fd6358dd62249f39e8089d4a62d6d8e45230c30b71f1a0c297",
+      "usedBy": [
+        "school-facilities.html",
+        "schools-education.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/general-waste-collection-bin-collection.webp",
+      "target": "assets/images/photos/general-waste-collection-bin-collection.webp",
+      "bytes": 74162,
+      "sha256": "5c9cf23d1e8a4793042c512aa37ec6ecb3f9c9b8d97c6ffcc1d71b11710d84d0",
+      "usedBy": [
+        "general-waste.html",
+        "waste-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/hospitality-management.webp",
+      "target": "assets/images/photos/hospitality-management.webp",
+      "bytes": 58934,
+      "sha256": "293fe42a3ae32adc8cc721355975222161147542cdb12d47910548da97d4c4db",
+      "usedBy": [
+        "hospitality-management.html",
+        "iconic-venues.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/iconic-venues-2.webp",
+      "target": "assets/images/photos/iconic-venues-2.webp",
+      "bytes": 364742,
+      "sha256": "8491dadda05e88975a8a89d42e6e7198f4f72500bad814848751b3db2f1f4e48",
+      "usedBy": [
+        "iconic-venues.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/iconic-venues.webp",
+      "target": "assets/images/photos/iconic-venues.webp",
+      "bytes": 121532,
+      "sha256": "5afdfdd1a78888e154bd373385ce23a9f574b9a2969cee1a875a80ce8cef536f",
+      "usedBy": [
+        "iconic-venues.html",
+        "solutions.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/internal-bookings.webp",
+      "target": "assets/images/photos/internal-bookings.webp",
+      "bytes": 57892,
+      "sha256": "ca951eea8469be27c9532c9e0568243e464e6f30988181e1a76b63c57f0adbf5",
+      "usedBy": [
+        "internal-bookings.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/library-rooms-2.webp",
+      "target": "assets/images/photos/library-rooms-2.webp",
+      "bytes": 64522,
+      "sha256": "5fd91315a227a699e90fedd0b597f0667ca79448ee4786c6751906e74d5266b8",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/library-rooms.webp",
+      "target": "assets/images/photos/library-rooms.webp",
+      "bytes": 175106,
+      "sha256": "0aed032f01436ed2fbae7004aab6695b282e1055a8a5e33c1d1d99ced660d063",
+      "usedBy": [
+        "library-rooms.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/parks-and-open-spaces.webp",
+      "target": "assets/images/photos/parks-and-open-spaces.webp",
+      "bytes": 89266,
+      "sha256": "fc2956c1480f15b86faf1c3d6a116960fc28f6b48a6869975f4df9b6d604bed9",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/parks-open-spaces.webp",
+      "target": "assets/images/photos/parks-open-spaces.webp",
+      "bytes": 268688,
+      "sha256": "c45f6729368da98adfc66cf897649bdecc254b6527e25bb2924988853f5058a4",
+      "usedBy": [
+        "parks-open-spaces.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/people-enjoying-a-sunny-day-in-a-local-park.webp",
+      "target": "assets/images/photos/people-enjoying-a-sunny-day-in-a-local-park.webp",
+      "bytes": 724242,
+      "sha256": "ebfa4761345d98279904a69494dc1e6a7ec78b8f09ef206f12b0ef9abbfeaa6a",
+      "usedBy": [
+        "why.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/people-relaxing-in-a-park.webp",
+      "target": "assets/images/photos/people-relaxing-in-a-park.webp",
+      "bytes": 152262,
+      "sha256": "5ddee1eb250c74e67041d2e3809c732311934b71b9c61c23eee09579070d8ebc",
+      "usedBy": [
+        "health-check.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/performing-arts-theatre-venue-hire.webp",
+      "target": "assets/images/photos/performing-arts-theatre-venue-hire.webp",
+      "bytes": 110152,
+      "sha256": "afc999109cf09e8fcbfd0866536b407f24beaface928c59d8a4c87f659d5ae7c",
+      "usedBy": [
+        "theatre-venue-hire.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/performing-arts.webp",
+      "target": "assets/images/photos/performing-arts.webp",
+      "bytes": 33948,
+      "sha256": "977082c7ca4865ba882777f5c0408ccca13e123dc370f4597a4239d231426caf",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/planning-approvals-permits.webp",
+      "target": "assets/images/photos/planning-approvals-permits.webp",
+      "bytes": 67746,
+      "sha256": "ffdeae63ffeb9364b261786ad083a8fef87c0652b69231a00ae85eb64b8a4bd0",
+      "usedBy": [
+        "planning-approvals-permits.html",
+        "solutions.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/players-on-a-council-sports-ground.webp",
+      "target": "assets/images/photos/players-on-a-council-sports-ground.webp",
+      "bytes": 279958,
+      "sha256": "4ab69d7d4f6334d4984537947b2606c34298cdf979cb3eaf487e4a8087af4b2c",
+      "usedBy": [
+        "health-check.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/railway-storage.jpg",
+      "target": "assets/images/photos/railway-storage.jpg",
+      "bytes": 248891,
+      "sha256": "40ddee248a868a1562b5a82d1964b4aec282e578b74a972d93b1b64cd4482ad0",
+      "usedBy": [
+        "railway-storage.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-10.webp",
+      "target": "assets/images/photos/resources-10.webp",
+      "bytes": 60710,
+      "sha256": "398791528eeac2e5cf169ac9e1fd00ecf480790b194644ba562d1b096854b3db",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-11.webp",
+      "target": "assets/images/photos/resources-11.webp",
+      "bytes": 75618,
+      "sha256": "a874588a72c2477a8f8e08ee32cc64e2662a50106f0ad631437e6f70e1d06fa3",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-12.webp",
+      "target": "assets/images/photos/resources-12.webp",
+      "bytes": 59900,
+      "sha256": "4bb80b969a4b79d5ce42de67a95e6f4771c79cc6dae62ff5d8c72f97dce5ac46",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-13.webp",
+      "target": "assets/images/photos/resources-13.webp",
+      "bytes": 304388,
+      "sha256": "9b4d34458f8a94b4fbc57f834cfe62a278eb522e4be02deb1d841ee35ad7e22f",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-2.webp",
+      "target": "assets/images/photos/resources-2.webp",
+      "bytes": 95284,
+      "sha256": "f485c980de411f4897ee557decd35797fb930ff639d8296e998717b4e1d8ba90",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-3.webp",
+      "target": "assets/images/photos/resources-3.webp",
+      "bytes": 63494,
+      "sha256": "599185002cb27d78c8bbebc23e4e59c6246c34461339ce4bf1b6311d059ee167",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-4.jpg",
+      "target": "assets/images/photos/resources-4.jpg",
+      "bytes": 3040,
+      "sha256": "8bacea99c6ce1e9881125041dae38e08b85660cc3ec0b794c8d193713ead0ab0",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-5.jpg",
+      "target": "assets/images/photos/resources-5.jpg",
+      "bytes": 3825,
+      "sha256": "bccf402ea47835dbe7a19d76466eb150a575d794102f0ac84d441d3d605d9649",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-6.jpg",
+      "target": "assets/images/photos/resources-6.jpg",
+      "bytes": 4477,
+      "sha256": "6263a9fbd4468be4c6d6cea7fe81580ab5562555ab009e5c1da56afdbfe89078",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-7.webp",
+      "target": "assets/images/photos/resources-7.webp",
+      "bytes": 305432,
+      "sha256": "e5e96903d6cc7f6e681f39f2b7ad8ce85911d468d5d7ace10a241ff45377ecbe",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-8.webp",
+      "target": "assets/images/photos/resources-8.webp",
+      "bytes": 55434,
+      "sha256": "8927d3b791a6b7e67b776d46630cac157b0a564b15d036f4019c9bdfcd6d5b14",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources-9.webp",
+      "target": "assets/images/photos/resources-9.webp",
+      "bytes": 59676,
+      "sha256": "712ae9af8fa2e690b9a25ed38390955212c56cad9d47192fd775dce910500996",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/resources.webp",
+      "target": "assets/images/photos/resources.webp",
+      "bytes": 39654,
+      "sha256": "582dce928e3fdba948376ddbc2b4e0b5ec5d44fe394e970f58a8497fe7032fb7",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/school-event-management.webp",
+      "target": "assets/images/photos/school-event-management.webp",
+      "bytes": 100096,
+      "sha256": "55da86d2b3c449c5c17ab6938e8c75586be0d1fb53f2e9132b00da37811eeb40",
+      "usedBy": [
+        "school-events.html",
+        "schools-education.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/schools-education.webp",
+      "target": "assets/images/photos/schools-education.webp",
+      "bytes": 74244,
+      "sha256": "335a5ae79d453463d513f34e1c8e9a68a025acd1e776529b48bb1af4e58f7fa4",
+      "usedBy": [
+        "schools-education.html",
+        "solutions.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/seasonal-sports-allocations.webp",
+      "target": "assets/images/photos/seasonal-sports-allocations.webp",
+      "bytes": 283196,
+      "sha256": "f92d79959506c3377a22805b4c1caa20a84dfcb9d249b6dc9b82c869875dd5e9",
+      "usedBy": [
+        "seasonal-sports.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/server-racks-with-network-cables-in-a-data.webp",
+      "target": "assets/images/photos/server-racks-with-network-cables-in-a-data.webp",
+      "bytes": 253958,
+      "sha256": "2c83b51aef08c7dd987809dc2ec09d3eb62df513d9445b6c91ef373b79d02234",
+      "usedBy": [
+        "security.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/staff-appointments.webp",
+      "target": "assets/images/photos/staff-appointments.webp",
+      "bytes": 47558,
+      "sha256": "dfb5658e27727d855124e19926943c906a062b76deabe96e6a5d7a39dc83ec9a",
+      "usedBy": [
+        "solutions.html",
+        "staff-appointments.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/sydney-harbour-with-the-opera-house-and-city.webp",
+      "target": "assets/images/photos/sydney-harbour-with-the-opera-house-and-city.webp",
+      "bytes": 57240,
+      "sha256": "56e969ca06483370023d5bfe7edd382181166349cb934aac0eb88637a02456cd",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/tennis-courts-seen-from-above.webp",
+      "target": "assets/images/photos/tennis-courts-seen-from-above.webp",
+      "bytes": 36828,
+      "sha256": "c4f0b0472aa924ccc6c0464cb649a63188ca582c92569f45b2eab0bca27f3969",
+      "usedBy": [
+        "story-wangaratta.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/the-brisbane-city-skyline-over-the-brisbane.webp",
+      "target": "assets/images/photos/the-brisbane-city-skyline-over-the-brisbane.webp",
+      "bytes": 47164,
+      "sha256": "aff186766d9677bacffa02c36977fc407e1ffd74623ae3f5a005eeca28698b0a",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/the-colombo-skyline-and-lotus-tower-at-dusk.webp",
+      "target": "assets/images/photos/the-colombo-skyline-and-lotus-tower-at-dusk.webp",
+      "bytes": 14046,
+      "sha256": "ab0542845b61fc56731a3052ba18500552958fc2f42b9908b47de7e76d383027",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/ticketing-courses-classes.webp",
+      "target": "assets/images/photos/ticketing-courses-classes.webp",
+      "bytes": 69676,
+      "sha256": "340370aef4672eaca025d2efda1d6883eafec2ca06834e18f40691cbf703c01a",
+      "usedBy": [
+        "solutions.html",
+        "ticketing-courses-classes.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/ticketing.jpg",
+      "target": "assets/images/photos/ticketing.jpg",
+      "bytes": 186237,
+      "sha256": "83b4376c7d6cbb31156e1fcf7fc07f80941f63d3c4e3900188859e2c6a2e5ae6",
+      "usedBy": [
+        "iconic-ticketing.html",
+        "iconic-venues.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/tower-bridge-and-the-river-thames-in-london.webp",
+      "target": "assets/images/photos/tower-bridge-and-the-river-thames-in-london.webp",
+      "bytes": 67690,
+      "sha256": "a5474cc7cf99dde5edcd5187f5db51bf88e9ac13849fefef13ba802a0d73967c",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/two-people-setting-up-tables-and-chairs-in-a.webp",
+      "target": "assets/images/photos/two-people-setting-up-tables-and-chairs-in-a.webp",
+      "bytes": 162120,
+      "sha256": "48c80b7b44ceb6964a15024c5d970cb477dc3936c15091157a6a8d70ad143b42",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/two-people-shaking-hands.jpg",
+      "target": "assets/images/photos/two-people-shaking-hands.jpg",
+      "bytes": 56975,
+      "sha256": "975366631b11e3398eb0c1d03112289bf106f5c457db439c956ff1127f56994e",
+      "usedBy": [
+        "company.html",
+        "partners-ambassadors.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/venue-space-management-2.webp",
+      "target": "assets/images/photos/venue-space-management-2.webp",
+      "bytes": 100342,
+      "sha256": "66e35e375a67cdb55de326c332e9895878f1cc73a49f64e73f79d6cc8210ecc4",
+      "usedBy": [
+        "solutions.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/venue-space-management-3.webp",
+      "target": "assets/images/photos/venue-space-management-3.webp",
+      "bytes": 189516,
+      "sha256": "368cfa4d4b40276911641d11f179f8e8b71b3b228a5442aa639321ee4f15328c",
+      "usedBy": [
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/venue-space-management-4.webp",
+      "target": "assets/images/photos/venue-space-management-4.webp",
+      "bytes": 77970,
+      "sha256": "2efd439834823cbc060d98de60eb17c07e8eee847c62c75bd816525db32a3f0b",
+      "usedBy": [
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/venue-space-management-5.webp",
+      "target": "assets/images/photos/venue-space-management-5.webp",
+      "bytes": 33024,
+      "sha256": "b6571ef32206a21c5f715804f28699e75cb57791ea296ad72a631b7a3e148e57",
+      "usedBy": [
+        "venue-space-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/venue-space-management.webp",
+      "target": "assets/images/photos/venue-space-management.webp",
+      "bytes": 74594,
+      "sha256": "e45c92599e076d5f7bb41bcc3ca00afae46034cf4593a6ea81b8ffea4c38f389",
+      "usedBy": [
+        "iconic-venue-hire.html",
+        "iconic-venues.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/waste-collection.webp",
+      "target": "assets/images/photos/waste-collection.webp",
+      "bytes": 64786,
+      "sha256": "a7c08b92aa5265672b9a1a9da83eeef258c24965dac45f1a31d48497abd5a37d",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/photos/waste-management.webp",
+      "target": "assets/images/photos/waste-management.webp",
+      "bytes": 77382,
+      "sha256": "e950346bedffab0d385ce4f6f4555121487b00a7fe2ce44cb1e9fd3b3bc6121c",
+      "usedBy": [
+        "solutions.html",
+        "waste-management.html"
+      ]
+    },
+    {
+      "source": "assets/img/platform/platform-ai.jpg",
+      "target": "assets/images/platform/platform-ai.jpg",
+      "bytes": 34211,
+      "sha256": "42e25e862a0e2b46b31b91ff26d6589dfd07fceb7e904421dccdffe038239c69",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/platform/platform-api.jpg",
+      "target": "assets/images/platform/platform-api.jpg",
+      "bytes": 31296,
+      "sha256": "988c9b5c44c4b3396daf8c93502b8959f4bffcce75c936afaa7f1c20fcc506c3",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/platform/platform-cal.jpg",
+      "target": "assets/images/platform/platform-cal.jpg",
+      "bytes": 22942,
+      "sha256": "b780db865d49779121dcd8cc6e667ef01d41c14d5fcf89a2eea159c6c2ca9ef3",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/platform/platform-crm.jpg",
+      "target": "assets/images/platform/platform-crm.jpg",
+      "bytes": 38224,
+      "sha256": "ac7c6d19a85ee129808486ae4d099d11de7c28cfb6c5280eacd75fcba60410a5",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/platform/platform-fin.jpg",
+      "target": "assets/images/platform/platform-fin.jpg",
+      "bytes": 33191,
+      "sha256": "d7283f82ca099ede39f311b2b533eaab7c4346006b514403ac8bc5a45970393c",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/platform/platform-int.jpg",
+      "target": "assets/images/platform/platform-int.jpg",
+      "bytes": 49822,
+      "sha256": "04c35233106f5f3d089163824dab73e470d121127fffa7897fcc3868ec9f2c8d",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/platform/platform-portal.jpg",
+      "target": "assets/images/platform/platform-portal.jpg",
+      "bytes": 28215,
+      "sha256": "477414a69f856203ee616786b22591e7e64df74000398a32fe844b82f9b5736c",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/platform/platform-res.jpg",
+      "target": "assets/images/platform/platform-res.jpg",
+      "bytes": 59538,
+      "sha256": "d211b9e8f0a1b351ea49473528aa42428d48286177e73a6d1287280234684d97",
+      "usedBy": [
+        "platform.html"
+      ]
+    },
+    {
+      "source": "assets/img/services/service-appts.webp",
+      "target": "assets/images/solutions/service-appts.webp",
+      "bytes": 30494,
+      "sha256": "c1ce1fea80ab9acaa224160592b51ff3b5b3e846298d97e3cbc9ab6a1b3a3aac",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/services/service-cemetery.webp",
+      "target": "assets/images/solutions/service-cemetery.webp",
+      "bytes": 111248,
+      "sha256": "20eb10fe3a7d9a1043ec3c8c5dd66f58e12b29fd8921145a6128d9fe50f83179",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/services/service-events.webp",
+      "target": "assets/images/solutions/service-events.webp",
+      "bytes": 65264,
+      "sha256": "924c65372b96a111c7f0c1f081aa38833694a71a7cffade6c2560d765574d85a",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/services/service-iconic.webp",
+      "target": "assets/images/solutions/service-iconic.webp",
+      "bytes": 66796,
+      "sha256": "7cc354fe2ecb6a6ee7a8dbb6a8f782a28844e5e5bcafdcaa889deb9a937d2d61",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/services/service-permits.webp",
+      "target": "assets/images/solutions/service-permits.webp",
+      "bytes": 44114,
+      "sha256": "175d4d55a5f3ebd82f1c9c0785e1ed383b65c8d6b538457e53f47f126512e362",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/services/service-schools.webp",
+      "target": "assets/images/solutions/service-schools.webp",
+      "bytes": 55474,
+      "sha256": "a85347a5a4690cb71c5592fa4633c3f4802a7d5a647ea293cd82fb9b9ff47239",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/services/service-tickets.webp",
+      "target": "assets/images/solutions/service-tickets.webp",
+      "bytes": 45546,
+      "sha256": "ce0c0f90165265c4dc1265605bece78fa78167afb41201da2dd4f832c84e0a08",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/services/service-venues.webp",
+      "target": "assets/images/solutions/service-venues.webp",
+      "bytes": 65000,
+      "sha256": "3c90cd7a9d476edafbc01bcf79740f36cf2d9bd7f728cfe5b26cfec04c060269",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/services/service-waste.webp",
+      "target": "assets/images/solutions/service-waste.webp",
+      "bytes": 65580,
+      "sha256": "3141d567171910a7f56b97c08204400f3f67eb5df6818c29819f7885ef596a6d",
+      "usedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/img/team/ganesh-uthara.jpg",
+      "target": "assets/images/team/ganesh-uthara.jpg",
+      "bytes": 25774,
+      "sha256": "385b4dad0824132f18bdf10ed08668a3c2c4fe9d4cbf23d27de6481c018f6246",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "assets/img/team/jon-gustafsson.jpg",
+      "target": "assets/images/team/jon-gustafsson.jpg",
+      "bytes": 27537,
+      "sha256": "85614ee1447c94bdb1f829f416507bd9a6bb916b2d8da46cf42ab0cda5010a9d",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "assets/img/team/michael-anselm.jpg",
+      "target": "assets/images/team/michael-anselm.jpg",
+      "bytes": 25123,
+      "sha256": "949f8a1be8f3cc5dd03a608758e22b02212b82c5466834a81f4b4e9ba7771bea",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "assets/img/team/nadith-kudagama.jpg",
+      "target": "assets/images/team/nadith-kudagama.jpg",
+      "bytes": 32913,
+      "sha256": "ff3481a085806edb35501c4fd1e5acfd7603e9847be85efcd250619121a7f48c",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "assets/img/team/richard-phillips.jpg",
+      "target": "assets/images/team/richard-phillips.jpg",
+      "bytes": 25084,
+      "sha256": "d22eae8bad47e5bdc2a5fb8ae3e3a768baa006a041ba0a9d519e2187dfbb7903",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "assets/img/team/shantha-ruban.jpg",
+      "target": "assets/images/team/shantha-ruban.jpg",
+      "bytes": 29179,
+      "sha256": "0f4bb30cb74c873b104c245573f32ce9e0da68ff2a3a17c433bd378d2a258634",
+      "usedBy": [
+        "company.html"
+      ]
+    },
+    {
+      "source": "logo.png",
+      "target": "logo.png",
+      "bytes": 10967,
+      "sha256": "7395b479646284baf2f3c69c85224d218cbec88be38bb231eb071d48acbb458b",
+      "usedBy": []
+    },
+    {
+      "source": "media/optimogov-platform-explainer.mp4",
+      "target": "media/optimogov-platform-explainer.mp4",
+      "bytes": 20830835,
+      "sha256": "14c137138d33717e3056bc5f59c7714630942bbce88c85545f7ed777fdd11492",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "media/optimogov-platform-overview.pdf",
+      "target": "media/optimogov-platform-overview.pdf",
+      "bytes": 1848292,
+      "sha256": "46f3828e2bbd1885735a23c382990bc0f70a0082cfdeb402c3b0fd46175531f0",
+      "usedBy": [
+        "resources.html"
+      ]
+    },
+    {
+      "source": "og-image.jpg",
+      "target": "og-image.jpg",
+      "bytes": 62491,
+      "sha256": "c13a45490d4527301ab57bdcbf1159d995040adaf4a35cc059cfa02f25879f87",
+      "usedBy": []
+    },
+    {
+      "source": "robots.txt",
+      "target": "robots.txt",
+      "bytes": 67,
+      "sha256": "9ce6ba24d73c5caf78560a63eb7e63324eb4928f701d0fce4ac0f77ad8a11013",
+      "usedBy": []
+    }
+  ]
+}

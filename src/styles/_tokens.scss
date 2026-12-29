@@ -1,0 +1,29 @@
+// Brand values taken from the approved design (assets/css/shared.css and page styles).
+:root {
+  color-scheme: light;
+
+  --color-yellow: #fdd800;
+  --color-yellow-tint: #fff6bf;
+  --color-ink: #1b232d;
+  --color-white: #fff;
+  --color-surface: #f8f8f8;
+  --color-surface-warm: #f6f6f4;
+  --color-surface-hover: #f4f4f2;
+  --color-muted: #5c6672;
+  --color-heading-muted: #858d97;
+  --color-numeral: #a2a9b1;
+  --color-line: #e7e9ec;
+  --color-line-warm: #ecedea;
+  --color-green: #2e7d4f;
+
+  --shadow-panel: 0 30px 70px -28px rgb(27 35 45 / 28%), 0 2px 6px rgb(27 35 45 / 5%);
+  --shadow-button: 0 10px 24px -10px rgb(253 216 0 / 90%);
+  --shadow-button-hover: 0 16px 30px -12px rgb(220 180 0 / 90%);
+
+  --radius-pill: 999px;
+  --radius-control: 14px;
+  --radius-card: 24px;
+
+  --gutter: max(5vw, 16px);
+  --header-height: 84px;
+}

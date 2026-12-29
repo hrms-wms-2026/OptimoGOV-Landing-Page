@@ -1,0 +1,20 @@
+{
+  "form": "health-check",
+  "subject": "Health Check report: Example Council, score 100/100",
+  "firstname": "Sam",
+  "lastname": "Lee",
+  "email": "sam@example.gov.au",
+  "company": "Example Council",
+  "jobtitle": "",
+  "score": 100,
+  "band": "Leading the way",
+  "services": "halls",
+  "quick_wins": "",
+  "answers": "How do people find out if a space is free? = They see live availability online | How do people make a booking? = Simple bookings are booked and confirmed online | How do you collect public liability insurance and other documents? = Uploaded with the booking, with expiry dates tracked | How do people pay hire fees and charges? = Online, when they book | How do requests that need a check get approved? = Rules send each request to the right person automatically | How do you manage bonds, keys and access for halls? = Bonds and access codes are handled in the booking | How do bookings reach finance and your reports? = Automatically, and reports take a few clicks",
+  "page": "/health-check.html",
+  "source": {
+    "landing_page": "/health-check.html",
+    "referrer": "",
+    "first_seen": "2026-12-29T06:25:12.171Z"
+  }
+}

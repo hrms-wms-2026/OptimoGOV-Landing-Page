@@ -1,0 +1,8 @@
+/dist
+/.angular
+/coverage
+/public
+/docs/source
+/docs/page-inventory.md
+/tests/fixtures
+package-lock.json

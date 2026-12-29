@@ -1,0 +1,59 @@
+{
+  "name": "optimo-landing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.21.3",
+  "engines": {
+    "node": ">=24.15.0 <25",
+    "npm": ">=11"
+  },
+  "scripts": {
+    "start": "ng serve",
+    "prebuild": "npm run check:pages && npm run sitemap",
+    "build": "ng build",
+    "postbuild": "npm run check:build",
+    "serve": "node dist/optimo-landing/server/server.mjs",
+    "check:pages": "node scripts/check-page-inventory.ts",
+    "check:build": "node scripts/verify-build.ts",
+    "sitemap": "node scripts/generate-sitemap.ts",
+    "docs:inventory": "node scripts/check-page-inventory.ts --write",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "ngc -p tsconfig.app.json --noEmit && tsc -p tsconfig.tools.json",
+    "test": "ng test --no-watch",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@angular/common": "22.3.4",
+    "@angular/compiler": "22.3.4",
+    "@angular/core": "22.3.4",
+    "@angular/forms": "22.3.4",
+    "@angular/platform-browser": "22.3.4",
+    "@angular/platform-server": "22.3.4",
+    "@angular/router": "22.3.4",
+    "@angular/ssr": "22.3.2",
+    "express": "5.3.0",
+    "rxjs": "7.8.2",
+    "tslib": "2.9.1"
+  },
+  "devDependencies": {
+    "@angular/build": "22.3.2",
+    "@angular/cli": "22.3.2",
+    "@angular/compiler-cli": "22.3.4",
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.63.0",
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.5",
+    "angular-eslint": "22.9.0",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "jsdom": "31.3.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.79.0",
+    "vitest": "5.1.2"
+  }
+}

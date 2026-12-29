@@ -1,0 +1,2816 @@
+{
+  "count": 59,
+  "pages": [
+    {
+      "file": "404.html",
+      "title": "Page not found | OptimoGov",
+      "description": "This page has moved. Find OptimoGov solutions or get in touch.",
+      "canonical": null,
+      "noindex": true,
+      "h1": "This page has moved or gone.",
+      "sections": [
+        "nf"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent"
+      ],
+      "mainLinks": [
+        "company.html",
+        "contact.html#enquire",
+        "index.html",
+        "platform.html",
+        "resources.html",
+        "solutions.html",
+        "why.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png"
+      ]
+    },
+    {
+      "file": "accessibility.html",
+      "title": "Accessibility | OptimoGov",
+      "description": "How we make the OptimoGov website easy to use, and how to ask for another format.",
+      "canonical": "https://optimogov.com/accessibility.html",
+      "noindex": false,
+      "h1": "Accessibility. Built for everyone.",
+      "sections": [
+        "lg2",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "accessibility.html",
+        "contact.html",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "privacy.html",
+        "security.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png"
+      ]
+    },
+    {
+      "file": "activities-experiences.html",
+      "title": "Activities & experiences | Iconic Venues | OptimoGov",
+      "description": "Activities & experiences on OptimoGov: Book an activity or experience and allocate the equipment, instructors or supervisors needed to deliver it.",
+      "canonical": "https://optimogov.com/activities-experiences.html",
+      "noindex": false,
+      "h1": "Your flagship places, fully run. Activities & experiences",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=iconic",
+        "contact.html?topic=pricing#enquire",
+        "hospitality-management.html",
+        "iconic-ticketing.html",
+        "iconic-venue-hire.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/activities-experiences.webp"
+      ]
+    },
+    {
+      "file": "banners-advertisements.html",
+      "title": "Banners & advertisements | Venue & Space Management | OptimoGov",
+      "description": "Banners & advertisements on OptimoGov: Manage bookings and applications for council-controlled advertising and banner locations.",
+      "canonical": "https://optimogov.com/banners-advertisements.html",
+      "noindex": false,
+      "h1": "Hire the place. Banners & advertisements",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "camping.html",
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/banners-advertisements.jpg"
+      ]
+    },
+    {
+      "file": "bulky-waste.html",
+      "title": "Bulky waste collection | Waste Management | OptimoGov",
+      "description": "Bulky waste collection on OptimoGov: Bring the collection request, relevant policy, payment and operational delivery into a connected resident service.",
+      "canonical": "https://optimogov.com/bulky-waste.html",
+      "noindex": false,
+      "h1": "Collections made simple. Bulky waste collection",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=waste",
+        "contact.html?topic=pricing#enquire",
+        "general-waste.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566",
+        "waste-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/bulky-waste-collection.webp"
+      ]
+    },
+    {
+      "file": "camping.html",
+      "title": "Camping | Venue & Space Management | OptimoGov",
+      "description": "Camping on OptimoGov: Configure camping journeys around the sites and operating rules managed by your authority.",
+      "canonical": "https://optimogov.com/camping.html",
+      "noindex": false,
+      "h1": "Hire the place. Camping",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/camping.jpg"
+      ]
+    },
+    {
+      "file": "casual-sports.html",
+      "title": "Casual sports & recreation | Venue & Space Management | OptimoGov",
+      "description": "Casual sports & recreation on OptimoGov: A dedicated booking journey for casual use of courts, grounds and recreation facilities.",
+      "canonical": "https://optimogov.com/casual-sports.html",
+      "noindex": false,
+      "h1": "Hire the place. Casual sports & recreation",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/casual-sports-recreation.webp"
+      ]
+    },
+    {
+      "file": "cemetery-management.html",
+      "title": "Cemetery Management | OptimoGov",
+      "description": "Cemetery Management on OptimoGov: Respectful, organised records and services for families.",
+      "canonical": "https://optimogov.com/cemetery-management.html",
+      "noindex": false,
+      "h1": "Handled with care. Cemetery Management",
+      "sections": [
+        "sdh",
+        "sec sdx",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=cemetery",
+        "contact.html?topic=pricing#enquire",
+        "event-management.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "schools-education.html",
+        "solutions.html",
+        "staff-appointments.html",
+        "tel:+61390154566",
+        "ticketing-courses-classes.html",
+        "venue-space-management.html",
+        "waste-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/cemetery-management.webp"
+      ]
+    },
+    {
+      "file": "community-venues.html",
+      "title": "Community venues | Venue & Space Management | OptimoGov",
+      "description": "Community venues on OptimoGov: Hire halls and rooms with the relevant policy, pricing and services built into the journey.",
+      "canonical": "https://optimogov.com/community-venues.html",
+      "noindex": false,
+      "h1": "Hire the place. Community venues",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "casual-sports.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/community-venues.webp"
+      ]
+    },
+    {
+      "file": "company.html",
+      "title": "About us | OptimoGov",
+      "description": "Meet the leadership team behind OptimoGov, and find out how to partner or invest with us.",
+      "canonical": "https://optimogov.com/company.html",
+      "noindex": false,
+      "h1": "About us. Built for local government.",
+      "sections": [
+        "ch2",
+        "sec",
+        "sec ab-story",
+        "sec ab-val",
+        "sec ab-loc",
+        "sec tsec",
+        "sec",
+        "sec",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html?topic=pricing#enquire",
+        "https://www.linkedin.com/in/ganesh-uthara-8874a968/",
+        "https://www.linkedin.com/in/jon-gustafsson-7b23176/",
+        "https://www.linkedin.com/in/michael-anselm-772b09204/",
+        "https://www.linkedin.com/in/nadithkudagama/",
+        "https://www.linkedin.com/in/richardphillips-info/",
+        "https://www.linkedin.com/in/shantha-ruban-23814886/",
+        "investor-enquiries.html",
+        "mailto:enquiry@optimogov.com",
+        "partners-ambassadors.html",
+        "tel:+61390154566",
+        "why.html"
+      ],
+      "assets": [
+        "assets/img/awards/corporate-livewire-innovation-and-excellence.png",
+        "assets/img/awards/corporate-vision-technology-innovator-awards.png",
+        "assets/img/awards/global-100-2021-winner-badge.png",
+        "assets/img/awards/west-london-business-awards-2023-winner.png",
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-project-team-planning-together-around-a.webp",
+        "assets/img/photos/a-team-meeting-around-a-table.webp",
+        "assets/img/photos/sydney-harbour-with-the-opera-house-and-city.webp",
+        "assets/img/photos/the-brisbane-city-skyline-over-the-brisbane.webp",
+        "assets/img/photos/the-colombo-skyline-and-lotus-tower-at-dusk.webp",
+        "assets/img/photos/tower-bridge-and-the-river-thames-in-london.webp",
+        "assets/img/photos/two-people-shaking-hands.jpg",
+        "assets/img/team/ganesh-uthara.jpg",
+        "assets/img/team/jon-gustafsson.jpg",
+        "assets/img/team/michael-anselm.jpg",
+        "assets/img/team/nadith-kudagama.jpg",
+        "assets/img/team/richard-phillips.jpg",
+        "assets/img/team/shantha-ruban.jpg"
+      ]
+    },
+    {
+      "file": "contact.html",
+      "title": "Contact | OptimoGov",
+      "description": "Book a demo or send an enquiry to the OptimoGov team. We reply within one business day.",
+      "canonical": "https://optimogov.com/contact.html",
+      "noindex": false,
+      "h1": "Let's talk about your council.",
+      "sections": [
+        "ct3"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "demo form",
+        "enquiry form"
+      ],
+      "mainLinks": [
+        "index.html",
+        "mailto:enquiry@optimogov.com",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-smiling-support-team-member-wearing-a.webp"
+      ]
+    },
+    {
+      "file": "council-events.html",
+      "title": "Council-run events | Event Management | OptimoGov",
+      "description": "Council-run events on OptimoGov: Plan and deliver council events with the operational information, resources and service requirements connected. Examples...",
+      "canonical": "https://optimogov.com/council-events.html",
+      "noindex": false,
+      "h1": "Run the event. Council-run events",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=events",
+        "contact.html?topic=pricing#enquire",
+        "event-management.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566",
+        "third-party-events.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/council-run-events.webp"
+      ]
+    },
+    {
+      "file": "courses-classes.html",
+      "title": "Courses and classes registration | Ticketing, Courses & Classes | OptimoGov",
+      "description": "Courses and classes registration on OptimoGov: Specialised enrolment for programs such as yoga or catering classes. Connect participants, instructors,...",
+      "canonical": "https://optimogov.com/courses-classes.html",
+      "noindex": false,
+      "h1": "Ticket and register attendees. Courses and classes registration",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=tickets",
+        "contact.html?topic=pricing#enquire",
+        "event-ticketing.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566",
+        "ticketing-courses-classes.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/courses-and-classes-registration.webp"
+      ]
+    },
+    {
+      "file": "event-management.html",
+      "title": "Event Management | OptimoGov",
+      "description": "Event Management on OptimoGov: Deliver your own events and support the organisers who run theirs.",
+      "canonical": "https://optimogov.com/event-management.html",
+      "noindex": false,
+      "h1": "Run the event. Event Management",
+      "sections": [
+        "sdh",
+        "sec ars",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "cemetery-management.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=events",
+        "contact.html?topic=pricing#enquire",
+        "council-events.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "schools-education.html",
+        "solutions.html",
+        "staff-appointments.html",
+        "tel:+61390154566",
+        "third-party-events.html",
+        "ticketing-courses-classes.html",
+        "venue-space-management.html",
+        "waste-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/council-run-events.webp",
+        "assets/img/photos/event-management-2.webp",
+        "assets/img/photos/event-management.webp"
+      ]
+    },
+    {
+      "file": "event-ticketing.html",
+      "title": "Event ticketing | Ticketing, Courses & Classes | OptimoGov",
+      "description": "Event ticketing on OptimoGov: Connect event ticket purchase or reservation with electronic ticket delivery, admission and attendance. Support performing...",
+      "canonical": "https://optimogov.com/event-ticketing.html",
+      "noindex": false,
+      "h1": "Ticket and register attendees. Event ticketing",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=tickets",
+        "contact.html?topic=pricing#enquire",
+        "courses-classes.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566",
+        "ticketing-courses-classes.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/event-ticketing.webp"
+      ]
+    },
+    {
+      "file": "general-waste.html",
+      "title": "General waste collection (bin collection) | Waste Management | OptimoGov",
+      "description": "General waste collection (bin collection) on OptimoGov: Connect customer service information with general waste collection operations, configured to the...",
+      "canonical": "https://optimogov.com/general-waste.html",
+      "noindex": false,
+      "h1": "Collections made simple. General waste collection (bin collection)",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "bulky-waste.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=waste",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566",
+        "waste-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/general-waste-collection-bin-collection.webp"
+      ]
+    },
+    {
+      "file": "health-check.html",
+      "title": "Booking Health Check | OptimoGov",
+      "description": "Free for councils: a two-minute Booking Health Check. Get your score, three quick wins and a PDF report to share with your team.",
+      "canonical": "https://optimogov.com/health-check.html",
+      "noindex": false,
+      "h1": "How easy is it for your community to book with you?",
+      "sections": [
+        "sdh hch",
+        "sec hcs",
+        "sec",
+        "sec hcst",
+        "sec",
+        "sec",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal",
+        "health check"
+      ],
+      "mainLinks": [
+        "#top-check",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?source=health-check",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "privacy.html",
+        "resources.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-library-study-space.webp",
+        "assets/img/photos/people-relaxing-in-a-park.webp",
+        "assets/img/photos/players-on-a-council-sports-ground.webp"
+      ]
+    },
+    {
+      "file": "hospitality-management.html",
+      "title": "Hospitality management | Iconic Venues | OptimoGov",
+      "description": "Hospitality management on OptimoGov: Connect the entire hospitality supply chain, including B2B and B2C. Create premium packages and connect inventory,...",
+      "canonical": "https://optimogov.com/hospitality-management.html",
+      "noindex": false,
+      "h1": "Your flagship places, fully run. Hospitality management",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "activities-experiences.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=iconic",
+        "contact.html?topic=pricing#enquire",
+        "iconic-ticketing.html",
+        "iconic-venue-hire.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/hospitality-management.webp"
+      ]
+    },
+    {
+      "file": "how-to-buy.html",
+      "title": "How to buy | OptimoGov",
+      "description": "How councils buy OptimoGov: tender, quote, expression of interest or procurement panel, with pricing in writing and a fixed-price implementation.",
+      "canonical": "https://optimogov.com/how-to-buy.html",
+      "noindex": false,
+      "h1": "Simple to buy. How to buy",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec pjs",
+        "sec scs",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?topic=pricing#enquire",
+        "implementation.html",
+        "integrations.html",
+        "mailto:enquiry@optimogov.com",
+        "resources.html",
+        "resources.html#stories",
+        "security.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-team-meeting-around-a-whiteboard-in-a.webp"
+      ]
+    },
+    {
+      "file": "iconic-ticketing.html",
+      "title": "Ticketing | Iconic Venues | OptimoGov",
+      "description": "Ticketing on OptimoGov: Manage admission from online sale or reservation through electronic delivery and entry. Configure reserved seating and membership...",
+      "canonical": "https://optimogov.com/iconic-ticketing.html",
+      "noindex": false,
+      "h1": "Your flagship places, fully run. Ticketing",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "activities-experiences.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=iconic",
+        "contact.html?topic=pricing#enquire",
+        "hospitality-management.html",
+        "iconic-venue-hire.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/ticketing.jpg"
+      ]
+    },
+    {
+      "file": "iconic-venue-hire.html",
+      "title": "Venue & space management | Iconic Venues | OptimoGov",
+      "description": "Venue & space management on OptimoGov: Hire spaces for private events and offer relevant catering, cleaning and engineering services within a venue package.",
+      "canonical": "https://optimogov.com/iconic-venue-hire.html",
+      "noindex": false,
+      "h1": "Your flagship places, fully run. Venue & space management",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "activities-experiences.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=iconic",
+        "contact.html?topic=pricing#enquire",
+        "hospitality-management.html",
+        "iconic-ticketing.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/venue-space-management.webp"
+      ]
+    },
+    {
+      "file": "iconic-venues.html",
+      "title": "Iconic Venues | OptimoGov",
+      "description": "Iconic Venues on OptimoGov: More than venue hire: hospitality, membership, ticketing and experiences for your landmark venue, in one place.",
+      "canonical": "https://optimogov.com/iconic-venues.html",
+      "noindex": false,
+      "h1": "Your flagship places, fully run. Iconic Venues",
+      "sections": [
+        "sdh",
+        "sec ars",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "activities-experiences.html",
+        "cemetery-management.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=iconic",
+        "contact.html?topic=pricing#enquire",
+        "event-management.html",
+        "hospitality-management.html",
+        "iconic-ticketing.html",
+        "iconic-venue-hire.html",
+        "mailto:enquiry@optimogov.com",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "schools-education.html",
+        "solutions.html",
+        "staff-appointments.html",
+        "tel:+61390154566",
+        "ticketing-courses-classes.html",
+        "venue-space-management.html",
+        "waste-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/activities-experiences.webp",
+        "assets/img/photos/hospitality-management.webp",
+        "assets/img/photos/iconic-venues-2.webp",
+        "assets/img/photos/iconic-venues.webp",
+        "assets/img/photos/ticketing.jpg",
+        "assets/img/photos/venue-space-management.webp"
+      ]
+    },
+    {
+      "file": "implementation.html",
+      "title": "Implementation | OptimoGov",
+      "description": "How OptimoGov implementations run: plan, configure, migrate, integrate, train and go live. Recent implementations are 60% faster, with a 100% go-live record.",
+      "canonical": "https://optimogov.com/implementation.html",
+      "noindex": false,
+      "h1": "Live in weeks. Implementation",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec scs",
+        "sec scs",
+        "sec",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "security.html",
+        "support.html",
+        "tel:+61390154566",
+        "why.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-project-team-planning-together-in-a-bright.webp"
+      ]
+    },
+    {
+      "file": "index.html",
+      "title": "OptimoGov | The platform for council bookings, events and services",
+      "description": "Proven, ready-made software for the council services you deliver, for local and state government. Start with what you need and add more on the same platform.",
+      "canonical": "https://optimogov.com/",
+      "noindex": false,
+      "h1": "The ultimate platform.Purpose-built for government.",
+      "sections": [
+        "hero",
+        "sol",
+        "logos",
+        "ult",
+        "hpl",
+        "hrs",
+        "hcb",
+        "why",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "hero carousel",
+        "service drawers",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "#solutions",
+        "company.html#awards",
+        "contact.html",
+        "contact.html?topic=pricing#enquire",
+        "health-check.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html",
+        "resources.html#stories",
+        "solutions.html",
+        "story-cardinia.html",
+        "story-christchurch.html",
+        "story-toowoomba.html",
+        "tel:+61390154566",
+        "why.html"
+      ],
+      "assets": [
+        "assets/img/awards/corporate-livewire-innovation-and-excellence.png",
+        "assets/img/awards/corporate-vision-technology-innovator-awards.png",
+        "assets/img/awards/global-100-2021-winner-badge.png",
+        "assets/img/awards/iso-27001-logo.png",
+        "assets/img/awards/pci-dss-logo.png",
+        "assets/img/awards/soc-1-type-i-logo.png",
+        "assets/img/awards/soc-2-type-ii-logo.png",
+        "assets/img/awards/west-london-business-awards-2023-winner.png",
+        "assets/img/clients/christchurch-city-council.png",
+        "assets/img/clients/city-of-melbourne.png",
+        "assets/img/clients/city-of-port-phillip.png",
+        "assets/img/clients/city-of-stonnington.png",
+        "assets/img/clients/city-of-sydney.png",
+        "assets/img/clients/inner-west-council.png",
+        "assets/img/clients/mildura-rural-city-council.png",
+        "assets/img/clients/northern-beaches-council.png",
+        "assets/img/clients/penrith-city-council.png",
+        "assets/img/clients/wyndham-city-council.png",
+        "assets/img/hero/hero-appts.webp",
+        "assets/img/hero/hero-cemetery.webp",
+        "assets/img/hero/hero-events.webp",
+        "assets/img/hero/hero-iconic.webp",
+        "assets/img/hero/hero-permits.webp",
+        "assets/img/hero/hero-schools.webp",
+        "assets/img/hero/hero-tickets.webp",
+        "assets/img/hero/hero-venues.webp",
+        "assets/img/hero/hero-waste.webp",
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-bright-meeting-room-with-chairs-and-tall.webp",
+        "assets/img/photos/a-community-football-team-training-on-a.webp",
+        "assets/img/photos/a-row-of-heritage-shopfronts-against-a-blue.webp",
+        "assets/img/photos/a-theatre-with-rows-of-red-seats-facing-the.webp",
+        "assets/img/photos/two-people-setting-up-tables-and-chairs-in-a.webp",
+        "assets/img/services/service-appts.webp",
+        "assets/img/services/service-cemetery.webp",
+        "assets/img/services/service-events.webp",
+        "assets/img/services/service-iconic.webp",
+        "assets/img/services/service-permits.webp",
+        "assets/img/services/service-schools.webp",
+        "assets/img/services/service-tickets.webp",
+        "assets/img/services/service-venues.webp",
+        "assets/img/services/service-waste.webp"
+      ]
+    },
+    {
+      "file": "integrations.html",
+      "title": "Integrations | OptimoGov",
+      "description": "OptimoGov integrates with council finance, payment, CRM, identity and records systems, including TechnologyOne, SAP, Oracle, Salesforce, Dynamics 365 and...",
+      "canonical": "https://optimogov.com/integrations.html",
+      "noindex": false,
+      "h1": "Connected to your systems. Integrations",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec",
+        "sec scs",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?topic=pricing#enquire",
+        "how-to-buy.html",
+        "implementation.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html",
+        "security.html",
+        "story-cardinia.html",
+        "story-christchurch.html",
+        "story-toowoomba.html",
+        "story-wyndham.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-person-working-on-a-laptop-at-a-white-desk.webp"
+      ]
+    },
+    {
+      "file": "internal-bookings.html",
+      "title": "Internal bookings | Venue & Space Management | OptimoGov",
+      "description": "Internal bookings on OptimoGov: Coordinate internal use alongside public bookings on the same platform.",
+      "canonical": "https://optimogov.com/internal-bookings.html",
+      "noindex": false,
+      "h1": "Hire the place. Internal bookings",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/internal-bookings.webp"
+      ]
+    },
+    {
+      "file": "investor-enquiries.html",
+      "title": "Investor enquiries | OptimoGov",
+      "description": "Talk to OptimoGov about the next phase of international growth: one proven platform used by 60+ local governments since 2004.",
+      "canonical": "https://optimogov.com/investor-enquiries.html",
+      "noindex": false,
+      "h1": "Grow with us. Investor enquiries",
+      "sections": [
+        "sdh",
+        "sec",
+        "sec pqs",
+        "sec pjs",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "company.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?topic=investor#enquire",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "partners-ambassadors.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-team-meeting-around-a-table.webp"
+      ]
+    },
+    {
+      "file": "library-rooms.html",
+      "title": "Library rooms | Venue & Space Management | OptimoGov",
+      "description": "Library rooms on OptimoGov: Specialist room booking that respects each library branch and its operating rules.",
+      "canonical": "https://optimogov.com/library-rooms.html",
+      "noindex": false,
+      "h1": "Hire the place. Library rooms",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/library-rooms.webp"
+      ]
+    },
+    {
+      "file": "parks-open-spaces.html",
+      "title": "Parks & open spaces | Venue & Space Management | OptimoGov",
+      "description": "Parks & open spaces on OptimoGov: Manage hire and approved use of parks, reserves and public open spaces.",
+      "canonical": "https://optimogov.com/parks-open-spaces.html",
+      "noindex": false,
+      "h1": "Hire the place. Parks & open spaces",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/parks-open-spaces.webp"
+      ]
+    },
+    {
+      "file": "partners-ambassadors.html",
+      "title": "Partners & ambassadors | OptimoGov",
+      "description": "Partner with OptimoGov: introduce councils as an ambassador, or bring delivery and technology expertise. Terms agreed up front.",
+      "canonical": "https://optimogov.com/partners-ambassadors.html",
+      "noindex": false,
+      "h1": "Work with us. Partners & ambassadors",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec",
+        "sec pjs",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "company.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?topic=partnering#enquire",
+        "contact.html?topic=pricing#enquire",
+        "investor-enquiries.html",
+        "mailto:enquiry@optimogov.com",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/two-people-shaking-hands.jpg"
+      ]
+    },
+    {
+      "file": "planning-approvals-permits.html",
+      "title": "Planning, Approvals & Permits | OptimoGov",
+      "description": "Planning, Approvals & Permits on OptimoGov: Take applications online and move each one from assessment to approval.",
+      "canonical": "https://optimogov.com/planning-approvals-permits.html",
+      "noindex": false,
+      "h1": "Regulatory applications and licences. Planning, Approvals & Permits",
+      "sections": [
+        "sdh",
+        "sec sdo",
+        "sec sdx",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "cemetery-management.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=permits",
+        "contact.html?topic=pricing#enquire",
+        "event-management.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "schools-education.html",
+        "solutions.html",
+        "staff-appointments.html",
+        "tel:+61390154566",
+        "ticketing-courses-classes.html",
+        "venue-space-management.html",
+        "waste-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/planning-approvals-permits.webp"
+      ]
+    },
+    {
+      "file": "platform.html",
+      "title": "Platform | OptimoGov",
+      "description": "One platform for every service you run, from hall hire and schools to iconic venues and waste collection, with shared records, portals, payments, reporting and integrations.",
+      "canonical": "https://optimogov.com/platform.html",
+      "noindex": false,
+      "h1": "One platform.Every service you run.",
+      "sections": [
+        "pg",
+        "blk",
+        "blk caps",
+        "blk scn",
+        "blk",
+        "blk nf",
+        "blk faq",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "#capabilities",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?topic=pricing#enquire",
+        "contact.html?topic=security#enquire",
+        "integrations.html",
+        "mailto:enquiry@optimogov.com",
+        "security.html",
+        "security.html#s-hosting",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/awards/iso-27001-logo.png",
+        "assets/img/awards/pci-dss-logo.png",
+        "assets/img/awards/soc-1-type-i-logo.png",
+        "assets/img/awards/soc-2-type-ii-logo.png",
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/aquatics-and-leisure.webp",
+        "assets/img/photos/community-halls.webp",
+        "assets/img/photos/events-and-markets.webp",
+        "assets/img/photos/library-rooms-2.webp",
+        "assets/img/photos/parks-and-open-spaces.webp",
+        "assets/img/photos/performing-arts.webp",
+        "assets/img/photos/waste-collection.webp",
+        "assets/img/platform/platform-ai.jpg",
+        "assets/img/platform/platform-api.jpg",
+        "assets/img/platform/platform-cal.jpg",
+        "assets/img/platform/platform-crm.jpg",
+        "assets/img/platform/platform-fin.jpg",
+        "assets/img/platform/platform-int.jpg",
+        "assets/img/platform/platform-portal.jpg",
+        "assets/img/platform/platform-res.jpg"
+      ]
+    },
+    {
+      "file": "privacy.html",
+      "title": "Privacy and data protection | OptimoGov",
+      "description": "How OptimoGov handles your information when you contact us or use this website.",
+      "canonical": "https://optimogov.com/privacy.html",
+      "noindex": false,
+      "h1": "Privacy and data protection",
+      "sections": [
+        "lg2",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "accessibility.html",
+        "contact.html",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "privacy.html",
+        "security.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png"
+      ]
+    },
+    {
+      "file": "railway-storage.html",
+      "title": "Railway storage | Venue & Space Management | OptimoGov",
+      "description": "Railway storage on OptimoGov: A dedicated solution for the booking and administration of council-managed railway storage, configured around the assets and...",
+      "canonical": "https://optimogov.com/railway-storage.html",
+      "noindex": false,
+      "h1": "Hire the place. Railway storage",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/railway-storage.jpg"
+      ]
+    },
+    {
+      "file": "resources.html",
+      "title": "Resources | OptimoGov",
+      "description": "Council stories, a short platform overview video and the OptimoGov platform brochure.",
+      "canonical": "https://optimogov.com/resources.html",
+      "noindex": false,
+      "h1": "Stories, videos and guides.",
+      "sections": [
+        "rh3",
+        "hcb hcbr",
+        "sec",
+        "sec",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "scroll reveal",
+        "brochure download"
+      ],
+      "mainLinks": [
+        "#brochure",
+        "#stories",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?topic=pricing#enquire",
+        "health-check.html",
+        "mailto:enquiry@optimogov.com",
+        "media/optimogov-platform-overview.pdf",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-community-festival-in-a-local-park.webp",
+        "assets/img/photos/cover-of-the-optimogov-platform-overview.webp",
+        "assets/img/photos/resources-10.webp",
+        "assets/img/photos/resources-11.webp",
+        "assets/img/photos/resources-12.webp",
+        "assets/img/photos/resources-13.webp",
+        "assets/img/photos/resources-2.webp",
+        "assets/img/photos/resources-3.webp",
+        "assets/img/photos/resources-4.jpg",
+        "assets/img/photos/resources-5.jpg",
+        "assets/img/photos/resources-6.jpg",
+        "assets/img/photos/resources-7.webp",
+        "assets/img/photos/resources-8.webp",
+        "assets/img/photos/resources-9.webp",
+        "assets/img/photos/resources.webp",
+        "media/optimogov-platform-explainer.mp4",
+        "media/optimogov-platform-overview.pdf"
+      ]
+    },
+    {
+      "file": "school-events.html",
+      "title": "School event management | Schools & Education | OptimoGov",
+      "description": "School event management on OptimoGov: Manage concerts, fundraising events, parents’ meetings and other school events. Sell tickets when the event raises...",
+      "canonical": "https://optimogov.com/school-events.html",
+      "noindex": false,
+      "h1": "Spaces and events across schools. School event management",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=schools",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "school-facilities.html",
+        "schools-education.html",
+        "solutions.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/school-event-management.webp"
+      ]
+    },
+    {
+      "file": "school-facilities.html",
+      "title": "Facility and space management for multiple schools | Schools & Education | OptimoGov",
+      "description": "Facility and space management for multiple schools on OptimoGov: Manage facilities and spaces across multiple schools. Provide the appropriate hire and...",
+      "canonical": "https://optimogov.com/school-facilities.html",
+      "noindex": false,
+      "h1": "Spaces and events across schools. Facility and space management for multiple schools",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=schools",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "school-events.html",
+        "schools-education.html",
+        "solutions.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/facility-and-space-management-for-multiple.webp"
+      ]
+    },
+    {
+      "file": "schools-education.html",
+      "title": "Schools & Education | OptimoGov",
+      "description": "Schools & Education on OptimoGov: Manage spaces across several schools from one place, share them with the community and run school events.",
+      "canonical": "https://optimogov.com/schools-education.html",
+      "noindex": false,
+      "h1": "Spaces and events across schools. Schools & Education",
+      "sections": [
+        "sdh",
+        "sec ars",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "cemetery-management.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=schools",
+        "contact.html?topic=pricing#enquire",
+        "event-management.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "school-events.html",
+        "school-facilities.html",
+        "solutions.html",
+        "staff-appointments.html",
+        "tel:+61390154566",
+        "ticketing-courses-classes.html",
+        "venue-space-management.html",
+        "waste-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/facility-and-space-management-for-multiple.webp",
+        "assets/img/photos/school-event-management.webp",
+        "assets/img/photos/schools-education.webp"
+      ]
+    },
+    {
+      "file": "seasonal-sports.html",
+      "title": "Seasonal sports allocations | Venue & Space Management | OptimoGov",
+      "description": "Seasonal sports allocations on OptimoGov: Manage seasonal applications and allocation of sports facilities for clubs and regular users.",
+      "canonical": "https://optimogov.com/seasonal-sports.html",
+      "noindex": false,
+      "h1": "Hire the place. Seasonal sports allocations",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/seasonal-sports-allocations.webp"
+      ]
+    },
+    {
+      "file": "security.html",
+      "title": "Security & compliance | OptimoGov",
+      "description": "OptimoGov security and compliance: ISO 27001 certified, SOC 2 Type II and SOC 1 reports, PCI DSS, quarterly penetration testing, 99.9% contracted...",
+      "canonical": "https://optimogov.com/security.html",
+      "noindex": false,
+      "h1": "Secure by design. Security & compliance",
+      "sections": [
+        "sdh",
+        "sec",
+        "sec sfig",
+        "sec scs",
+        "sec pjs",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?topic=pricing#enquire",
+        "contact.html?topic=security#enquire",
+        "implementation.html",
+        "mailto:enquiry@optimogov.com",
+        "support.html",
+        "tel:+61390154566",
+        "why.html"
+      ],
+      "assets": [
+        "assets/img/awards/iso-27001-logo.png",
+        "assets/img/awards/pci-dss-logo.png",
+        "assets/img/awards/soc-1-type-i-logo.png",
+        "assets/img/awards/soc-2-type-ii-logo.png",
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/server-racks-with-network-cables-in-a-data.webp"
+      ]
+    },
+    {
+      "file": "solutions.html",
+      "title": "Solutions | OptimoGov",
+      "description": "26 specialist solutions in 9 areas, on one platform: venues, events, ticketing, permits, schools, iconic venues, waste, cemeteries and staff appointments.",
+      "canonical": "https://optimogov.com/solutions.html",
+      "noindex": false,
+      "h1": "Specialist knowledge. Built into every solution.",
+      "sections": [
+        "sh",
+        "rows",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "#appts",
+        "#cemetery",
+        "#events",
+        "#iconic",
+        "#permits",
+        "#schools",
+        "#tickets",
+        "#venues",
+        "#waste",
+        "activities-experiences.html",
+        "banners-advertisements.html",
+        "bulky-waste.html",
+        "camping.html",
+        "casual-sports.html",
+        "cemetery-management.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html?solution=appts",
+        "contact.html?solution=cemetery",
+        "contact.html?solution=events",
+        "contact.html?solution=iconic",
+        "contact.html?solution=permits",
+        "contact.html?solution=schools",
+        "contact.html?solution=tickets",
+        "contact.html?solution=venues",
+        "contact.html?solution=waste",
+        "contact.html?topic=pricing#enquire",
+        "council-events.html",
+        "courses-classes.html",
+        "event-management.html",
+        "event-ticketing.html",
+        "general-waste.html",
+        "hospitality-management.html",
+        "iconic-ticketing.html",
+        "iconic-venue-hire.html",
+        "iconic-venues.html",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "railway-storage.html",
+        "school-events.html",
+        "school-facilities.html",
+        "schools-education.html",
+        "seasonal-sports.html",
+        "staff-appointments.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "third-party-events.html",
+        "ticketing-courses-classes.html",
+        "venue-space-management.html",
+        "waste-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/cemetery-management.webp",
+        "assets/img/photos/event-management.webp",
+        "assets/img/photos/iconic-venues.webp",
+        "assets/img/photos/planning-approvals-permits.webp",
+        "assets/img/photos/schools-education.webp",
+        "assets/img/photos/staff-appointments.webp",
+        "assets/img/photos/ticketing-courses-classes.webp",
+        "assets/img/photos/venue-space-management-2.webp",
+        "assets/img/photos/waste-management.webp"
+      ]
+    },
+    {
+      "file": "staff-appointments.html",
+      "title": "Staff Appointments | OptimoGov",
+      "description": "Staff Appointments on OptimoGov: Residents book advice sessions and services with your staff, online, by phone or in person.",
+      "canonical": "https://optimogov.com/staff-appointments.html",
+      "noindex": false,
+      "h1": "Time with your team. Staff Appointments",
+      "sections": [
+        "sdh",
+        "sec sdx",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "cemetery-management.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=appts",
+        "contact.html?topic=pricing#enquire",
+        "event-management.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "schools-education.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "ticketing-courses-classes.html",
+        "venue-space-management.html",
+        "waste-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/staff-appointments.webp"
+      ]
+    },
+    {
+      "file": "story-albury.html",
+      "title": "Albury City Council | OptimoGov council story",
+      "description": "Albury City Council on OptimoGov: Sporting grounds, parks, botanic gardens, community centres and meeting rooms, booked and managed together.",
+      "canonical": "https://optimogov.com/story-albury.html",
+      "noindex": false,
+      "h1": "32 venues, one platform. Albury City Council",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "resources.html#stories",
+        "seasonal-sports.html",
+        "story-cardinia.html",
+        "story-port-phillip.html",
+        "story-wyndham.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-family-sharing-a-picnic-in-a-park.webp"
+      ]
+    },
+    {
+      "file": "story-cardinia.html",
+      "title": "Cardinia Shire Council | OptimoGov council story",
+      "description": "Cardinia Shire Council on OptimoGov: Five business areas, 100+ venues and 300+ facilities moved from spreadsheets, phone calls and email onto one platform.",
+      "canonical": "https://optimogov.com/story-cardinia.html",
+      "noindex": false,
+      "h1": "Same-day confirmations. Cardinia Shire Council",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "courses-classes.html",
+        "internal-bookings.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "resources.html#stories",
+        "seasonal-sports.html",
+        "story-christchurch.html",
+        "story-toowoomba.html",
+        "story-wangaratta.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-theatre-with-rows-of-red-seats-facing-the-2.webp"
+      ]
+    },
+    {
+      "file": "story-christchurch.html",
+      "title": "Christchurch City Council | OptimoGov council story",
+      "description": "Christchurch City Council on OptimoGov: 276 locations and 1,620+ facilities across six kinds of council service, now on one platform.",
+      "canonical": "https://optimogov.com/story-christchurch.html",
+      "noindex": false,
+      "h1": "13,000+ bookings in ten weeks. Christchurch City Council",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "council-events.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "resources.html#stories",
+        "seasonal-sports.html",
+        "story-mildura-sp.html",
+        "story-toowoomba.html",
+        "story-wangaratta.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-row-of-heritage-shopfronts-against-a-blue-2.webp"
+      ]
+    },
+    {
+      "file": "story-mildura-rcc.html",
+      "title": "Mildura Rural City Council | OptimoGov council story",
+      "description": "Mildura Rural City Council on OptimoGov: The original Mildura rollout: venue bookings moved from a largely manual process to online venue management.",
+      "canonical": "https://optimogov.com/story-mildura-rcc.html",
+      "noindex": false,
+      "h1": "From manual to online. Mildura Rural City Council",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "resources.html#stories",
+        "story-albury.html",
+        "story-port-phillip.html",
+        "story-wyndham.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-community-football-team-training-on-a-2.webp"
+      ]
+    },
+    {
+      "file": "story-mildura-sp.html",
+      "title": "Mildura Sporting Precinct | OptimoGov council story",
+      "description": "Mildura Sporting Precinct on OptimoGov: Mildura Rural City Council's venues and one of the region's busiest sporting precincts, run side by side on...",
+      "canonical": "https://optimogov.com/story-mildura-sp.html",
+      "noindex": false,
+      "h1": "Two operations, one platform. Mildura Sporting Precinct",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "council-events.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "resources.html#stories",
+        "seasonal-sports.html",
+        "story-albury.html",
+        "story-mildura-rcc.html",
+        "story-port-phillip.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/an-indoor-sports-hall-with-a-basketball-hoop.webp"
+      ]
+    },
+    {
+      "file": "story-port-phillip.html",
+      "title": "City of Port Phillip | OptimoGov council story",
+      "description": "City of Port Phillip on OptimoGov: Community venues, town halls, the Esplanade Market, outdoor events and sport, on one platform.",
+      "canonical": "https://optimogov.com/story-port-phillip.html",
+      "noindex": false,
+      "h1": "On OptimoGov since 2020. City of Port Phillip",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "council-events.html",
+        "courses-classes.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "resources.html#stories",
+        "story-cardinia.html",
+        "story-christchurch.html",
+        "story-wyndham.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-heritage-theatre-building-lined-with-palm.webp"
+      ]
+    },
+    {
+      "file": "story-toowoomba.html",
+      "title": "Toowoomba Regional Council | OptimoGov council story",
+      "description": "Toowoomba Regional Council on OptimoGov: Phase one brought 12 community venues and 229 bookable assets onto one platform, live since 22 April 2026.",
+      "canonical": "https://optimogov.com/story-toowoomba.html",
+      "noindex": false,
+      "h1": "430+ bookings in month one. Toowoomba Regional Council",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "resources.html#stories",
+        "story-mildura-rcc.html",
+        "story-mildura-sp.html",
+        "story-wangaratta.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-bright-meeting-room-with-chairs-and-tall-2.webp"
+      ]
+    },
+    {
+      "file": "story-wangaratta.html",
+      "title": "Rural City of Wangaratta | OptimoGov council story",
+      "description": "Rural City of Wangaratta on OptimoGov: A council of about 30,000 people running 24 venues across four business areas, with the full booking lifecycle...",
+      "canonical": "https://optimogov.com/story-wangaratta.html",
+      "noindex": false,
+      "h1": "52 facilities, one platform. Rural City of Wangaratta",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "resources.html#stories",
+        "seasonal-sports.html",
+        "story-albury.html",
+        "story-mildura-rcc.html",
+        "story-mildura-sp.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/tennis-courts-seen-from-above.webp"
+      ]
+    },
+    {
+      "file": "story-wyndham.html",
+      "title": "Wyndham City Council | OptimoGov council story",
+      "description": "Wyndham City Council on OptimoGov: Online forms, paper forms and basic diaries replaced by one booking platform, serving 280,000+ residents.",
+      "canonical": "https://optimogov.com/story-wyndham.html",
+      "noindex": false,
+      "h1": "One platform for every centre. Wyndham City Council",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "courses-classes.html",
+        "mailto:enquiry@optimogov.com",
+        "resources.html#stories",
+        "story-cardinia.html",
+        "story-christchurch.html",
+        "story-toowoomba.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-swimmer-in-a-pool.webp"
+      ]
+    },
+    {
+      "file": "support.html",
+      "title": "Support | OptimoGov",
+      "description": "OptimoGov supports councils 24/7, with clear severity levels, escalation routes, guides, training and planned upgrades.",
+      "canonical": "https://optimogov.com/support.html",
+      "noindex": false,
+      "h1": "Always on. Support",
+      "sections": [
+        "sdh",
+        "sec sfig",
+        "sec scs",
+        "sec",
+        "sec pjs",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?topic=pricing#enquire",
+        "contact.html?topic=support#enquire",
+        "implementation.html",
+        "mailto:enquiry@optimogov.com",
+        "security.html",
+        "tel:+61390154566",
+        "why.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/a-smiling-support-specialist-wearing-a.webp"
+      ]
+    },
+    {
+      "file": "theatre-venue-hire.html",
+      "title": "Performing arts & theatre – venue hire | Venue & Space Management | OptimoGov",
+      "description": "Performing arts & theatre – venue hire on OptimoGov: Hire performing arts spaces for an organiser’s event, with relevant services and conditions. For the...",
+      "canonical": "https://optimogov.com/theatre-venue-hire.html",
+      "noindex": false,
+      "h1": "Hire the place. Performing arts & theatre – venue hire",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/performing-arts-theatre-venue-hire.webp"
+      ]
+    },
+    {
+      "file": "third-party-events.html",
+      "title": "Third-party-run events | Event Management | OptimoGov",
+      "description": "Third-party-run events on OptimoGov: The organiser manages and delivers the event. The council provides only the facilities and services agreed with the...",
+      "canonical": "https://optimogov.com/third-party-events.html",
+      "noindex": false,
+      "h1": "Run the event. Third-party-run events",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=events",
+        "contact.html?topic=pricing#enquire",
+        "council-events.html",
+        "event-management.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/event-management-2.webp"
+      ]
+    },
+    {
+      "file": "ticketing-courses-classes.html",
+      "title": "Ticketing, Courses & Classes | OptimoGov",
+      "description": "Ticketing, Courses & Classes on OptimoGov: Sell seats for shows, and take registrations for courses and classes that run over several sessions.",
+      "canonical": "https://optimogov.com/ticketing-courses-classes.html",
+      "noindex": false,
+      "h1": "Ticket and register attendees. Ticketing, Courses & Classes",
+      "sections": [
+        "sdh",
+        "sec ars",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "cemetery-management.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=tickets",
+        "contact.html?topic=pricing#enquire",
+        "courses-classes.html",
+        "event-management.html",
+        "event-ticketing.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "schools-education.html",
+        "solutions.html",
+        "staff-appointments.html",
+        "tel:+61390154566",
+        "venue-space-management.html",
+        "waste-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/courses-and-classes-registration.webp",
+        "assets/img/photos/event-ticketing.webp",
+        "assets/img/photos/ticketing-courses-classes.webp"
+      ]
+    },
+    {
+      "file": "venue-space-management.html",
+      "title": "Venue & Space Management | OptimoGov",
+      "description": "Venue & Space Management on OptimoGov: Casual, seasonal and internal bookings for every space your community uses, from the local hall to the oval.",
+      "canonical": "https://optimogov.com/venue-space-management.html",
+      "noindex": false,
+      "h1": "Hire the place. Venue & Space Management",
+      "sections": [
+        "sdh",
+        "sec ars",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "casual-sports.html",
+        "cemetery-management.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "event-management.html",
+        "iconic-venues.html",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "schools-education.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "staff-appointments.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "ticketing-courses-classes.html",
+        "waste-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/banners-advertisements.jpg",
+        "assets/img/photos/camping.jpg",
+        "assets/img/photos/casual-sports-recreation.webp",
+        "assets/img/photos/community-venues.webp",
+        "assets/img/photos/internal-bookings.webp",
+        "assets/img/photos/library-rooms.webp",
+        "assets/img/photos/parks-open-spaces.webp",
+        "assets/img/photos/performing-arts-theatre-venue-hire.webp",
+        "assets/img/photos/railway-storage.jpg",
+        "assets/img/photos/seasonal-sports-allocations.webp",
+        "assets/img/photos/venue-space-management-2.webp",
+        "assets/img/photos/venue-space-management-3.webp",
+        "assets/img/photos/venue-space-management-4.webp",
+        "assets/img/photos/venue-space-management-5.webp"
+      ]
+    },
+    {
+      "file": "waste-management.html",
+      "title": "Waste Management | OptimoGov",
+      "description": "Waste Management on OptimoGov: Residents book bulky and bin collections online, and your team schedules the pickups.",
+      "canonical": "https://optimogov.com/waste-management.html",
+      "noindex": false,
+      "h1": "Collections made simple. Waste Management",
+      "sections": [
+        "sdh",
+        "sec ars",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "bulky-waste.html",
+        "cemetery-management.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=waste",
+        "contact.html?topic=pricing#enquire",
+        "event-management.html",
+        "general-waste.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "schools-education.html",
+        "solutions.html",
+        "staff-appointments.html",
+        "tel:+61390154566",
+        "ticketing-courses-classes.html",
+        "venue-space-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/bulky-waste-collection.webp",
+        "assets/img/photos/general-waste-collection-bin-collection.webp",
+        "assets/img/photos/waste-management.webp"
+      ]
+    },
+    {
+      "file": "watercraft-storage.html",
+      "title": "Watercraft & storage | Venue & Space Management | OptimoGov",
+      "description": "Watercraft & storage on OptimoGov: Manage watercraft storage and docking applications, allocations and ongoing administration.",
+      "canonical": "https://optimogov.com/watercraft-storage.html",
+      "noindex": false,
+      "h1": "Hire the place. Watercraft & storage",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/venue-space-management-4.webp"
+      ]
+    },
+    {
+      "file": "why.html",
+      "title": "Why OptimoGov",
+      "description": "Purpose-built for government: 60+ councils, a 100% go-live record, certified security and 24/7 support.",
+      "canonical": "https://optimogov.com/why.html",
+      "noindex": false,
+      "h1": "Purpose-built for government",
+      "sections": [
+        "wh",
+        "sec ap",
+        "sec",
+        "sec sc",
+        "sec su",
+        "sec",
+        "cta"
+      ],
+      "faqSchema": false,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "#implementation",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?topic=pricing#enquire",
+        "implementation.html",
+        "mailto:enquiry@optimogov.com",
+        "security.html",
+        "support.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/awards/iso-27001-logo.png",
+        "assets/img/awards/pci-dss-logo.png",
+        "assets/img/awards/soc-1-type-i-logo.png",
+        "assets/img/awards/soc-2-type-ii-logo.png",
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/people-enjoying-a-sunny-day-in-a-local-park.webp"
+      ]
+    }
+  ]
+}

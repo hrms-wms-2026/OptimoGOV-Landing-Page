@@ -1,0 +1,18 @@
+/* Scripts, server tests and configuration files, which run in Node outside the Angular build. */
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true
+  },
+  "include": [
+    "scripts/**/*.ts",
+    "tests/**/*.ts",
+    "src/server/**/*.ts",
+    "playwright.config.ts",
+    "vitest.integration.config.ts"
+  ],
+  "exclude": []
+}

@@ -1,0 +1,58 @@
+# Deployment requirements
+
+Vendor-neutral. Nothing here chooses a host, a service level, a database or a queue. Open items
+block going live (Phase 7), not building the pages.
+
+## Topology
+
+```text
+Visitors ──HTTPS──► CDN + WAF ──TLS──► load balancer (if needed) ──► Node app, one or more copies
+                                                                        └──TLS──► SMTP service
+Node app ──► central logs, metrics and alerts
+```
+
+## What the host must provide
+
+- Node 24.15 or newer in the 24 line. Static-only hosting cannot run the forms.
+- One start command: `node dist/optimo-landing/server/server.mjs`, run from the release folder.
+  The build output is self-contained, so the server needs no `node_modules`.
+- Settings from `.env.example`, with SMTP values from a secret store.
+- `NODE_ENV=production` and `PUBLIC_ORIGIN` set to the public address. The proxy must pass on the
+  original `Host`, because other hosts are refused when a page is rendered.
+- `GET /api/health` as the liveness check. On SIGTERM the app finishes open requests, for up to
+  10 seconds.
+- The same build in every environment, with the previous build kept for rollback.
+
+## Edge, cache and log policy
+
+| Content                       | Cache                                                               |
+| ----------------------------- | ------------------------------------------------------------------- |
+| Hashed JS and CSS             | One year, immutable                                                 |
+| HTML                          | Revalidate every time, and clear at the edge on release or rollback |
+| Images, fonts, video, sitemap | Revalidate                                                          |
+| `/api/*`                      | Never cache                                                         |
+
+- Redirect HTTP to HTTPS and use one public host name.
+- Accept traffic to the app only from the CDN or proxy.
+- Limit how often `/api/forms/*` can be called. With more than one copy, the limit must be shared.
+- Log time, request id, path, status and duration. Never log form contents, email addresses or
+  credentials.
+
+## Decisions and owners
+
+Names and dates are to be agreed with the company. None have been confirmed.
+
+| Decision                                                 | Owner role         | Needed by        | Status                                            |
+| -------------------------------------------------------- | ------------------ | ---------------- | ------------------------------------------------- |
+| Node host and region                                     | IT / DevOps        | Start of Phase 6 | Open                                              |
+| CDN, WAF and TLS certificates                            | IT / Security      | Start of Phase 6 | Open                                              |
+| Domain and DNS control                                   | IT                 | Start of Phase 7 | Open                                              |
+| Expected traffic, availability and recovery targets      | Business / IT      | Start of Phase 6 | Open                                              |
+| Number of copies, and shared rate limit if more than one | DevOps             | Start of Phase 6 | Open. Start with one unless the targets need more |
+| SMTP provider, sign-in method, From address              | IT / Business      | Start of Phase 5 | Open                                              |
+| Sender domain records (SPF, DKIM, DMARC)                 | IT                 | Start of Phase 7 | Open                                              |
+| What happens to leads if mail is down                    | Business           | Start of Phase 5 | Open. No durable storage is planned               |
+| Who can read the enquiry mailbox                         | Business / Privacy | Start of Phase 7 | Open                                              |
+| Monitoring platform, alerts and on-call owner            | DevOps             | Start of Phase 6 | Open                                              |
+| Log retention and redaction                              | Security / Privacy | Start of Phase 6 | Open                                              |
+| GA4 measurement ID                                       | Marketing          | Start of Phase 7 | Open. Analytics stay off without it               |

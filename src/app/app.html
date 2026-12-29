@@ -1,0 +1,18 @@
+<a class="skip-link" href="#content" (click)="skipToContent($event, content)">Skip to content</a>
+
+<!-- The approved menus, region selector and footer arrive with the site layout in P2.03. -->
+<header class="site-header">
+  <a class="logo" routerLink="/" aria-label="OptimoGov home">
+    <img
+      src="/assets/images/brand/optimogov-logo.png"
+      alt="OptimoGov"
+      width="150"
+      height="37"
+      fetchpriority="high"
+    />
+  </a>
+</header>
+
+<main id="content" #content tabindex="-1">
+  <router-outlet />
+</main>
