@@ -313,6 +313,11 @@ describe('pages', () => {
     expect(part.headers.has('content-encoding')).toBe(false);
   });
 
+  it('stays a 404 when part of a missing file is asked for', async () => {
+    const response = await fetch(`${origin}/nope.mp4`, { headers: { Range: 'bytes=0-3' } });
+    expect(response.status).toBe(404);
+  });
+
   it('confirms a file that has not changed without sending it again', async () => {
     const etag = (await get('/logo.png')).headers.get('etag') ?? '';
     const again = await fetch(`${origin}/logo.png`, {

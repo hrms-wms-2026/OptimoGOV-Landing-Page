@@ -82,7 +82,7 @@ export function createPageRouter(options: PageRouterOptions): Router {
     if (existsSync(page)) {
       response.sendFile(
         page,
-        { cacheControl: false, etag: false, lastModified: false },
+        { acceptRanges: false, cacheControl: false, etag: false, lastModified: false },
         (error) => {
           if (error) next(error);
         },

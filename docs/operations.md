@@ -1,6 +1,6 @@
 # Operations
 
-Release, rollback and incident steps are added in Phases 6 and 7.
+How to run the server. For releases, going back and incidents, see [release](release.md).
 
 | Need              | How                                                                               |
 | ----------------- | --------------------------------------------------------------------------------- |
