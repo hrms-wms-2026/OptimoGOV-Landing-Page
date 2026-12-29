@@ -1,0 +1,16 @@
+<section aria-label="Councils using OptimoGov">
+  <p appRevealOnScroll>Trusted by 60+ local governments, including</p>
+  <ul appRevealOnScroll>
+    @for (council of councils; track council.name) {
+      <li>
+        <img
+          [src]="'/assets/images/clients/' + council.image + '.png'"
+          [alt]="council.name"
+          [width]="council.width"
+          [height]="council.height"
+          loading="lazy"
+        />
+      </li>
+    }
+  </ul>
+</section>

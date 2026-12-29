@@ -1,0 +1,91 @@
+<section #section id="solutions" tabindex="-1">
+  <div class="inner">
+    <div class="heading" appRevealOnScroll>
+      <h2>Choose your service area</h2>
+      <p>Explore proven, ready-made solutions for the services you want to manage.</p>
+      <p class="count">26 specialist solutions across nine service categories.</p>
+    </div>
+
+    <div class="cards">
+      @for (area of areas; track area.id) {
+        <button
+          type="button"
+          class="card"
+          aria-haspopup="dialog"
+          appRevealOnScroll
+          [id]="area.id"
+          (click)="show(area)"
+        >
+          <span class="photo"><img [src]="area.image" alt="" loading="lazy" /></span>
+          <span class="text">
+            <span
+              ><b>{{ area.name }}</b
+              ><small>{{ area.summary }}</small></span
+            >
+            <i><svg appIcon="arrow-right"></svg></i>
+          </span>
+        </button>
+      }
+    </div>
+
+    <div class="closing" appRevealOnScroll>
+      <div>
+        <h3 data-keep-wording>
+          Built for local and state government, including councils and municipalities.
+        </h3>
+        <p>
+          Choose the solutions you need for the services you deliver, with configuration to reflect
+          your local requirements.
+        </p>
+      </div>
+      <a class="btn btn-outline" routerLink="/solutions.html"
+        >See all 26 solutions <svg appIcon="arrow-right"></svg
+      ></a>
+    </div>
+  </div>
+</section>
+
+<app-drawer labelledBy="service-area-title">
+  @let area = selected();
+  <div class="details">
+    <img [src]="area.image" alt="" loading="lazy" />
+    <h3 id="service-area-title">{{ area.name }}</h3>
+    <small>{{ area.tagline }}</small>
+    <p class="intro">{{ area.intro }}</p>
+    <ul>
+      @for (solution of area.solutions; track solution.name) {
+        <li>
+          @if (solution.path) {
+            <a [routerLink]="solution.path">
+              <span
+                >{{ solution.name }}
+                @if (solution.description) {
+                  <span class="description">{{ solution.description }}</span>
+                }
+              </span>
+              <svg appIcon="arrow-right"></svg>
+            </a>
+          } @else {
+            <div class="plain">
+              {{ solution.name }}
+              @if (solution.description) {
+                <span class="description">{{ solution.description }}</span>
+              }
+            </div>
+          }
+        </li>
+      }
+    </ul>
+    <p class="note">
+      Choose one solution or several, and add more from any service area when you are ready.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" [routerLink]="area.path"
+        >Explore more {{ area.name }} <svg appIcon="arrow-right"></svg
+      ></a>
+      <a class="btn btn-outline" routerLink="/contact.html" [queryParams]="{ solution: area.id }"
+        >Book a demo</a
+      >
+    </div>
+  </div>
+</app-drawer>

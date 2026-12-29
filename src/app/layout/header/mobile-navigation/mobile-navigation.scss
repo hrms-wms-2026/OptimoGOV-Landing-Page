@@ -1,0 +1,85 @@
+@use '../mega-menu/menu-link' as *;
+
+:host {
+  display: none;
+  margin-left: auto;
+
+  @media (max-width: 1060px) {
+    display: block;
+  }
+}
+
+.toggle {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  background: var(--color-surface);
+  border: 0;
+  border-radius: 50%;
+}
+
+nav {
+  position: fixed;
+  inset: 84px 12px auto;
+  display: none;
+  max-height: calc(100svh - 100px);
+  padding: 12px;
+  overflow: auto;
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+  border-radius: 24px;
+  box-shadow: var(--shadow-panel);
+
+  &.open {
+    display: block;
+  }
+}
+
+.heading {
+  display: block;
+  padding: 14px;
+  font-weight: 600;
+  border-radius: 14px;
+
+  &:hover {
+    background: var(--color-surface);
+  }
+}
+
+.solutions {
+  display: grid;
+  gap: 4px;
+  margin: 0 0 8px;
+}
+
+.link {
+  @include menu-link;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 6px 16px;
+  margin: 0 0 6px 8px;
+  border-left: 2px solid var(--color-line);
+
+  a {
+    padding: 8px 10px;
+    font-size: 15px;
+    color: var(--color-muted);
+  }
+}
+
+.actions {
+  display: grid;
+  gap: 8px;
+  padding: 8px;
+
+  .btn {
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 24px;
+  }
+}

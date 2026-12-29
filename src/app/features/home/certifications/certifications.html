@@ -1,0 +1,46 @@
+<section id="why">
+  <div class="inner">
+    <h2 appRevealOnScroll>Why councils choose OptimoGov</h2>
+    <p class="intro" appRevealOnScroll>Purpose-built for local and state government.</p>
+
+    <div class="figures" appRevealOnScroll>
+      @for (figure of figures; track figure.value) {
+        <div>
+          <b>{{ figure.value }}</b><span>{{ figure.label }}</span>
+        </div>
+      }
+    </div>
+
+    <div class="certifications" appRevealOnScroll>
+      @for (item of certifications; track item.name) {
+        <div>
+          <img
+            [src]="'/assets/images/awards/' + item.image + '.png'"
+            [alt]="item.name + ' logo'"
+            loading="lazy"
+          />
+          <b>{{ item.name }}</b>
+          <small>{{ item.status }}</small>
+        </div>
+      }
+    </div>
+    <p class="hosting" appRevealOnScroll>Hosted on Microsoft Azure</p>
+
+    <div class="awards" appRevealOnScroll>
+      <span class="label">Award-winning</span>
+      <div class="badges">
+        @for (award of awards; track award.image) {
+          <img
+            [src]="'/assets/images/awards/' + award.image + '.png'"
+            [alt]="award.alt"
+            [title]="award.title"
+            loading="lazy"
+          />
+        }
+      </div>
+      <a routerLink="/company.html" fragment="awards"
+        >See our awards <svg appIcon="arrow-right"></svg
+      ></a>
+    </div>
+  </div>
+</section>

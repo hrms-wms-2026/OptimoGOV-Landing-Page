@@ -13,16 +13,16 @@ Browser ── GET /page.html ──► Express ──► prerendered Angular HT
 ESLint enforces these (`eslint/boundaries.js`), and `tests/integration/boundaries.spec.ts` proves
 that it does.
 
-| Folder                     | Holds                                   | May import                                                |
-| -------------------------- | --------------------------------------- | --------------------------------------------------------- |
-| `src/app/features/<name>`  | Pages, one folder per area              | its own folder, `core`, `app/shared`, `content`, `shared` |
-| `src/app/core`             | App-wide services                       | `content`, `shared`                                       |
-| `src/app/shared`           | Reusable UI                             | `content`, `shared`                                       |
-| `src/app/layout` (Phase 2) | Header, menus, footer                   | `core`, `app/shared`, `content`, `shared`                 |
-| `src/content`              | Page registry, redirects, site facts    | `shared`                                                  |
-| `src/shared`               | Types and pure functions for both sides | itself only, no packages                                  |
-| `src/server`               | Express, forms, settings                | `content`, `shared`, server packages                      |
-| `src/server.ts`            | Joins the two                           | anything in `src`                                         |
+| Folder                    | Holds                                   | May import                                                |
+| ------------------------- | --------------------------------------- | --------------------------------------------------------- |
+| `src/app/features/<name>` | Pages, one folder per area              | its own folder, `core`, `app/shared`, `content`, `shared` |
+| `src/app/core`            | App-wide services                       | `content`, `shared`                                       |
+| `src/app/shared`          | Reusable UI                             | `core`, `content`, `shared`                               |
+| `src/app/layout`          | Header, menus, footer                   | `core`, `app/shared`, `content`, `shared`                 |
+| `src/content`             | Page registry, redirects, site facts    | `shared`                                                  |
+| `src/shared`              | Types and pure functions for both sides | itself only, no packages                                  |
+| `src/server`              | Express, forms, settings                | `content`, `shared`, server packages                      |
+| `src/server.ts`           | Joins the two                           | anything in `src`                                         |
 
 App code cannot use `window`, `document` or storage directly, because it also runs on the server.
 
@@ -49,3 +49,15 @@ The types in `src/shared/types` are drafts of the three form requests. The route
 32 KB and hand it to a `FormDelivery`. Until SMTP is connected in Phase 5, that answers 503, so a
 visitor is never told that a lost message was sent. `FORMS_MODE=mock` accepts forms without sending
 them and is refused in production. Field validation, rate limits and email are Phase 5.
+
+## Regions
+
+Pages are written and prerendered in Australian English. When a visitor picks another region,
+`RegionService` rewrites the text already on the page from the rules in
+`src/content/regions/regional-wording.ts`. The address stays the same, and picking Australia puts the
+original words back. Mark text that must never change with `data-keep-wording`.
+
+## Consent and analytics
+
+GA4 loads only when `analyticsId` in `src/content/site.ts` is set and the visitor has accepted
+cookies. It is empty today, so nothing is loaded.

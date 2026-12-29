@@ -40,7 +40,7 @@ export const PAGES = [
     group: 'home',
     template: 'home-page',
     task: 'P2.07-P2.11',
-    status: 'foundation',
+    status: 'migrated',
     indexable: true,
     title: 'OptimoGov | The platform for council bookings, events and services',
     description:
@@ -809,7 +809,7 @@ export const PAGES = [
     group: 'legal',
     template: 'accessibility-page',
     task: 'P3.09',
-    status: 'foundation',
+    status: 'migrated',
     indexable: true,
     title: 'Accessibility | OptimoGov',
     description:
@@ -823,7 +823,7 @@ export const PAGES = [
     group: 'system',
     template: 'not-found-page',
     task: 'P3.09',
-    status: 'foundation',
+    status: 'migrated',
     indexable: false,
     title: 'Page not found | OptimoGov',
     description: 'This page has moved. Find OptimoGov solutions or get in touch.',
@@ -861,7 +861,7 @@ export const PAGES = [
 export type Page = (typeof PAGES)[number];
 export type PageId = Page['id'];
 /** Pages that have a route today. Adding a page here without a component is a type error. */
-export type RoutedPage = Extract<Page, { status: 'foundation' | 'migrated' }>;
+export type RoutedPage = Extract<Page, { status: 'migrated' | 'migrated' }>;
 export type RoutedPageId = RoutedPage['id'];
 
 export const ROUTED_PAGES: readonly RoutedPage[] = PAGES.filter(

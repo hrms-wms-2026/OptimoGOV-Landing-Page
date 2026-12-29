@@ -1,0 +1,55 @@
+<section class="hero" aria-label="OptimoGov">
+  <div class="photos" aria-hidden="true">
+    @for (photo of photos; track photo.name; let index = $index) {
+      <img
+        alt=""
+        decoding="async"
+        [class.current]="index === current()"
+        [class.pans]="photo.name === 'tickets'"
+        [style.--mobile-position]="photo.mobilePosition"
+        [attr.fetchpriority]="index === 0 ? 'high' : null"
+        [attr.src]="index <= loadedTo() ? '/assets/images/hero/hero-' + photo.name + '.webp' : null"
+      />
+    }
+  </div>
+
+  <div class="content">
+    <h1>
+      <span class="reveal muted" style="--reveal-delay: 0.05s">The ultimate platform.</span
+      ><span class="reveal" style="--reveal-delay: 0.2s">Purpose-built for government.</span>
+    </h1>
+    <p class="promise reveal" style="--reveal-delay: 0.35s">
+      Proven, ready-made software for the council services you deliver.
+    </p>
+    <p class="summary reveal" style="--reveal-delay: 0.45s">
+      Manage venues and spaces, events, ticketing and classes, planning and permits, schools, iconic
+      venues, waste, cemeteries and staff appointments.
+    </p>
+    <p class="start reveal" style="--reveal-delay: 0.55s">
+      <span>Start with what you need.</span>&ngsp;<span>Add more on the same platform.</span>
+    </p>
+    <div class="actions reveal" style="--reveal-delay: 0.65s">
+      <a class="btn btn-primary" href="/#solutions" (click)="goToSolutions($event)"
+        >Explore your service areas <svg appIcon="arrow-down"></svg
+      ></a>
+      <button type="button" class="watch" (click)="video.open()">
+        <span><svg appIcon="play"></svg></span>Watch the overview
+      </button>
+    </div>
+  </div>
+
+  <button
+    type="button"
+    class="pause"
+    [attr.aria-label]="paused() ? 'Play background images' : 'Pause background images'"
+    (click)="paused.set(!paused())"
+  >
+    <svg [appIcon]="paused() ? 'play' : 'pause'"></svg>
+  </button>
+</section>
+
+<app-video-modal
+  #video
+  src="/media/optimogov-platform-explainer.mp4"
+  label="OptimoGov Ultimate platform video"
+/>

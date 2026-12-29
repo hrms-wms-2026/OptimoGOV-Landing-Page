@@ -1,0 +1,48 @@
+<section id="demo">
+  <div class="panel" appRevealOnScroll>
+    <div>
+      <h2>See it working</h2>
+      <p>
+        Book a demo and we will walk you through OptimoGov, set up with your own venues and fees.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" routerLink="/contact.html"
+          >Book a demo <svg appIcon="arrow-right"></svg
+        ></a>
+        <a
+          class="btn btn-outline"
+          routerLink="/contact.html"
+          [queryParams]="{ topic: 'pricing' }"
+          fragment="enquire"
+          >Request a pricing quote</a
+        >
+      </div>
+    </div>
+    <ul id="enquire">
+      @if (phone(); as phone) {
+        <li>
+          <a class="row" [href]="phone.link">
+            <span class="dot"><svg appIcon="phone"></svg></span>
+            <span
+              ><small>Call us</small><b>{{ phone.text }}</b></span
+            >
+          </a>
+        </li>
+      }
+      <li>
+        <a class="row" [href]="'mailto:' + email">
+          <span class="dot"><svg appIcon="mail"></svg></span>
+          <span
+            ><small>Email us</small><b>{{ email }}</b></span
+          >
+        </a>
+      </li>
+      <li>
+        <div class="row">
+          <span class="dot"><svg appIcon="clock"></svg></span>
+          <span><small>We reply</small><b>Within one business day</b></span>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>

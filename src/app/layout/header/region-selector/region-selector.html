@@ -1,0 +1,38 @@
+<button
+  type="button"
+  class="toggle"
+  aria-label="Choose region"
+  aria-controls="region-list"
+  [attr.aria-expanded]="isOpen()"
+  (click)="toggle($event)"
+  (keydown.arrowdown)="openFromKeyboard($event)"
+>
+  <svg class="globe" appIcon="globe"></svg>
+  <span class="label">{{ current().label }}</span>
+  <svg class="chevron" appIcon="chevron-down"></svg>
+</button>
+
+<div class="list" id="region-list" [class.open]="isOpen()">
+  <p id="region-heading">Choose your region</p>
+  <ul aria-labelledby="region-heading">
+    @for (region of regions; track region.id) {
+      <li>
+        <button
+          type="button"
+          [attr.aria-pressed]="region.id === current().id"
+          (click)="choose(region.id)"
+          (keydown.arrowdown)="move($event, 1)"
+          (keydown.arrowup)="move($event, -1)"
+          (keydown.tab)="close()"
+        >
+          <span class="code">{{ region.code }}</span>
+          <span class="name"
+            ><b>{{ region.name }}</b
+            ><small>{{ region.language }}</small></span
+          >
+          <svg class="tick" appIcon="check"></svg>
+        </button>
+      </li>
+    }
+  </ul>
+</div>

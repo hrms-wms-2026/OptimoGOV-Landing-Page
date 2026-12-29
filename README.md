@@ -3,9 +3,10 @@
 The public OptimoGov website: Angular pages prerendered to HTML, and an Express server that
 delivers them and handles the forms, as one app on one address.
 
-**Status: Phase 1, project foundation.** The home page is a placeholder, the accessibility page
-has its approved content, and the other 56 public pages answer 404 until they are built. The
-designed landing page is Phase 2. See the [page inventory](docs/page-inventory.md).
+**Status: Phase 2, landing page and shared site parts.** The home, accessibility and 404 pages are
+finished. The other 56 public pages answer 404 until Phases 3 and 4, so links to them lead to the
+404 page for now. `npm run check:pages -- --release` fails until every page is built. See the
+[page inventory](docs/page-inventory.md).
 
 ## Set up
 

@@ -11,7 +11,7 @@ asset lists for each page are in [source-manifest.json](source/source-manifest.j
 
 | Address | Source file | Feature / template | Plan task | Status | In search | Title | Assets | Page links | Interactions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/` | index.html | home / home-page | P2.07-P2.11 | foundation | yes | OptimoGov \| The platform for council bookings, events and services | 42 | 11 | region selector, mega menus, cookie consent, video modal, hero carousel, service drawers, scroll reveal |
+| `/` | index.html | home / home-page | P2.07-P2.11 | migrated | yes | OptimoGov \| The platform for council bookings, events and services | 42 | 11 | region selector, mega menus, cookie consent, video modal, hero carousel, service drawers, scroll reveal |
 | `/platform.html` | platform.html | platform / platform-page | P3.01 | planned | yes | Platform \| OptimoGov | 20 | 7 | region selector, mega menus, cookie consent, FAQ accordion, scroll reveal |
 | `/integrations.html` | integrations.html | platform / integrations-page | P3.01 | planned | yes | Integrations \| OptimoGov | 2 | 11 | region selector, mega menus, cookie consent, video modal, FAQ accordion, scroll reveal |
 | `/solutions.html` | solutions.html | solutions / solutions-page | P3.02 | planned | yes | Solutions \| OptimoGov | 10 | 43 | region selector, mega menus, cookie consent, scroll reveal |
@@ -66,7 +66,7 @@ asset lists for each page are in [source-manifest.json](source/source-manifest.j
 | `/partners-ambassadors.html` | partners-ambassadors.html | company / partners-ambassadors-page | P3.08 | planned | yes | Partners & ambassadors \| OptimoGov | 2 | 6 | region selector, mega menus, cookie consent, video modal, FAQ accordion, scroll reveal |
 | `/investor-enquiries.html` | investor-enquiries.html | company / investor-enquiries-page | P3.08 | planned | yes | Investor enquiries \| OptimoGov | 2 | 6 | region selector, mega menus, cookie consent, video modal, FAQ accordion, scroll reveal |
 | `/privacy.html` | privacy.html | legal / privacy-page | P3.09 | planned | yes | Privacy and data protection \| OptimoGov | 1 | 5 | region selector, mega menus, cookie consent, scroll reveal |
-| `/accessibility.html` | accessibility.html | legal / accessibility-page | P3.09 | foundation | yes | Accessibility \| OptimoGov | 1 | 5 | region selector, mega menus, cookie consent, scroll reveal |
-| `/404.html` | 404.html | not-found / not-found-page | P3.09 | foundation | no | Page not found \| OptimoGov | 1 | 7 | region selector, mega menus, cookie consent |
+| `/accessibility.html` | accessibility.html | legal / accessibility-page | P3.09 | migrated | yes | Accessibility \| OptimoGov | 1 | 5 | region selector, mega menus, cookie consent, scroll reveal |
+| `/404.html` | 404.html | not-found / not-found-page | P3.09 | migrated | no | Page not found \| OptimoGov | 1 | 7 | region selector, mega menus, cookie consent |
 | `/contact.html` | contact.html | contact / contact-page | P4.01-P4.04 | planned | yes | Contact \| OptimoGov | 2 | 1 | region selector, mega menus, cookie consent, demo form, enquiry form |
 | `/health-check.html` | health-check.html | health-check / health-check-page | P4.05-P4.09 | planned | yes | Booking Health Check \| OptimoGov | 4 | 6 | region selector, mega menus, cookie consent, video modal, FAQ accordion, scroll reveal, health check |

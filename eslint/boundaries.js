@@ -36,8 +36,8 @@ const ZONES = [
   },
   {
     in: 'src/app/shared/',
-    allow: ['src/app/shared/', 'src/content/', 'src/shared/'],
-    why: 'Reusable UI must not depend on features, layout or core.',
+    allow: ['src/app/shared/', 'src/app/core/', 'src/content/', 'src/shared/'],
+    why: 'Reusable UI must not depend on features or layout.',
   },
   {
     in: 'src/app/core/',

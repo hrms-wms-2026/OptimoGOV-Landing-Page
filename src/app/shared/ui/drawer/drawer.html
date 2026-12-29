@@ -1,0 +1,8 @@
+<!-- Escape is handled by the dialog itself, so the click handler is for the backdrop only. -->
+<!-- eslint-disable-next-line @angular-eslint/template/click-events-have-key-events, @angular-eslint/template/interactive-supports-focus -->
+<dialog #dialog [attr.aria-labelledby]="labelledBy()" (click)="closeOnBackdrop($event)">
+  <button type="button" class="close" aria-label="Close" (click)="close()">
+    <svg appIcon="close"></svg>
+  </button>
+  <ng-content />
+</dialog>

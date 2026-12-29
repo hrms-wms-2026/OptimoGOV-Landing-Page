@@ -1,0 +1,61 @@
+<nav aria-label="Main">
+  @for (menu of menus; track menu.id) {
+    <button
+      type="button"
+      [id]="'menu-button-' + menu.id"
+      [attr.aria-expanded]="openId() === menu.id"
+      [attr.aria-controls]="'menu-' + menu.id"
+      [attr.aria-current]="isCurrent(menu) ? 'true' : null"
+      (click)="toggle(menu)"
+      (mouseenter)="hover(menu)"
+      (mouseleave)="leave()"
+    >
+      {{ menu.label }} <svg appIcon="chevron-down"></svg>
+    </button>
+  }
+</nav>
+
+@for (menu of menus; track menu.id) {
+  <!-- Hovering only keeps the panel open. Everything in it also works from the keyboard. -->
+  <div
+    class="panel"
+    role="region"
+    [class.wide]="menu.id === 'solutions'"
+    [class.open]="openId() === menu.id"
+    [id]="'menu-' + menu.id"
+    [attr.aria-label]="menu.label"
+    [style.--panel-left.px]="left()"
+    (mouseenter)="stay()"
+    (mouseleave)="leave()"
+  >
+    @if (menu.id === 'resources') {
+      <a class="feature" [routerLink]="healthCheck.path" (click)="close()">
+        <span class="badge">{{ healthCheck.badge }}</span>
+        <span class="feature-text">
+          <b>{{ healthCheck.label }}</b>
+          <small>{{ healthCheck.description }}</small>
+        </span>
+        <span class="feature-arrow"><svg appIcon="arrow-right"></svg></span>
+      </a>
+    }
+    <div class="links">
+      @for (link of menu.links; track link.label) {
+        <a class="link" [routerLink]="link.path" [fragment]="link.fragment" (click)="close()">
+          <span class="dot"><svg [appIcon]="link.icon"></svg></span>
+          <span
+            ><b>{{ link.label }}</b
+            ><small>{{ link.description }}</small></span
+          >
+        </a>
+      }
+    </div>
+    @if (menu.id === 'solutions') {
+      <div class="footer">
+        <p>Not sure which fits? We'll walk you through it.</p>
+        <a routerLink="/contact.html" (click)="close()"
+          >Book a demo <svg appIcon="arrow-right"></svg
+        ></a>
+      </div>
+    }
+  </div>
+}
