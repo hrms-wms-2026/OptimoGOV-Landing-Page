@@ -1,16 +1,16 @@
 {
-  "form": "enquiry",
-  "page": "/contact.html",
-  "submitted_at": "2026-12-29T06:25:09.726Z",
-  "eName": "Sam Lee",
-  "eEmail": "sam@example.gov.au",
-  "eOrg": "Example Council",
-  "eTopic": "Pricing quote",
-  "eMsg": "Please send a quote.",
-  "site_region": "au",
-  "landing_page": "/contact.html",
-  "referrer": "",
-  "first_seen": "2026-12-29T06:25:08.064Z",
-  "topic_param": "pricing",
-  "subject": "Enquiry (Pricing quote): Example Council"
+  "name": "Sam Lee",
+  "email": "sam@example.gov.au",
+  "organisation": "Example Council",
+  "topic": "Pricing quote",
+  "message": "Please send a quote.",
+  "source": {
+    "page": "/contact.html",
+    "siteRegion": "au",
+    "landingPage": "/contact.html",
+    "referrer": "",
+    "utmSource": "news",
+    "utmMedium": "email",
+    "utmCampaign": "spring"
+  }
 }

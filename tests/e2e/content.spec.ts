@@ -164,3 +164,24 @@ test('questions open and close, and search engines get them too', async ({ page 
   const faq = data.map((text) => JSON.parse(text)).find((item) => item['@type'] === 'FAQPage');
   expect(faq.mainEntity).toHaveLength(await questions.count());
 });
+
+test('a page that was open during a release loads the new version', async ({ page }) => {
+  await openPage(page, '/accessibility.html');
+  await page.locator('app-footer a[href$="privacy.html"]').first().click();
+  await expect(page).toHaveURL('/privacy.html');
+  // The scripts of the old version are gone, but a full page load still works.
+  let gone = 0;
+  await page.route(/chunk-.*\.js/, (route) => {
+    const old = page.url().endsWith('/privacy.html');
+    gone += Number(old);
+    return old ? route.abort() : route.continue();
+  });
+  await page
+    .locator('app-footer a[href$="/security.html"], app-footer a[href="security.html"]')
+    .first()
+    .click();
+  await expect(page).toHaveURL('/security.html');
+  await expect(page.locator('h1')).toBeVisible();
+  await expect(page.locator('app-root[ng-version]')).toBeAttached();
+  expect(gone).toBeGreaterThan(0);
+});
