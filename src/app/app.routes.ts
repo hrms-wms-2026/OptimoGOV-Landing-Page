@@ -47,6 +47,17 @@ const pages: Record<
         (m) => m.AccessibilityPage,
       ),
   },
+  contact: {
+    component: () =>
+      import('./features/contact/pages/contact-page/contact-page').then((m) => m.ContactPage),
+  },
+  'health-check': {
+    component: () =>
+      import('./features/health-check/pages/health-check-page/health-check-page').then(
+        (m) => m.HealthCheckPage,
+      ),
+    questions: () => import('../content/pages/health-check'),
+  },
   'not-found': {
     component: () =>
       import('./features/not-found/not-found-page/not-found-page').then((m) => m.NotFoundPage),

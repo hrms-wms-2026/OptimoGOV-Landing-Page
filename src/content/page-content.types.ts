@@ -28,11 +28,13 @@ export interface PageHero {
   readonly breadcrumbs: readonly Link[];
   /** Grey opening words of the main heading. */
   readonly opening: string;
-  /** Rest of the main heading, and the last breadcrumb. */
+  /** Rest of the main heading. */
   readonly title: string;
+  /** Last breadcrumb, when it is not the title. */
+  readonly name?: string;
   readonly lead: string;
-  readonly actions: readonly [Link, Link];
-  readonly image: { readonly src: string; readonly alt: string };
+  readonly actions?: readonly [Link, Link];
+  readonly image?: { readonly src: string; readonly alt: string };
 }
 
 interface Section {

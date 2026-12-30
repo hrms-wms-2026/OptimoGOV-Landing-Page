@@ -1,0 +1,13 @@
+div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+small {
+  max-width: 22em;
+  font-size: 13px;
+  color: var(--color-muted);
+}

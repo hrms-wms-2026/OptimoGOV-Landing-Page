@@ -1,7 +1,8 @@
 import { isBuiltin } from 'node:module';
 import { dirname, posix, relative, resolve, sep } from 'node:path';
 
-const SERVER_ONLY = /^(?:express|nodemailer|zod|helmet|@angular\/ssr\/node)(?:\/|$)/;
+const SERVER_ONLY =
+  /^(?:express|compression|express-rate-limit|nodemailer|zod|helmet|@angular\/ssr\/node)(?:\/|$)/;
 
 /**
  * The layers in docs/architecture.md. The first zone that holds a file applies to it.

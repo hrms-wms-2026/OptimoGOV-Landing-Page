@@ -1,7 +1,7 @@
 <button
   type="button"
   class="toggle"
-  aria-label="Choose region"
+  [attr.aria-label]="'Choose region, now ' + current().label"
   aria-controls="region-list"
   [attr.aria-expanded]="isOpen()"
   (click)="toggle($event)"

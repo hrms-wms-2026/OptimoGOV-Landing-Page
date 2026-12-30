@@ -1,0 +1,70 @@
+<div class="frame">
+  @let progress = store.progress();
+  @let question = store.question();
+  @let result = store.result();
+
+  <div class="status">
+    <span>{{
+      result ? 'Your results' : 'Question ' + progress.position + ' of ' + progress.total
+    }}</span>
+    <span>{{
+      result ? store.council() : question ? categories[question.category] : 'Your services'
+    }}</span>
+  </div>
+  <div class="bar" aria-hidden="true">
+    <i [style.width.%]="result ? 100 : progress.percent"></i>
+  </div>
+
+  @if (result) {
+    <app-results [result]="result" />
+  } @else {
+    <h2 class="visually-hidden">Booking Health Check questions</h2>
+    @if (question) {
+      <h3 id="hc-question" #heading tabindex="-1">{{ question.question }}</h3>
+      <p>{{ question.why }}</p>
+      <div class="answers" role="group" aria-labelledby="hc-question">
+        @for (answer of question.answers; track answer) {
+          <button
+            type="button"
+            [class.chosen]="store.answer() === $index"
+            [attr.aria-pressed]="store.answer() === $index"
+            (click)="choose($index)"
+          >
+            <kbd>{{ keys[$index] }}</kbd><span>{{ answer }}</span>
+          </button>
+        }
+      </div>
+    } @else {
+      <h3 id="hc-question" #heading tabindex="-1">Which services do you look after?</h3>
+      <p>Pick all that apply. We only ask about the ones you choose.</p>
+      <div class="services" role="group" aria-labelledby="hc-question">
+        @for (service of services; track service.id) {
+          <label>
+            <input
+              type="checkbox"
+              [checked]="store.services().includes(service.id)"
+              (change)="store.toggle(service.id)"
+            />
+            <span>{{ service.name }}</span>
+          </label>
+        }
+      </div>
+    }
+    <div class="moves">
+      @if (question) {
+        <button type="button" class="btn btn-outline" (click)="store.back()">Back</button>
+      }
+      <span>Tip: press A to D to answer</span>
+      @if (!question) {
+        <button
+          type="button"
+          class="btn btn-primary"
+          [disabled]="!store.services().length"
+          (click)="store.confirmServices()"
+        >
+          Continue
+        </button>
+      }
+    </div>
+  }
+</div>

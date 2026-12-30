@@ -3,9 +3,10 @@
 }
 
 ul {
-  display: grid;
+  display: var(--check-layout, grid);
+  flex-wrap: wrap;
   grid-template-columns: var(--check-columns, 1fr);
-  gap: var(--check-row-gap, 0) 28px;
+  gap: var(--check-row-gap, 0) var(--check-column-gap, 28px);
   padding: 0;
   margin: 0;
   list-style: none;

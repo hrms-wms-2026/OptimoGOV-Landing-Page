@@ -836,7 +836,7 @@ export const PAGES = [
     group: 'contact',
     template: 'contact-page',
     task: 'P4.01-P4.04',
-    status: 'planned',
+    status: 'migrated',
     indexable: true,
     title: 'Contact | OptimoGov',
     description:
@@ -850,7 +850,7 @@ export const PAGES = [
     group: 'health-check',
     template: 'health-check-page',
     task: 'P4.05-P4.09',
-    status: 'planned',
+    status: 'migrated',
     indexable: true,
     title: 'Booking Health Check | OptimoGov',
     description:

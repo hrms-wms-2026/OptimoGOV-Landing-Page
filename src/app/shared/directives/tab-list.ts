@@ -1,14 +1,18 @@
-import { Directive } from '@angular/core';
+import { Directive, input } from '@angular/core';
 
-/** Lets the arrow keys, Home and End move between the tabs inside the element. */
+/** Lets the arrow keys, Home and End move between the tabs or radio buttons inside the element. */
 @Directive({
   selector: '[appTabList]',
-  host: { role: 'tablist', '(keydown)': 'move($event)' },
+  host: { '[attr.role]': "appTabList() || 'tablist'", '(keydown)': 'move($event)' },
 })
 export class TabList {
+  readonly appTabList = input<'' | 'radiogroup'>('');
+
   protected move(event: KeyboardEvent): void {
     const tabs = [
-      ...(event.currentTarget as HTMLElement).querySelectorAll<HTMLElement>('[role=tab]'),
+      ...(event.currentTarget as HTMLElement).querySelectorAll<HTMLElement>(
+        '[role=tab], [role=radio]',
+      ),
     ];
     const current = tabs.indexOf(event.target as HTMLElement);
     const next = {

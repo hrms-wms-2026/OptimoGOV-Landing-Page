@@ -100,6 +100,9 @@ const shapes = {
   rosette: circle(12, 9, 6) + 'm9 14-1.5 7L12 19l4.5 2L15 14',
   book: 'M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5',
   file: 'M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4',
+  score: circle(12, 12, 9) + 'M12 12 16 8M12 3v2M3 12h2M19 12h2',
+  download: 'M12 4v12m-5-5 5 5 5-5M5 20h14',
+  demo: box(3, 4, 18, 13, 2) + 'M8 21h8M12 17v4M10 8.5l4 2-4 2z',
   // The eight platform capabilities.
   diary: box(4, 5, 16, 15, 2) + 'M4 10h16M8 3v4M16 3v4M8 14h3M8 17h6',
   portal: box(3, 4, 18, 14, 2) + 'M3 8h18M8 21h8M12 18v3',

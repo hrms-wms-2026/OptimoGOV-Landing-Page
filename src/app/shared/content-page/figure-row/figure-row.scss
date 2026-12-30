@@ -46,3 +46,24 @@ span {
   font-size: 15px;
   color: var(--color-muted);
 }
+
+:host(.stacked) span {
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  :host(.stacked) {
+    .figures {
+      grid-template-columns: 1fr;
+    }
+
+    .figures div {
+      padding: 28px 24px 28px 0;
+      border-left: 0;
+
+      + div {
+        border-top: 1px solid var(--color-line);
+      }
+    }
+  }
+}

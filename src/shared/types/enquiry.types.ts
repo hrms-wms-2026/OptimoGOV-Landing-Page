@@ -1,15 +1,9 @@
+import type { ENQUIRY_TOPICS } from '../data/form-options';
 import type { LeadSource } from './lead-source.types';
 
-export type EnquiryTopic =
-  | 'General question'
-  | 'Pricing quote'
-  | 'Tender or RFP'
-  | 'Security information'
-  | 'Partnering'
-  | 'Investor enquiry'
-  | 'Support for existing customers';
+export type EnquiryTopic = (typeof ENQUIRY_TOPICS)[number];
 
-/** POST /api/forms/enquiry. Draft contract, final in Phase 4. */
+/** POST /api/forms/enquiry. The comments give the field names in the handover email template. */
 export interface EnquiryRequest {
   readonly name: string; // eName
   readonly email: string; // eEmail

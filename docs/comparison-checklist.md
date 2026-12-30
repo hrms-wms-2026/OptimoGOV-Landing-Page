@@ -38,6 +38,9 @@ The approved design is the handover website (59 HTML files), the same content as
 | Solution, service area, story and text pages (48) | No difference in the position, size, font or colour of any text, image or icon at 1440, 820 and 390 pixels wide.                                                                                                                 |
 | Solutions, privacy                                | No difference at the same three widths.                                                                                                                                                                                          |
 | Platform, why, company, resources                 | Position and height match at the same three widths. The small arrows and icons are drawn within 4 pixels of the original width, and the round arrow on the phone company page stays round (it is slightly oval in the original). |
+| Contact                                           | No difference in the position, size, font or colour of any text at 1440, 820 and 390 pixels wide, with both forms, the error messages and the thank-you message.                                                                 |
+| Health Check                                      | The same, with the services, questions, results and report form. While services are being picked, the count of questions follows the choice, where the original waits for the next step.                                         |
+| Health Check report                               | Compared as pictures with four sets of answers. The only difference is the footer line, which is always regular. The original turns it bold on some pages.                                                                       |
 | Popups and tabs                                   | The capability windows, story panels, tabs and questions were compared as pictures at 1440 and 390 pixels wide and match.                                                                                                        |
 
 `npm run test:e2e` compares one page of each layout with a stored picture, so a later change to the
@@ -50,20 +53,22 @@ another test checks that every photo loads. To accept an intended change, run
 Look here before building anything new. Each of these exists once, in `src/app/shared` or
 `src/app/layout`, and pages change its spacing with CSS custom properties instead of copying it.
 
-| Need                                          | Use                                                         |
-| --------------------------------------------- | ----------------------------------------------------------- |
-| Any popup, side panel or video window         | `ui/dialog`, with `look` set to `window`, `side` or `video` |
-| Service area or story details in a side panel | `ui/detail-panel`                                           |
-| Video                                         | `ui/video-modal`                                            |
-| Questions and answers                         | `ui/questions`, or `ui/accordion` for the list alone        |
-| Ticked list                                   | `ui/check-list`                                             |
-| Steps over time                               | `ui/timescale`                                              |
-| Certifications                                | `ui/certification-badges`                                   |
-| Closing call to action, Health Check banner   | `ui/cta-panel`, `ui/health-check-banner`                    |
-| Wide photo with text                          | `ui/photo-banner`                                           |
-| Tabs                                          | `appTabList` directive for the arrow keys                   |
-| Buttons, cards, chips, sections, grey bands   | Classes in `src/styles`                                     |
-| A page made of standard sections              | `content-page`, with the text in `src/content`              |
+| Need                                           | Use                                                          |
+| ---------------------------------------------- | ------------------------------------------------------------ |
+| Any popup, side panel or video window          | `ui/dialog`, with `look` set to `window`, `side` or `video`  |
+| Service area or story details in a side panel  | `ui/detail-panel`                                            |
+| Video                                          | `ui/video-modal`                                             |
+| Questions and answers                          | `ui/questions`, or `ui/accordion` for the list alone         |
+| Ticked list                                    | `ui/check-list`                                              |
+| Steps over time                                | `ui/timescale`                                               |
+| Certifications                                 | `ui/certification-badges`                                    |
+| Closing call to action, Health Check banner    | `ui/cta-panel`, `ui/health-check-banner`                     |
+| Wide photo with text                           | `ui/photo-banner`                                            |
+| Tabs or a choice of two                        | `appTabList` directive for the arrow keys                    |
+| Text box, long text box or list with its error | `forms/field`                                                |
+| Sending a form                                 | `forms/submission`, and `forms/form-failure` for the message |
+| Buttons, cards, chips, sections, grey bands    | Classes in `src/styles`                                      |
+| A page made of standard sections               | `content-page`, with the text in `src/content`               |
 
 ## Assets
 

@@ -15,6 +15,8 @@ const LAYOUTS = [
   { name: 'resources', path: '/resources.html' },
   { name: 'story', path: '/story-cardinia.html' },
   { name: 'company', path: '/company.html' },
+  { name: 'contact', path: '/contact.html' },
+  { name: 'health-check', path: '/health-check.html' },
 ];
 
 test.describe('approved look', () => {

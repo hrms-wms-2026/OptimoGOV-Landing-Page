@@ -1,6 +1,6 @@
 /**
  * Starter redirects from the current website, as supplied in redirects.csv.
- * The server applies them as permanent redirects in task P6.02, once their targets exist.
+ * The server answers them with a permanent redirect, with or without the last slash.
  *
  * Keep this file free of imports: build scripts load it directly with Node.
  */

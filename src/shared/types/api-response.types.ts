@@ -1,11 +1,13 @@
-/** Answers every /api/forms/* route gives. Draft contract, final in Phase 5. */
+/** Answers every /api/forms/* route gives. */
 export type ApiErrorCode =
   | 'invalid_input' // 400
+  | 'forbidden' // 403, sent from another website
   | 'not_found' // 404
   | 'payload_too_large' // 413
   | 'throttled' // 429
   | 'unexpected_error' // 500
-  | 'mail_unavailable'; // 503
+  | 'mail_unavailable' // 503, not sent
+  | 'mail_unconfirmed'; // 503, it may or may not have been sent
 
 export interface FormAccepted {
   readonly ok: true;
