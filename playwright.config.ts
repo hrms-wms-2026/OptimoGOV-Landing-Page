@@ -4,6 +4,8 @@ const port = Number(process.env['E2E_PORT'] ?? 4310);
 /** Where the test mail server takes mail, and lists what arrived. See tests/mail-server.ts. */
 const mailPort = port + 1;
 const mailListPort = port + 2;
+/** The same site with a measurement id, for tests/e2e/analytics.spec.ts. */
+const analyticsPort = port + 3;
 
 /** Runs against the production build, so run "npm run build" first. */
 export default defineConfig({
@@ -21,7 +23,10 @@ export default defineConfig({
     { name: 'desktop', use: devices['Desktop Chrome'] },
     { name: 'mobile', use: devices['Pixel 7'] },
   ],
-  metadata: { mailList: `http://127.0.0.1:${mailListPort}` },
+  metadata: {
+    mailList: `http://127.0.0.1:${mailListPort}`,
+    analyticsSite: `http://localhost:${analyticsPort}`,
+  },
   webServer: [
     {
       command: `node tests/mail-server.ts ${mailPort} ${mailListPort}`,
@@ -36,6 +41,7 @@ export default defineConfig({
         PORT: String(port),
         PUBLIC_ORIGIN: '',
         TRUST_PROXY: '',
+        GA_MEASUREMENT_ID: '',
         FORMS_MODE: 'smtp',
         SMTP_HOST: '127.0.0.1',
         SMTP_PORT: String(mailPort),
@@ -46,6 +52,18 @@ export default defineConfig({
         SMTP_PASS: '',
         MAIL_FROM: 'website@example.com',
         MAIL_TO: 'enquiry@optimogov.com',
+      },
+    },
+    {
+      command: 'node dist/optimo-landing/server/server.mjs',
+      url: `http://localhost:${analyticsPort}/api/health`,
+      env: {
+        NODE_ENV: 'development',
+        PORT: String(analyticsPort),
+        PUBLIC_ORIGIN: '',
+        TRUST_PROXY: '',
+        GA_MEASUREMENT_ID: 'G-TEST123',
+        FORMS_MODE: 'mock',
       },
     },
   ],

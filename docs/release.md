@@ -72,7 +72,7 @@ Then the go or no-go list in the [quality report](quality-report.md), and on the
 | ------------------------ | ------------------------------------------------------------------------------------------------------------ |
 | Change text or a page    | Edit `src/content`, open a pull request, release. Pages are built in advance, so a change needs a release    |
 | Change the mail password | Set the new one, restart, check for `mail.ready`, then remove the old one at the provider                    |
-| Turn on analytics        | Put the GA4 id in `analyticsId` in `src/content/site.ts` and release. It loads only after consent            |
+| Turn on analytics        | Set `GA_MEASUREMENT_ID` and restart, see [operations](operations.md#turn-on-analytics)                       |
 | Add an old address       | Add it to `src/content/redirects.ts` and release                                                             |
 | Update packages          | Once a month: `npm outdated` and `npm audit`, update, let the checks run, release                            |
 | Run more than one copy   | Start the same package again behind the load balancer, and set a shared limit on `/api/forms/*` at the proxy |

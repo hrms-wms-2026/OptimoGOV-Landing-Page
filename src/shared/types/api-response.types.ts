@@ -30,3 +30,8 @@ export type FormResponse = FormAccepted | ApiError;
 export interface HealthResponse {
   readonly status: 'ok';
 }
+
+export interface SettingsResponse {
+  /** GA4 measurement id. Empty while analytics are off. */
+  readonly analyticsId: string;
+}

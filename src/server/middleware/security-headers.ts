@@ -5,23 +5,15 @@ import { join } from 'node:path';
 import type { RequestHandler } from 'express';
 import helmet from 'helmet';
 
-import { SITE } from '../../content/site';
-
 const GOOGLE_SCRIPT = ['https://www.googletagmanager.com'];
-const GOOGLE_DATA = [
-  ...GOOGLE_SCRIPT,
-  'https://*.google-analytics.com',
-  'https://*.analytics.google.com',
-];
+/** From https://developers.google.com/tag-platform/security/guides/csp, without advertising. */
+const GOOGLE_DATA = [...GOOGLE_SCRIPT, 'https://*.google-analytics.com', 'https://*.google.com'];
 
 /**
  * Security headers for every answer. Google Analytics is only let in when a measurement id is set,
  * and the page itself loads it only after the visitor has accepted.
  */
-export function securityHeaders(
-  browserDir: string,
-  analyticsId: string = SITE.analyticsId,
-): RequestHandler {
+export function securityHeaders(browserDir: string, analyticsId: string): RequestHandler {
   const scripts = analyticsId ? GOOGLE_SCRIPT : [];
   const data = analyticsId ? GOOGLE_DATA : [];
   const helmetHeaders = helmet({

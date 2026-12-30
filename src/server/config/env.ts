@@ -29,6 +29,8 @@ export interface ServerConfig {
   /** Name of this build, for the logs. */
   readonly release: string;
   readonly mail: MailConfig;
+  /** GA4 measurement id. Analytics stay off while it is empty. */
+  readonly analyticsId: string;
 }
 
 type Env = Readonly<Record<string, string | undefined>>;
@@ -48,6 +50,7 @@ export function readConfig(env: Env): ServerConfig {
     trustProxy: readTrustProxy(env['TRUST_PROXY'] || '0'),
     release: env['RELEASE'] || 'unknown',
     mail: readMail(env, production),
+    analyticsId: readAnalyticsId(env['GA_MEASUREMENT_ID'] || ''),
   };
 }
 
@@ -65,6 +68,13 @@ function readOrigin(value: string): URL {
     throw new Error('PUBLIC_ORIGIN must be an origin only, such as https://optimogov.com.');
   }
   return url;
+}
+
+function readAnalyticsId(value: string): string {
+  if (value && !/^G-[A-Z\d]+$/.test(value)) {
+    throw new Error('GA_MEASUREMENT_ID must be a GA4 id, such as G-XXXXXXX, or empty.');
+  }
+  return value;
 }
 
 function readTrustProxy(value: string): number | readonly string[] {

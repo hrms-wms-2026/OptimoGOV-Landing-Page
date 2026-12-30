@@ -4,6 +4,7 @@ import { RouterLink } from '@angular/router';
 
 import { FOOTER_COMPANY, FOOTER_POLICIES, FOOTER_SOLUTIONS } from '../../../content/navigation';
 import { REGIONS, RegionId } from '../../../content/regions/regions';
+import { ConsentService } from '../../core/services/consent.service';
 import { MediaQueries } from '../../core/services/media-queries';
 import { RegionService } from '../../core/services/region.service';
 import { RegionStore } from '../../core/state/region.store';
@@ -21,6 +22,7 @@ export class Footer {
   protected readonly policies = FOOTER_POLICIES;
   protected readonly regions = REGIONS;
   protected readonly current = inject(RegionStore).region;
+  protected readonly consent = inject(ConsentService);
 
   private readonly service = inject(RegionService);
   private readonly media = inject(MediaQueries);

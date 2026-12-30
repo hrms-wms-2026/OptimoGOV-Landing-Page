@@ -66,6 +66,7 @@ beforeEach(async () => {
     emails: { send: (...details) => emails.send(...details) },
     logger: new Logger({ environment: 'test', release: 'r1' }, (line) => log.push(line)),
     metrics,
+    analyticsId: 'G-TEST',
     allowedHosts: ['optimogov.com', '127.0.0.1'],
     trustProxy: 1,
     secureHeaders: true,
@@ -93,6 +94,14 @@ describe('health', () => {
     expect(response.headers.get('cache-control')).toBe('no-store');
     expect(response.headers.has('x-powered-by')).toBe(false);
     expect(await response.json()).toEqual({ status: 'ok' });
+  });
+});
+
+describe('settings', () => {
+  it('tells the browser the measurement id and is never cached', async () => {
+    const response = await get('/api/settings');
+    expect(response.headers.get('cache-control')).toBe('no-store');
+    expect(await response.json()).toEqual({ analyticsId: 'G-TEST' });
   });
 });
 
@@ -240,23 +249,24 @@ describe('security headers', () => {
     const { headers } = await get('/about.html');
     const policy = headers.get('content-security-policy') ?? '';
     const hash = createHash('sha256').update(INLINE).digest('base64');
-    expect(policy).toContain(`script-src 'self' 'sha256-${hash}';`);
+    expect(policy).toContain(
+      `script-src 'self' 'sha256-${hash}' https://www.googletagmanager.com;`,
+    );
     expect(policy).toContain("frame-ancestors 'none'");
-    expect(policy).not.toContain('google');
     expect(headers.get('strict-transport-security')).toBe('max-age=31536000');
     expect(headers.get('x-content-type-options')).toBe('nosniff');
   });
 
-  it('let Google in only when a measurement id is set', async () => {
+  it('keep Google out while there is no measurement id', async () => {
     const app = express()
-      .use(securityHeaders(browserDir, 'G-TEST'))
+      .use(securityHeaders(browserDir, ''))
       .get('/', (_request, response) => void response.send('ok'));
     const server = app.listen(0);
     await new Promise((resolve) => server.once('listening', resolve));
     const { port } = server.address() as AddressInfo;
     const { headers } = await fetch(`http://127.0.0.1:${port}/`);
     server.close();
-    expect(headers.get('content-security-policy')).toContain(' https://www.googletagmanager.com;');
+    expect(headers.get('content-security-policy')).not.toContain('google');
   });
 });
 

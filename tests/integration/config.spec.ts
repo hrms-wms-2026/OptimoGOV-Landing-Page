@@ -12,6 +12,7 @@ describe('readConfig', () => {
       port: 3000,
       trustProxy: 0,
       mail: { mode: 'off' },
+      analyticsId: '',
     });
     expect(config.allowedHosts).toContain('optimogov.com');
   });
@@ -39,6 +40,11 @@ describe('readConfig', () => {
     });
   });
 
+  it('turns analytics on as soon as the id is there', () => {
+    expect(readConfig({ GA_MEASUREMENT_ID: '' }).analyticsId).toBe('');
+    expect(readConfig({ GA_MEASUREMENT_ID: 'G-ABC123' }).analyticsId).toBe('G-ABC123');
+  });
+
   it('reads the proxies in front', () => {
     expect(readConfig({ TRUST_PROXY: '2' }).trustProxy).toBe(2);
     expect(readConfig({ TRUST_PROXY: '10.0.0.0/8, ::1' }).trustProxy).toEqual([
@@ -61,6 +67,7 @@ describe('readConfig', () => {
     ['SMTP_SECURE', { ...SMTP, SMTP_SECURE: 'yes' }],
     ['SMTP_REQUIRE_TLS', { ...SMTP, SMTP_REQUIRE_TLS: 'false' }],
     ['SMTP_AUTH_MODE', { ...SMTP, SMTP_AUTH_MODE: 'oauth2' }],
+    ['GA_MEASUREMENT_ID', { GA_MEASUREMENT_ID: 'UA-1234-1' }],
     ['MAIL_FROM', { ...SMTP, SMTP_USER: 'web' }],
     ['MAIL_FROM', { ...SMTP, MAIL_FROM: 'OptimoGov <web@optimogov.com>' }],
     ['MAIL_TO', { ...SMTP, MAIL_TO: 'a@optimogov.com, b@optimogov.com' }],

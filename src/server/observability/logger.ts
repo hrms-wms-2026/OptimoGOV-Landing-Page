@@ -14,6 +14,8 @@ export interface LogDetails {
   readonly providerCode?: string;
   readonly port?: number;
   readonly mail?: string;
+  /** Whether a GA4 measurement id is set. */
+  readonly analytics?: 'on' | 'off';
   /** Kind and place of an unexpected error. Its message is left out, because it can hold input. */
   readonly error?: { readonly name: string; readonly at: readonly string[] };
   readonly metrics?: object;
