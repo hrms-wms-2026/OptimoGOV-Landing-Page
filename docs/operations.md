@@ -31,6 +31,16 @@ How to run the server. For releases, going back and incidents, see [release](rel
 Sign-in with OAuth is not built, because no provider has asked for it yet. If ours does, it is added
 in `src/server/mail/smtp.transport.ts`.
 
+## Turn on analytics
+
+1. Put the GA4 measurement id in `GA_MEASUREMENT_ID` in `.env`, such as `G-XXXXXXX`.
+2. Restart. `server.started` in the log says `"analytics":"on"`.
+3. Clear the HTML in the CDN if there is one, because its copies carry the old security headers, which
+   keep Google out.
+4. Open the site, press Accept, and look for your visit under Realtime in Google Analytics.
+
+Empty the setting and restart to turn it off again.
+
 ## What a form answer means
 
 | Outcome in the log | Answer                 | Was it sent?                                                              |

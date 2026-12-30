@@ -79,7 +79,7 @@ session storage, and sends them only with a form.
 
 `middleware/security-headers.ts` sets them for every answer. The content policy allows our own files
 and the exact small scripts Angular puts in the built pages, whose hashes are read at start-up. Google
-is allowed only when `analyticsId` is set. `ng serve` runs without these headers, because its live
+is allowed only when `GA_MEASUREMENT_ID` is set. `ng serve` runs without these headers, because its live
 reload needs scripts the policy forbids.
 
 ## Health Check
@@ -98,5 +98,10 @@ original words back. Mark text that must never change with `data-keep-wording`.
 
 ## Consent and analytics
 
-GA4 loads only when `analyticsId` in `src/content/site.ts` is set and the visitor has accepted
-cookies. It is empty today, so nothing is loaded.
+GA4 loads only when `GA_MEASUREMENT_ID` is set on the server and the visitor has accepted cookies. The
+pages are built in advance, so after a yes the browser asks `/api/settings` for the id. While it is
+empty, nothing is loaded.
+
+The answer is kept in the visitor's browser. "Cookie settings" in the footer shows the banner again.
+When a visitor takes back a yes, `AnalyticsService` removes the GA4 cookies and loads the page again,
+because a script cannot be unloaded. Another tab that is already open follows at its next full load.

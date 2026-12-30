@@ -49,6 +49,13 @@ test.describe('opened parts have no accessibility problems', () => {
     expect(await problems(page)).toEqual([]);
   });
 
+  test('cookie settings', async ({ page }) => {
+    await openPage(page, '/privacy.html');
+    await page.getByRole('button', { name: 'Cookie settings' }).click();
+    await expect(page.getByRole('region', { name: 'Cookie consent' })).toBeFocused();
+    expect(await problems(page)).toEqual([]);
+  });
+
   test('form errors', async ({ page }) => {
     await openPage(page, '/contact.html');
     await page.getByRole('button', { name: 'Request my demo' }).click();

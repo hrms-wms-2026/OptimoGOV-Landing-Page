@@ -55,6 +55,7 @@
         @for (link of policies; track link.label) {
           <a [routerLink]="link.path">{{ link.label }}</a>
         }
+        <button type="button" (click)="consent.reopen()">Cookie settings</button>
       </nav>
     </div>
   </div>

@@ -59,7 +59,11 @@ if (isServer) {
     if (error) {
       throw error;
     }
-    logger.info('server.started', { port: config.port, mail: config.mail.mode });
+    logger.info('server.started', {
+      port: config.port,
+      mail: config.mail.mode,
+      analytics: config.analyticsId ? 'on' : 'off',
+    });
     void checkMail();
   });
 

@@ -16,6 +16,8 @@ export interface AppOptions extends PageRouterOptions {
   readonly emails: EmailService;
   readonly logger: Logger;
   readonly metrics: Metrics;
+  /** GA4 measurement id, or empty. */
+  readonly analyticsId: string;
   readonly allowedHosts: readonly string[];
   readonly trustProxy: number | readonly string[];
   /** False for "ng serve", whose live reload needs scripts the policy forbids. */
@@ -30,7 +32,7 @@ export function createApp(options: AppOptions): Express {
   app.set('trust proxy', trustProxy);
   app.use(requestId, requestLog(logger, metrics));
   if (options.secureHeaders) {
-    app.use(securityHeaders(options.browserDir));
+    app.use(securityHeaders(options.browserDir, options.analyticsId));
   }
   app.use(compression());
   app.use('/api', createApiRouter({ ...options, forms: new FormsService(emails) }));

@@ -13,8 +13,13 @@ export class ConsentService {
   /** "unknown" until the browser has been asked, so the server never draws the banner. */
   private readonly choice = signal<ConsentChoice | 'unknown' | 'unanswered'>('unknown');
 
-  readonly needsAnswer = computed(() => this.choice() === 'unanswered');
+  /** How often the visitor asked to see the question again since their last answer. */
+  private readonly reopenings = signal(0);
+
+  readonly reopened = this.reopenings.asReadonly();
+  readonly needsAnswer = computed(() => this.choice() === 'unanswered' || this.reopened() > 0);
   readonly analyticsAllowed = computed(() => this.choice() === 'yes');
+  readonly analyticsRefused = computed(() => this.choice() === 'no');
 
   constructor() {
     afterNextRender(() => {
@@ -23,8 +28,15 @@ export class ConsentService {
     });
   }
 
+  /** Asks again. The last answer counts until there is a new one. */
+  reopen(): void {
+    this.reopenings.update((count) => count + 1);
+  }
+
   answer(choice: ConsentChoice): void {
-    this.choice.set(choice);
+    // Saved first, because taking back a yes loads the page again.
     this.storage.set(STORAGE_KEY, choice);
+    this.choice.set(choice);
+    this.reopenings.set(0);
   }
 }
