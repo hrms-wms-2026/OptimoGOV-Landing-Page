@@ -1,7 +1,7 @@
 # Deployment requirements
 
 Vendor-neutral. Nothing here chooses a host, a service level, a database or a queue. Open items
-block going live (Phase 7), not building the pages.
+block going live (see [release](release.md)), not building the pages.
 
 ## Topology
 
@@ -48,15 +48,15 @@ Names and dates are to be agreed with the company. None have been confirmed.
 
 | Decision                                                 | Owner role         | Needed by        | Status                                            |
 | -------------------------------------------------------- | ------------------ | ---------------- | ------------------------------------------------- |
-| Node host and region                                     | IT / DevOps        | Start of Phase 6 | Open                                              |
-| CDN, WAF and TLS certificates                            | IT / Security      | Start of Phase 6 | Open                                              |
-| Domain and DNS control                                   | IT                 | Start of Phase 7 | Open                                              |
-| Expected traffic, availability and recovery targets      | Business / IT      | Start of Phase 6 | Open                                              |
-| Number of copies, and shared rate limit if more than one | DevOps             | Start of Phase 6 | Open. Start with one unless the targets need more |
-| SMTP provider, sign-in method, From address              | IT / Business      | Start of Phase 5 | Open                                              |
-| Sender domain records (SPF, DKIM, DMARC)                 | IT                 | Start of Phase 7 | Open                                              |
-| What happens to leads if mail is down                    | Business           | Start of Phase 5 | Open. No durable storage is planned               |
-| Who can read the enquiry mailbox                         | Business / Privacy | Start of Phase 7 | Open                                              |
-| Monitoring platform, alerts and on-call owner            | DevOps             | Start of Phase 6 | Open                                              |
-| Log retention and redaction                              | Security / Privacy | Start of Phase 6 | Open                                              |
-| GA4 measurement ID                                       | Marketing          | Start of Phase 7 | Open. Analytics stay off without it               |
+| Node host and region                                     | IT / DevOps        | Test environment | Open                                              |
+| CDN, WAF and TLS certificates                            | IT / Security      | Test environment | Open                                              |
+| Domain and DNS control                                   | IT                 | Test environment | Open                                              |
+| Expected traffic, availability and recovery targets      | Business / IT      | Test environment | Open                                              |
+| Number of copies, and shared rate limit if more than one | DevOps             | Test environment | Open. Start with one unless the targets need more |
+| SMTP provider, sign-in method, From address              | IT / Business      | Test environment | Open                                              |
+| Sender domain records (SPF, DKIM, DMARC)                 | IT                 | Test environment | Open                                              |
+| What happens to leads if mail is down                    | Business           | Test environment | Open. No durable storage is planned               |
+| Who can read the enquiry mailbox                         | Business / Privacy | Test environment | Open                                              |
+| Monitoring platform, alerts and on-call owner            | DevOps             | Test environment | Open                                              |
+| Log retention and redaction                              | Security / Privacy | Test environment | Open                                              |
+| GA4 measurement ID                                       | Marketing          | Test environment | Open. Analytics stay off without it               |

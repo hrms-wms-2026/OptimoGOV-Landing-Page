@@ -42,7 +42,8 @@ The parts every page shares are listed in the [comparison checklist](comparison-
 ## Requests
 
 1. `/api/*`: never cached, JSON only. An unknown address is a JSON 404.
-2. `/index.html` moves to `/`. The query is kept.
+2. `/index.html` and the addresses of the old website (`src/content/redirects.ts`) move for good to
+   their new page. The query is kept.
 3. Files. Hashed JS and CSS are cached for a year, everything else is revalidated.
 4. A live page answers with its prerendered HTML.
 5. Anything else gets the approved 404 page with status 404.

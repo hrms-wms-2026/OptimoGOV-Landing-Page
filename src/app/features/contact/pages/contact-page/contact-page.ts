@@ -16,6 +16,7 @@ import { SITE } from '../../../../../content/site';
 import type { EnquiryTopic } from '../../../../../shared/types/enquiry.types';
 import { MediaQueries } from '../../../../core/services/media-queries';
 import { RegionStore } from '../../../../core/state/region.store';
+import { MainPhoto } from '../../../../shared/directives/main-photo';
 import { TabList } from '../../../../shared/directives/tab-list';
 import { Icon } from '../../../../shared/ui/icon/icon';
 import { DemoForm } from '../../components/demo-form/demo-form';
@@ -35,7 +36,7 @@ const TOPICS: Readonly<Partial<Record<string, EnquiryTopic>>> = {
 
 @Component({
   selector: 'app-contact-page',
-  imports: [DemoForm, EnquiryForm, Icon, RouterLink, TabList],
+  imports: [DemoForm, EnquiryForm, Icon, MainPhoto, RouterLink, TabList],
   templateUrl: './contact-page.html',
   styleUrl: './contact-page.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

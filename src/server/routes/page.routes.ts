@@ -3,6 +3,7 @@ import { join } from 'node:path';
 
 import express, { type RequestHandler, Router } from 'express';
 
+import type { Redirect } from '../../content/redirects';
 import { setRoute } from '../middleware/request-log';
 
 export interface PageRouterOptions {
@@ -10,6 +11,8 @@ export interface PageRouterOptions {
   readonly browserDir: string;
   /** True for an address the page registry says is live. */
   readonly isPage: (path: string) => boolean;
+  /** Addresses of the old website. */
+  readonly redirects: readonly Redirect[];
   /** Answers with the prerendered page. */
   readonly renderPage: RequestHandler;
 }
@@ -20,13 +23,24 @@ const IMMUTABLE = 'public, max-age=31536000, immutable';
 const HASHED_FILE = /-[A-Za-z0-9_]{8}\.(?:js|css)$/;
 
 export function createPageRouter(options: PageRouterOptions): Router {
-  const { browserDir, isPage, renderPage } = options;
+  const { browserDir, isPage, redirects, renderPage } = options;
+  const moved = new Map([['/index.html', '/']]);
+  for (const { from, to } of redirects) {
+    if (to) moved.set(from.replace(/\/$/, ''), to);
+  }
   const router = Router({ caseSensitive: true, strict: true });
 
-  router.get('/index.html', (request, response) => {
+  router.use((request, response, next) => {
+    const target = moved.get(request.path.replace(/(?<=.)\/$/, ''));
+    if (target === undefined || (request.method !== 'GET' && request.method !== 'HEAD')) {
+      next();
+      return;
+    }
     setRoute(response, 'redirect');
+    response.setHeader('Cache-Control', REVALIDATE);
+    // Campaign details in the query are kept.
     const query = request.originalUrl.indexOf('?');
-    response.redirect(301, query === -1 ? '/' : `/${request.originalUrl.slice(query)}`);
+    response.redirect(301, query === -1 ? target : target + request.originalUrl.slice(query));
   });
 
   // HTML never leaves through this handler, or a build file could bypass the 404 rules below.
@@ -68,7 +82,7 @@ export function createPageRouter(options: PageRouterOptions): Router {
     if (existsSync(page)) {
       response.sendFile(
         page,
-        { cacheControl: false, etag: false, lastModified: false },
+        { acceptRanges: false, cacheControl: false, etag: false, lastModified: false },
         (error) => {
           if (error) next(error);
         },

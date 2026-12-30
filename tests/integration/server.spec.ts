@@ -5,8 +5,11 @@ import type { AddressInfo } from 'node:net';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
+import express from 'express';
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 
+import { ROUTED_PAGES } from '../../src/content/page-registry';
+import { REDIRECTS } from '../../src/content/redirects';
 import { createApp } from '../../src/server/app';
 import {
   type EmailService,
@@ -15,6 +18,7 @@ import {
   createEmailService,
 } from '../../src/server/mail/email.service';
 import { FORM_LIMIT } from '../../src/server/middleware/rate-limit';
+import { securityHeaders } from '../../src/server/middleware/security-headers';
 import { Logger } from '../../src/server/observability/logger';
 import { Metrics } from '../../src/server/observability/metrics';
 import { FORM_NAMES } from '../../src/server/validators/forms.validator';
@@ -37,6 +41,8 @@ beforeAll(() => {
   writeFileSync(join(browserDir, 'index.html'), `<script>${INLINE}</script>`);
   writeFileSync(join(browserDir, 'about.html/index.html'), 'raw file');
   writeFileSync(join(browserDir, 'chunk-XRZuXhCq.js'), '1');
+  writeFileSync(join(browserDir, 'large-ABCDEFGH.js'), 'x'.repeat(5000));
+  writeFileSync(join(browserDir, 'film.mp4'), 'x'.repeat(2000));
   writeFileSync(join(browserDir, 'logo.png'), 'logo');
 });
 
@@ -49,6 +55,7 @@ beforeEach(async () => {
   const app = createApp({
     browserDir,
     isPage: (path) => path === '/' || path === '/about.html' || path === '/broken.html',
+    redirects: REDIRECTS,
     renderPage: (request, response, next) => {
       if (request.path === '/broken.html') {
         next(new Error('secret detail'));
@@ -239,6 +246,18 @@ describe('security headers', () => {
     expect(headers.get('strict-transport-security')).toBe('max-age=31536000');
     expect(headers.get('x-content-type-options')).toBe('nosniff');
   });
+
+  it('let Google in only when a measurement id is set', async () => {
+    const app = express()
+      .use(securityHeaders(browserDir, 'G-TEST'))
+      .get('/', (_request, response) => void response.send('ok'));
+    const server = app.listen(0);
+    await new Promise((resolve) => server.once('listening', resolve));
+    const { port } = server.address() as AddressInfo;
+    const { headers } = await fetch(`http://127.0.0.1:${port}/`);
+    server.close();
+    expect(headers.get('content-security-policy')).toContain(' https://www.googletagmanager.com;');
+  });
 });
 
 describe('pages', () => {
@@ -268,6 +287,43 @@ describe('pages', () => {
     const response = await get('/index.html?utm_source=x');
     expect(response.status).toBe(301);
     expect(response.headers.get('location')).toBe('/?utm_source=x');
+  });
+
+  it('moves every old address that has a new page, with or without the last slash', async () => {
+    const live = new Set<string>(ROUTED_PAGES.map((page) => page.path));
+    expect(REDIRECTS).toHaveLength(20);
+    for (const { from, to } of REDIRECTS) {
+      for (const path of [from, from.slice(0, -1)]) {
+        const response = await get(`${path}?utm_source=x&a=1`);
+        // The handover names no new page for the old terms of use.
+        expect(response.status, path).toBe(to ? 301 : 404);
+        expect(response.headers.get('location')).toBe(to && `${to}?utm_source=x&a=1`);
+      }
+      expect(to === null || live.has(to), `${from} leads to a live page`).toBe(true);
+    }
+  });
+
+  it('compresses text and lets a video be read in parts', async () => {
+    const script = await get('/large-ABCDEFGH.js');
+    expect(script.headers.get('content-encoding')).toBeTruthy();
+    expect(script.headers.get('vary')).toContain('Accept-Encoding');
+    const part = await fetch(`${origin}/film.mp4`, { headers: { Range: 'bytes=0-3' } });
+    expect(part.status).toBe(206);
+    expect(part.headers.get('content-range')).toBe('bytes 0-3/2000');
+    expect(part.headers.has('content-encoding')).toBe(false);
+  });
+
+  it('stays a 404 when part of a missing file is asked for', async () => {
+    const response = await fetch(`${origin}/nope.mp4`, { headers: { Range: 'bytes=0-3' } });
+    expect(response.status).toBe(404);
+  });
+
+  it('confirms a file that has not changed without sending it again', async () => {
+    const etag = (await get('/logo.png')).headers.get('etag') ?? '';
+    const again = await fetch(`${origin}/logo.png`, {
+      headers: { 'If-None-Match': etag, 'Cache-Control': 'max-age=0' },
+    });
+    expect(again.status).toBe(304);
   });
 
   it('only caches hashed files for good', async () => {
