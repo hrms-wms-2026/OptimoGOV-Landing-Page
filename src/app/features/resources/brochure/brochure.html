@@ -1,0 +1,36 @@
+<section class="section" id="brochure">
+  <div class="section-inner">
+    <div class="brochure" appRevealOnScroll>
+      <div>
+        <h2>The platform overview brochure</h2>
+        <p class="section-intro">Everything in one short read to share with your team.</p>
+        <app-check-list
+          [items]="[
+            'Every solution on one platform',
+            'The shared platform, integrations and implementation',
+            'Security, support and customer results',
+          ]"
+        />
+        <div class="actions">
+          <a
+            class="btn btn-primary"
+            href="/media/optimogov-platform-overview.pdf"
+            download="optimogov-platform-overview.pdf"
+            >Download the brochure</a
+          >
+          <a class="btn btn-outline" routerLink="/contact.html" fragment="enquire"
+            >Request a solution guide</a
+          >
+        </div>
+        <p class="file">PDF, 10 pages, 2 MB</p>
+      </div>
+      <div class="cover">
+        <img
+          src="/assets/images/photos/cover-of-the-optimogov-platform-overview.webp"
+          alt="Cover of the OptimoGov platform overview brochure"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+</section>

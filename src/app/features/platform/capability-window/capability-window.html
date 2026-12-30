@@ -1,0 +1,130 @@
+<app-dialog look="window" labelledBy="capability-title">
+  <div class="layout">
+    @for (item of [capability()]; track item.name) {
+      <aside>
+        <img [src]="item.image" alt="" [class.low]="item.icon === 'resources'" />
+        <div class="overview">
+          <span class="dot"><svg [appIcon]="item.icon"></svg></span>
+          <h3 id="capability-title">{{ item.name }}</h3>
+          <p>{{ item.summary }}</p>
+          <div class="facts">
+            @for (fact of item.facts; track fact.value) {
+              <div>
+                <b>{{ fact.value }}</b><span>{{ fact.label }}</span>
+              </div>
+            }
+          </div>
+        </div>
+      </aside>
+
+      <div class="body">
+        <!-- The keyboard has to be able to scroll this part. -->
+        <div class="scroll" tabindex="0" role="region" aria-labelledby="capability-title">
+          <h4>What it covers</h4>
+          <ol>
+            @for (part of item.covers; track part.title) {
+              <li>
+                <b>{{ part.title }}</b>
+                <p>{{ part.text }}</p>
+              </li>
+            }
+          </ol>
+
+          @for (group of labels(); track group.title) {
+            <div class="extra">
+              <h4>{{ group.title }}</h4>
+              <div class="labels">
+                @for (label of group.labels; track label) {
+                  <span>{{ label }}</span>
+                }
+              </div>
+            </div>
+          }
+
+          @switch (item.extra) {
+            @case ('systems') {
+              <div class="extra">
+                <h4>Integration types</h4>
+                <div class="boxes">
+                  @for (system of systems(); track system.title) {
+                    <div class="system">
+                      <div class="system-title">
+                        <span class="dot"><svg [appIcon]="system.icon"></svg></span>
+                        <b>{{ system.title }}</b>
+                        @if (system.names.length) {
+                          <em>{{ system.names.length }}</em>
+                        }
+                      </div>
+                      @if (system.names.length) {
+                        <div class="labels">
+                          @for (name of system.names; track name) {
+                            <span>{{ name }}</span>
+                          }
+                        </div>
+                      } @else {
+                        <p>Your finance or ERP system, agreed with your team.</p>
+                      }
+                      <p class="use">{{ system.text }}</p>
+                    </div>
+                  }
+                </div>
+              </div>
+            }
+            @case ('building') {
+              <div class="extra">
+                <h4>Ways to build</h4>
+                <div class="boxes three">
+                  @for (way of waysToBuild; track way.title; let index = $index) {
+                    <div>
+                      <span>0{{ index + 1 }}</span
+                      ><b>{{ way.title }}</b>
+                      <p>{{ way.text }}</p>
+                    </div>
+                  }
+                </div>
+              </div>
+            }
+            @case ('automation') {
+              <div class="extra">
+                <div class="boxes">
+                  <div>
+                    <h4>Available now</h4>
+                    <div class="labels">
+                      @for (label of availableNow; track label) {
+                        <span>{{ label }}</span>
+                      }
+                    </div>
+                  </div>
+                  <div class="soon">
+                    <h4>In development</h4>
+                    <div class="labels">
+                      @for (label of inDevelopment; track label) {
+                        <span>{{ label }}</span>
+                      }
+                    </div>
+                  </div>
+                </div>
+              </div>
+            }
+          }
+        </div>
+
+        <div class="footer">
+          <button
+            type="button"
+            [attr.aria-label]="'Previous: ' + previous().name"
+            (click)="move(-1)"
+          >
+            <svg appIcon="arrow-right" class="back"></svg><span>{{ previous().name }}</span>
+          </button>
+          <button type="button" [attr.aria-label]="'Next: ' + next().name" (click)="move(1)">
+            <span>{{ next().name }}</span><svg appIcon="arrow-right"></svg>
+          </button>
+          <a class="btn btn-primary" routerLink="/contact.html"
+            >Book a demo <svg appIcon="arrow-right"></svg
+          ></a>
+        </div>
+      </div>
+    }
+  </div>
+</app-dialog>

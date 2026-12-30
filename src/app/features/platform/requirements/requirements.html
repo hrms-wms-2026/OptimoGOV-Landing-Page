@@ -1,0 +1,73 @@
+<section class="band band-grey" id="non-functional">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>Secure and reliable, at any scale.</h2>
+    <p class="section-intro" appRevealOnScroll>
+      The non-functional requirements councils score in every tender, answered in one place.
+    </p>
+    <div class="columns" appRevealOnScroll>
+      <div
+        class="tabs"
+        appTabList
+        aria-label="Non-functional requirements"
+        aria-orientation="vertical"
+      >
+        @for (item of requirements; track item.id) {
+          <button
+            type="button"
+            role="tab"
+            [id]="'requirement-' + item.id"
+            [attr.aria-controls]="'answer-' + item.id"
+            [attr.aria-selected]="item.id === current()"
+            [tabIndex]="item.id === current() ? 0 : -1"
+            (click)="current.set(item.id)"
+          >
+            <span class="mark"><svg [appIcon]="item.icon"></svg></span>
+            <span
+              ><b>{{ item.name }}</b
+              ><small>{{ item.summary }}</small></span
+            >
+          </button>
+        }
+      </div>
+      <div class="answers">
+        @for (item of requirements; track item.id) {
+          <div
+            role="tabpanel"
+            [id]="'answer-' + item.id"
+            [attr.aria-labelledby]="'requirement-' + item.id"
+            [hidden]="item.id !== current()"
+          >
+            <div class="figure">
+              <b>{{ item.figure.value }}</b><span>{{ item.figure.label }}</span>
+            </div>
+            <h3>{{ item.name }}</h3>
+            <p>{{ item.intro }}</p>
+            <app-check-list [items]="item.points" />
+            @if (item.link; as link) {
+              <a class="text-link" [routerLink]="link.href | url"
+                >{{ link.label }} <svg appIcon="arrow-right"></svg
+              ></a>
+            }
+          </div>
+        }
+      </div>
+    </div>
+    <div class="certifications" appRevealOnScroll>
+      <b>Independently certified</b>
+      <div>
+        @for (item of certifications; track item.name) {
+          <span
+            ><img
+              [src]="'/assets/images/awards/' + item.image + '.png'"
+              [alt]="item.name + ' logo'"
+              loading="lazy"
+            /><small>{{ item.name }}</small></span
+          >
+        }
+      </div>
+      <a class="text-link" routerLink="/security.html"
+        >Security details <svg appIcon="arrow-right"></svg
+      ></a>
+    </div>
+  </div>
+</section>

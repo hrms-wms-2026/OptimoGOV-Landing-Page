@@ -1,42 +1,47 @@
 import {
   ChangeDetectionStrategy,
   Component,
-  ElementRef,
+  DestroyRef,
+  afterNextRender,
+  inject,
   input,
   signal,
   viewChild,
 } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { ActivatedRoute } from '@angular/router';
 
-import { Icon } from '../icon/icon';
+import { Dialog } from '../dialog/dialog';
 
-/** Shows a video over the page. The file is only requested once a visitor opens it. */
+/** The platform overview video. The file is only requested once a visitor opens it. */
 @Component({
   selector: 'app-video-modal',
-  imports: [Icon],
+  imports: [Dialog],
   templateUrl: './video-modal.html',
   styleUrl: './video-modal.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class VideoModal {
-  readonly src = input.required<string>();
-  readonly label = input.required<string>();
+  /** An address ending in this fragment, such as #video, opens the video. */
+  readonly fragment = input<string>();
 
   protected readonly isOpen = signal(false);
-  private readonly dialog = viewChild.required<ElementRef<HTMLDialogElement>>('dialog');
+  private readonly dialog = viewChild.required(Dialog);
 
-  /** Call from a click or key press: browsers only allow sound after one. */
+  constructor() {
+    const route = inject(ActivatedRoute);
+    const destroyRef = inject(DestroyRef);
+    afterNextRender(() => {
+      route.fragment.pipe(takeUntilDestroyed(destroyRef)).subscribe((fragment) => {
+        if (fragment && fragment === this.fragment()) {
+          this.open();
+        }
+      });
+    });
+  }
+
   open(): void {
     this.isOpen.set(true);
-    this.dialog().nativeElement.showModal();
-  }
-
-  protected close(): void {
-    this.dialog().nativeElement.close();
-  }
-
-  protected closeOnBackdrop(event: MouseEvent): void {
-    if (event.target === this.dialog().nativeElement) {
-      this.close();
-    }
+    this.dialog().open();
   }
 }

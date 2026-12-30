@@ -1,0 +1,126 @@
+<app-page-hero [hero]="content().hero" />
+
+@for (section of content().sections; track $index) {
+  @if (section.kind === 'questions') {
+    <app-questions [items]="section.items" />
+  } @else if (section.kind === 'platform') {
+    <section class="section">
+      <div class="section-inner">
+        <h2 appRevealOnScroll>Runs on one platform. Shared with every service.</h2>
+        <p class="section-intro" appRevealOnScroll>
+          Customer records, payments, reporting and integrations are shared across every OptimoGov
+          solution.
+        </p>
+        <app-platform-links appRevealOnScroll />
+      </div>
+    </section>
+  } @else {
+    <section
+      class="section"
+      [class.close]="section.kind === 'figures' && !section.roomy"
+      [class.centred]="section.kind === 'certifications'"
+      [attr.id]="section.id"
+    >
+      <div class="section-inner">
+        @if (section.title) {
+          <h2 appRevealOnScroll>{{ section.title }}</h2>
+        }
+        @if (section.intro) {
+          <p class="section-intro" appRevealOnScroll>{{ section.intro }}</p>
+        }
+        @switch (section.kind) {
+          @case ('figures') {
+            <app-figure-row appRevealOnScroll [items]="section.items" />
+          }
+          @case ('solutions') {
+            @if (section.note; as note) {
+              <app-note-box appRevealOnScroll [note]="note" />
+            }
+            <app-solution-list [items]="section.items" [demo]="section.demo" />
+          }
+          @case ('cards') {
+            @if (section.note; as note) {
+              <app-note-box appRevealOnScroll [note]="note" />
+            }
+            <app-numbered-cards
+              appRevealOnScroll
+              [items]="section.items"
+              [columns]="section.columns ?? 2"
+            />
+          }
+          @case ('steps') {
+            <app-step-list class="steps" appRevealOnScroll [items]="section.items" />
+            <div class="action" appRevealOnScroll>
+              <a class="btn btn-primary" [routerLink]="section.action.href | url"
+                >{{ section.action.label }} <svg appIcon="arrow-right"></svg
+              ></a>
+            </div>
+          }
+          @case ('detail') {
+            <app-solution-detail
+              appRevealOnScroll
+              [summary]="section.summary"
+              [context]="section.context"
+              [points]="section.points"
+              [steps]="section.steps"
+              [action]="section.action"
+            />
+          }
+          @case ('ticks') {
+            <app-tick-cards appRevealOnScroll [items]="section.items" />
+          }
+          @case ('checklist') {
+            <ul class="tick-list checklist" appRevealOnScroll>
+              @for (item of section.items; track item) {
+                <li>{{ item }}</li>
+              }
+            </ul>
+          }
+          @case ('tiles') {
+            <app-icon-tiles appRevealOnScroll [items]="section.items" />
+          }
+          @case ('rows') {
+            <app-text-rows
+              [class.marked]="section.note"
+              appRevealOnScroll
+              [items]="section.items"
+            />
+            @if (section.note; as note) {
+              <p class="note" appRevealOnScroll>{{ note }}</p>
+            }
+          }
+          @case ('systems') {
+            <app-system-groups appRevealOnScroll [items]="section.items" />
+          }
+          @case ('timescale') {
+            <app-timescale appRevealOnScroll />
+          }
+          @case ('certifications') {
+            <app-certification-badges />
+          }
+          @case ('at-a-glance') {
+            <app-story-facts
+              appRevealOnScroll
+              [facts]="section.facts"
+              [solutions]="section.solutions"
+            />
+          }
+          @case ('story') {
+            <app-story-parts
+              appRevealOnScroll
+              [challenge]="section.challenge"
+              [changes]="section.changes"
+              [results]="section.results"
+            />
+            <p class="published" appRevealOnScroll>{{ section.published }}</p>
+          }
+          @case ('related') {
+            <app-related-links appRevealOnScroll [links]="section.links" />
+          }
+        }
+      </div>
+    </section>
+  }
+}
+
+<app-cta-panel />

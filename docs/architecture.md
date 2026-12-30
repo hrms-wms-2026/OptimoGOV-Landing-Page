@@ -5,7 +5,7 @@ One Node process serves everything from one address.
 ```text
 Browser ── GET /page.html ──► Express ──► prerendered Angular HTML
         ── GET /assets/… ───► Express ──► files in dist/optimo-landing/browser
-        ── /api/… ──────────► Express ──► health and form routes ──► FormDelivery (SMTP in Phase 5)
+        ── /api/… ──────────► Express ──► health and form routes ──► SMTP
 ```
 
 ## Layers
@@ -35,20 +35,59 @@ sitemap and the inventory all come from it. `npm run check:pages` compares it wi
 A page marked `planned` has no route and answers 404. When it is marked `foundation` or
 `migrated`, a missing component is a type error.
 
+48 of the pages use one layout, `src/app/shared/content-page`. Their text lives in `src/content` and is
+loaded only for the page being read, so adding such a page means adding its content, not a component.
+The parts every page shares are listed in the [comparison checklist](comparison-checklist.md).
+
 ## Requests
 
 1. `/api/*`: never cached, JSON only. An unknown address is a JSON 404.
-2. `/index.html` moves to `/`. The query is kept.
+2. `/index.html` and the addresses of the old website (`src/content/redirects.ts`) move for good to
+   their new page. The query is kept.
 3. Files. Hashed JS and CSS are cached for a year, everything else is revalidated.
 4. A live page answers with its prerendered HTML.
 5. Anything else gets the approved 404 page with status 404.
 
 ## Forms
 
-The types in `src/shared/types` are drafts of the three form requests. The routes accept JSON up to
-32 KB and hand it to a `FormDelivery`. Until SMTP is connected in Phase 5, that answers 503, so a
-visitor is never told that a lost message was sent. `FORMS_MODE=mock` accepts forms without sending
-them and is refused in production. Field validation, rate limits and email are Phase 5.
+The browser and the server share the request types in `src/shared/types`, the choices in
+`src/shared/data` and the Health Check scoring in `src/shared/utils`.
+
+1. A form checks its fields, then its API service adds where the visitor came from and posts JSON.
+2. `apiErrorInterceptor` turns every failure into one of a few reasons, and `Submission` lets only one
+   request go at a time. A thank-you appears only after the server has accepted the form.
+3. When sending fails, everything typed stays in place.
+
+On the server a form passes these steps, in `src/server`:
+
+1. `middleware/same-site`: only forms from our own pages. Another website gets 403.
+2. `middleware/rate-limit`: 20 forms in 15 minutes from one address, then 429.
+3. JSON up to 32 KB, then `validators/forms.validator` checks every field with Zod. Unknown fields,
+   line breaks in one-line fields and answers that do not match the chosen services are refused with
+   400 and a message for each field.
+4. `services/forms.service` fills one of the three templates in `mail/templates`.
+5. `mail/email.service` sends it once, to the address in the settings. A visitor can only set the reply
+   address. Success is reported only after the mail server has accepted the email.
+
+Email switches itself on when the SMTP settings are filled in. Until then forms answer 503. See
+[operations](operations.md) for the outcomes and the logs.
+
+`LeadSourceService` keeps the first page, the referrer without its query and three UTM values in
+session storage, and sends them only with a form.
+
+## Security headers
+
+`middleware/security-headers.ts` sets them for every answer. The content policy allows our own files
+and the exact small scripts Angular puts in the built pages, whose hashes are read at start-up. Google
+is allowed only when `analyticsId` is set. `ng serve` runs without these headers, because its live
+reload needs scripts the policy forbids.
+
+## Health Check
+
+Questions, services and score bands are data in `src/shared/data/health-check-questions.ts`. The score is
+never sent: the server works it out again from the answers. `HealthCheckStore` holds one visitor's
+progress and forgets it when they leave. The PDF is made in the browser, and its library is fetched
+only when a visitor downloads the report. The download does not depend on the email.
 
 ## Regions
 

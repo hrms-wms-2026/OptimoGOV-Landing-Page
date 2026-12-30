@@ -1,0 +1,124 @@
+<section class="intro">
+  <h1 class="reveal"><span class="heading-muted">Purpose-built</span> for government</h1>
+  <p class="lead reveal" style="--reveal-delay: 0.1s">
+    Specialist solutions on one platform, delivered by a team that knows how councils work. Our core
+    team has worked together since 2004, every implementation has gone live, and our people support
+    you 24/7 once you are up and running.
+  </p>
+  <div class="actions reveal" style="--reveal-delay: 0.2s">
+    <a class="btn btn-primary" routerLink="/contact.html">Book a demo</a>
+    <a class="btn btn-outline" routerLink="/why.html" fragment="implementation"
+      >See how we deliver</a
+    >
+  </div>
+  <button
+    type="button"
+    class="watch reveal"
+    style="--reveal-delay: 0.3s"
+    aria-haspopup="dialog"
+    (click)="video.open()"
+  >
+    <span class="dot"><svg appIcon="play"></svg></span>
+    <span><b>Watch the overview</b><small>The ultimate platform in about two minutes</small></span>
+  </button>
+  <app-photo-banner
+    appRevealOnScroll
+    src="/assets/images/photos/people-enjoying-a-sunny-day-in-a-local-park.webp"
+    alt="People enjoying a sunny day in a local park"
+  >
+    <div><b>60+</b><span>local governments use OptimoGov</span></div>
+    <div><b>2004</b><span>core team working together since</span></div>
+    <div><b>100%</b><span>go-live record</span></div>
+  </app-photo-banner>
+</section>
+
+<section class="section">
+  <div class="section-inner strengths">
+    <div class="pinned" appRevealOnScroll>
+      <h2>What sets us apart</h2>
+      <p class="section-intro">Three things councils tell us matter most.</p>
+    </div>
+    <ol appRevealOnScroll>
+      @for (item of strengths; track item.title; let index = $index) {
+        <li>
+          <em>0{{ index + 1 }}</em>
+          <div>
+            <b>{{ item.title }}</b><span>{{ item.text }}</span>
+          </div>
+        </li>
+      }
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="implementation">
+  <div class="section-inner">
+    <div class="delivery" appRevealOnScroll>
+      <div class="columns">
+        <div>
+          <h2>Live in eight weeks at North Sydney</h2>
+          <p class="section-intro">
+            Experienced people, automation and AI-assisted work make recent implementations 60%
+            faster.
+          </p>
+          <a class="text-link" routerLink="/implementation.html"
+            >Explore Implementation <svg appIcon="arrow-right"></svg
+          ></a>
+        </div>
+        <app-timescale compact />
+      </div>
+      <div class="stages">
+        @for (stage of stages; track stage.title) {
+          <div>
+            <b>{{ stage.title }}</b><span>{{ stage.text }}</span>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section security" id="security">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>Security your reviewers can check</h2>
+    <p class="section-intro" appRevealOnScroll>
+      Certificates and reports are shared on request, under NDA where needed.
+    </p>
+    <app-certification-badges />
+    <div class="points" appRevealOnScroll>
+      @for (item of security; track item.title) {
+        <div>
+          <span class="dot"><svg appIcon="check"></svg></span>
+          <b>{{ item.title }}</b>
+          <span>{{ item.text }}</span>
+        </div>
+      }
+    </div>
+    <a class="text-link" routerLink="/security.html" appRevealOnScroll
+      >Explore Security &amp; compliance <svg appIcon="arrow-right"></svg
+    ></a>
+  </div>
+</section>
+
+<section class="section" id="support">
+  <div class="section-inner support">
+    <div appRevealOnScroll>
+      <h2>Support around the clock</h2>
+      <p class="section-intro">
+        We support councils 24/7, with service levels and escalation routes agreed with each
+        council.
+      </p>
+      <a class="text-link" routerLink="/support.html"
+        >Explore Support <svg appIcon="arrow-right"></svg
+      ></a>
+    </div>
+    <div class="hours" appRevealOnScroll>
+      <b>24/7</b><span>support, every day of the year</span>
+      <app-check-list [items]="support" />
+    </div>
+  </div>
+</section>
+
+<app-questions [items]="questions()" />
+<app-cta-panel />
+<app-video-modal #video />

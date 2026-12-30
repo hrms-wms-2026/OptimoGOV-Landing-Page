@@ -1,0 +1,78 @@
+// The --field-* properties set the size and colours.
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--field-label-gap, 7px);
+  margin-bottom: var(--field-space, 16px);
+}
+
+label {
+  font-size: 14px;
+  font-weight: var(--field-label-weight, 600);
+
+  em {
+    font-style: normal;
+    font-weight: 400;
+    color: var(--color-muted);
+  }
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  height: var(--field-height, 54px);
+  padding: 0 16px;
+  font-size: var(--field-text, 15.5px);
+  font-weight: var(--field-text-weight, 400);
+  color: var(--color-ink);
+  appearance: none;
+  background-color: var(--field-background, #f7f7f5);
+  border: var(--field-border, 1px solid transparent);
+  border-radius: var(--radius-control);
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s,
+    background-color 0.2s;
+
+  &::placeholder {
+    color: #9aa1a9;
+  }
+
+  &:hover {
+    background-color: var(--field-background-hover, #f2f2f0);
+  }
+
+  &:focus {
+    background-color: var(--color-white);
+    border-color: var(--color-ink);
+    outline: none;
+    box-shadow: var(--field-ring, 0 0 0 4px var(--color-yellow-tint));
+  }
+
+  &.wrong {
+    background-color: var(--color-white);
+    border-color: #c2410c;
+    box-shadow: 0 0 0 4px #fdebe1;
+  }
+}
+
+select {
+  padding-right: 44px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231B232D' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px;
+}
+
+textarea {
+  height: auto;
+  min-height: 124px;
+  padding: 15px 16px;
+  resize: vertical;
+}
+
+.error {
+  font-size: 13px;
+  color: #b4380a;
+}

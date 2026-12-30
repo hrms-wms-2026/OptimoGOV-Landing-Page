@@ -1,0 +1,55 @@
+@let wrong = checked() && control().invalid;
+@let errorId = wrong ? name() + '-error' : null;
+
+<label [for]="name()"
+  >{{ label() }}
+  @if (optional()) {
+    <em>{{ optional() }}</em>
+  }
+</label>
+@if (options(); as options) {
+  <select
+    #box
+    [id]="name()"
+    [name]="name()"
+    [formControl]="control()"
+    [class.wrong]="wrong"
+    [attr.aria-invalid]="wrong || null"
+    [attr.aria-describedby]="errorId"
+  >
+    @for (option of options; track option) {
+      <option [value]="option">{{ option }}</option>
+    }
+  </select>
+} @else if (type() === 'long') {
+  <textarea
+    #box
+    [id]="name()"
+    [name]="name()"
+    [formControl]="control()"
+    [placeholder]="placeholder()"
+    [attr.maxlength]="limit()"
+    [class.wrong]="wrong"
+    [attr.aria-required]="!optional()"
+    [attr.aria-invalid]="wrong || null"
+    [attr.aria-describedby]="errorId"
+  ></textarea>
+} @else {
+  <input
+    #box
+    [id]="name()"
+    [name]="name()"
+    [type]="type()"
+    [formControl]="control()"
+    [placeholder]="placeholder()"
+    [attr.maxlength]="limit()"
+    [attr.autocomplete]="autocomplete()"
+    [class.wrong]="wrong"
+    [attr.aria-required]="!optional()"
+    [attr.aria-invalid]="wrong || null"
+    [attr.aria-describedby]="errorId"
+  />
+}
+@if (wrong) {
+  <span class="error" [id]="errorId">{{ error() }}</span>
+}

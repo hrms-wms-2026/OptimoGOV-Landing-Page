@@ -1,0 +1,160 @@
+<section class="intro">
+  <h1 class="reveal"><span class="heading-muted">About us.</span> Built for local government.</h1>
+  <p class="lead reveal" style="--reveal-delay: 0.1s">
+    OptimoGov is the booking and services platform purpose-built for government. Councils across
+    Australia, New Zealand, the UK and Ireland use it to run venues, events, permits and community
+    services, and we are now growing in North America. It is built by Programus, and our core team
+    has worked together since 2004.
+  </p>
+  <div class="photo reveal" style="--reveal-delay: 0.2s">
+    <img
+      appMainPhoto="/assets/images/photos/a-project-team-planning-together-around-a.webp"
+      alt="A project team planning together around a table in a bright office"
+    />
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner figures" appRevealOnScroll>
+    @for (item of figures; track item.label) {
+      <div>
+        <b>{{ item.value }}</b><span>{{ item.label }}</span>
+      </div>
+    }
+  </div>
+</section>
+
+<section class="section" id="story">
+  <div class="section-inner story">
+    <div class="pinned" appRevealOnScroll>
+      <h2>Our story</h2>
+      <p>
+        Our core team has worked together since 2004, building booking, venue and event technology.
+        OptimoGov brings that experience into one platform purpose-built for government.
+      </p>
+      <p>
+        Today it runs 9 business areas and 26 specialist solutions for more than 60 local
+        governments across Australia, New Zealand, the UK and Ireland. Every implementation has gone
+        live, and we are now bringing OptimoGov to North America.
+      </p>
+      <a routerLink="/why.html">Why councils choose OptimoGov <svg appIcon="arrow-right"></svg></a>
+    </div>
+    <ol appRevealOnScroll>
+      @for (item of milestones; track item.year) {
+        <li>
+          <span>{{ item.year }}</span>
+          <div>
+            <b>{{ item.title }}</b>
+            <p>{{ item.text }}</p>
+          </div>
+        </li>
+      }
+    </ol>
+  </div>
+</section>
+
+<section class="section centred">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>What drives us</h2>
+    <p class="section-intro" appRevealOnScroll>
+      Four commitments behind every council we work with.
+    </p>
+    <div class="grid values" appRevealOnScroll>
+      @for (item of values; track item.title) {
+        <div>
+          <span><svg [appIcon]="item.icon"></svg></span>
+          <b>{{ item.title }}</b>
+          <p>{{ item.text }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section centred" id="locations">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>Where we are</h2>
+    <p class="section-intro" appRevealOnScroll>
+      Offices in the UK, Australia and Sri Lanka, working with councils across Australia, New
+      Zealand, the UK and Ireland, and growing in North America.
+    </p>
+    <div class="grid offices" appRevealOnScroll>
+      @for (office of offices; track office.city) {
+        <figure class="photo-card">
+          <img
+            [src]="'/assets/images/photos/' + office.image + '.webp'"
+            [alt]="office.alt"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>{{ office.city }}</b><span>{{ office.country }}</span>
+          </figcaption>
+        </figure>
+      }
+    </div>
+    <p class="hosting">
+      Hosted on Microsoft Azure, with data centre regions in Europe, North America and Asia-Pacific.
+    </p>
+  </div>
+</section>
+
+<section class="section centred" id="team">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>The people behind OptimoGov</h2>
+    <p class="section-intro" appRevealOnScroll>
+      More than 120 years of combined experience across software, sport, venues and local government
+      delivery.
+    </p>
+  </div>
+  <app-team-cards appRevealOnScroll />
+</section>
+
+<section class="section" id="awards">
+  <div class="section-inner">
+    <div appRevealOnScroll>
+      <h2>Award-winning</h2>
+      <p class="section-intro">Recognised for innovation in venue and event management.</p>
+    </div>
+    <div class="grid awards" appRevealOnScroll>
+      @for (award of awards; track award.title) {
+        <div>
+          <span
+            ><img
+              [src]="'/assets/images/awards/' + award.image + '.png'"
+              [alt]="award.alt"
+              loading="lazy"
+          /></span>
+          <b>{{ award.title }}</b>
+          <small>{{ award.source }}</small>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <div class="section-inner">
+    <div appRevealOnScroll>
+      <h2>Work with us</h2>
+      <p class="section-intro">Two ways to grow with OptimoGov.</p>
+    </div>
+    <div class="invitations">
+      @for (item of invitations; track item.path) {
+        <a class="photo-card" [routerLink]="item.path" appRevealOnScroll>
+          <img [src]="'/assets/images/photos/' + item.image" [alt]="item.alt" loading="lazy" />
+          <span class="tag">{{ item.tag }}</span>
+          <div>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.text }}</p>
+            <app-check-list [items]="item.points" />
+            <span class="more"
+              >{{ item.action }} <b><svg appIcon="arrow-right"></svg></b
+            ></span>
+          </div>
+        </a>
+      }
+    </div>
+  </div>
+</section>
+
+<app-cta-panel />

@@ -1,21 +1,20 @@
 {
-  "form": "demo",
-  "page": "/contact.html",
-  "submitted_at": "2026-12-29T06:25:06.814Z",
-  "dFirst": "Sam",
-  "dLast": "Lee",
-  "dEmail": "sam@example.gov.au",
-  "dPhone": "",
-  "dOrg": "Example Council",
-  "dRole": "",
-  "dRegion": "Australia",
-  "dNotes": "",
+  "firstName": "Sam",
+  "lastName": "Lee",
+  "email": "sam@example.gov.au",
+  "phone": "",
+  "organisation": "Example Council",
+  "jobTitle": "",
+  "region": "Australia",
   "solutions": [
-    "Venue & Space Management"
+    "Venue & Space Management",
+    "Event Management"
   ],
-  "site_region": "au",
-  "landing_page": "/contact.html",
-  "referrer": "",
-  "first_seen": "2026-12-29T06:25:05.087Z",
-  "subject": "Demo request: Example Council, Australia"
+  "notes": "",
+  "source": {
+    "page": "/contact.html",
+    "siteRegion": "au",
+    "landingPage": "/contact.html",
+    "referrer": ""
+  }
 }

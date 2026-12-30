@@ -1,0 +1,7 @@
+<div class="figures" [style.--columns]="items().length">
+  @for (item of items(); track item.label) {
+    <div>
+      <b>{{ item.value }}</b><span>{{ item.label }}</span>
+    </div>
+  }
+</div>

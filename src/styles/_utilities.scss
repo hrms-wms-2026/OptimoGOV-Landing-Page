@@ -31,6 +31,11 @@
   &:hover svg {
     transform: translateX(3px);
   }
+
+  &:disabled {
+    pointer-events: none;
+    opacity: 0.65;
+  }
 }
 
 .btn-primary {
@@ -67,6 +72,208 @@
   &:focus {
     top: 16px;
   }
+}
+
+// Sections below the first one of a page.
+.section {
+  padding: var(--section-space, clamp(88px, 10vw, 136px)) var(--gutter) 0;
+
+  h2 {
+    margin: 0 0 var(--heading-space, 16px);
+  }
+}
+
+.section-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.section-intro {
+  max-width: 30em;
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+// Full-width bands with the same space above and below.
+.band {
+  padding: clamp(80px, 10vw, 130px) var(--gutter);
+
+  h2 {
+    margin: 0 0 14px;
+  }
+
+  .section-inner {
+    max-width: 1240px;
+  }
+
+  .section-intro {
+    margin-bottom: clamp(36px, 5vw, 56px);
+  }
+}
+
+.band-grey {
+  background: var(--color-surface-warm);
+}
+
+// Photo that fills a card, with the text on top of a dark shade.
+.photo-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  color: var(--color-white);
+
+  > img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  &::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    content: '';
+    background: var(--photo-shade);
+  }
+
+  .tag {
+    align-self: flex-start;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    background: rgb(255 255 255 / 16%);
+    border: 1px solid rgb(255 255 255 / 25%);
+    border-radius: var(--radius-pill);
+    backdrop-filter: blur(8px);
+  }
+
+  &:hover > img {
+    transform: scale(var(--photo-zoom, 1.055));
+  }
+}
+
+// Text link with an arrow that moves.
+.text-link {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 600;
+
+  @media (max-width: 1023px) {
+    min-height: 44px;
+  }
+
+  .icon {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.25s;
+  }
+
+  &:hover .icon {
+    transform: translateX(3px);
+  }
+}
+
+// Two columns of short points, each behind a yellow tick.
+.tick-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 22px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+
+  li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 15px;
+    line-height: 1.45;
+
+    &::before {
+      flex: 0 0 auto;
+      width: 20px;
+      height: 20px;
+      margin-top: 1px;
+      content: '';
+      background: var(--color-yellow-tint) var(--tick) center / 11px no-repeat;
+      border-radius: 50%;
+    }
+  }
+}
+
+// Row of small rounded labels or links.
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  > * {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    background: #f8f8f6;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-pill);
+  }
+
+  > a {
+    background: var(--color-white);
+    transition: border-color 0.2s;
+
+    @media (max-width: 1023px) {
+      min-height: 44px;
+    }
+
+    &:hover {
+      border-color: var(--color-ink);
+    }
+
+    .icon {
+      width: 14px;
+      height: 14px;
+    }
+  }
+}
+
+// Two form fields side by side.
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--field-gap, 16px);
+
+  @media (max-width: 560px) {
+    grid-template-columns: 1fr;
+    gap: var(--field-gap-phone, 0);
+  }
+}
+
+// Yellow rounded square behind an icon.
+.icon-square {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  background: var(--color-yellow-tint);
+  border-radius: var(--radius-control);
 }
 
 // Yellow circle behind an icon.
@@ -121,4 +328,43 @@
     transition: none !important;
     animation: none !important;
   }
+}
+
+// Message above or below a form that could not be sent.
+.form-error {
+  padding: 12px 16px;
+  margin: 0 0 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #8a1c1c;
+  background: #fdecec;
+  border-radius: 12px;
+
+  a {
+    font-weight: 600;
+  }
+
+  &:focus {
+    outline: 2px solid #8a1c1c;
+    outline-offset: 2px;
+  }
+
+  // Without the box, close to the field it is about.
+  &.plain {
+    padding: 0;
+    margin: 0;
+    line-height: inherit;
+    color: #b42318;
+    background: none;
+  }
+}
+
+// Read out by screen readers, not shown.
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

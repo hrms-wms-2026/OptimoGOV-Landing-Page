@@ -1,0 +1,59 @@
+<app-page-hero [hero]="hero">
+  <span heroLabel class="label">Free for councils · 2 minutes</span>
+  <app-start-form [suggested]="council() ?? ''" (start)="store.start($event)" />
+  <div heroPhotos class="photos">
+    <img
+      appMainPhoto="/assets/images/photos/players-on-a-council-sports-ground.webp"
+      alt="Players on a council sports ground"
+    />
+    <img src="/assets/images/photos/a-library-study-space.webp" alt="A library study space" />
+    <img
+      src="/assets/images/photos/people-relaxing-in-a-park.webp"
+      alt="People relaxing in a park"
+    />
+  </div>
+</app-page-hero>
+
+@if (store.step() !== 'closed') {
+  <section aria-label="Booking Health Check">
+    <app-assessment />
+  </section>
+}
+
+<section class="section">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>What you get</h2>
+    <p class="section-intro" appRevealOnScroll>
+      A clear picture in two minutes, built from your own answers.
+    </p>
+    <app-icon-tiles appRevealOnScroll stacked [items]="outcomes" />
+  </div>
+</section>
+
+<section class="section research">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>Where councils are today</h2>
+    <p class="section-intro" appRevealOnScroll>
+      From our research into how councils take bookings.
+    </p>
+    <app-figure-row appRevealOnScroll stacked [items]="research" />
+    <p class="sources" appRevealOnScroll>
+      Sources: OptimoGov market research, August 2026; ReadyTech, 2024.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>How it works</h2>
+    <app-step-list appRevealOnScroll [items]="steps" />
+    <div class="action" appRevealOnScroll>
+      <button type="button" class="btn btn-primary" (click)="begin()">
+        Start the Health Check <svg appIcon="arrow-right"></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<app-questions [items]="questions()" />
+<app-cta-panel />

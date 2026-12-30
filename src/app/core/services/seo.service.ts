@@ -10,7 +10,7 @@ export class SeoService {
   private readonly meta = inject(Meta);
   private readonly title = inject(Title);
 
-  apply(page: PageEntry, structuredData?: object): void {
+  apply(page: PageEntry, structuredData: readonly object[]): void {
     this.title.setTitle(page.title);
     this.meta.updateTag({ name: 'description', content: page.description });
     this.meta.updateTag({ property: 'og:image', content: SITE.shareImage.url });
@@ -54,10 +54,12 @@ export class SeoService {
     this.canonicalLink()?.remove();
   }
 
-  private applyStructuredData(data: object | undefined): void {
+  private applyStructuredData(items: readonly object[]): void {
     const type = 'application/ld+json';
-    this.document.head.querySelector(`script[type="${type}"]`)?.remove();
-    if (data) {
+    this.document.head
+      .querySelectorAll(`script[type="${type}"]`)
+      .forEach((script) => script.remove());
+    for (const data of items) {
       const script = this.document.createElement('script');
       script.type = type;
       // "<" is escaped so that no value can close the script element.
