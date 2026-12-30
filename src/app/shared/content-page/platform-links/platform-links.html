@@ -1,0 +1,7 @@
+@for (link of links; track link.name) {
+  <a routerLink="/platform.html" fragment="capabilities">
+    <b>{{ link.name }}</b>
+    <small>{{ link.text }}</small>
+    <svg appIcon="arrow-right"></svg>
+  </a>
+}

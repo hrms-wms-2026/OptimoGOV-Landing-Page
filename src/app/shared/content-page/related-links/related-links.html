@@ -1,0 +1,3 @@
+@for (link of links(); track link.label) {
+  <a [routerLink]="link.href | url">{{ link.label }} <svg appIcon="arrow-right"></svg></a>
+}

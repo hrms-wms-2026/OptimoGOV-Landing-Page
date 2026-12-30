@@ -1,0 +1,137 @@
+$ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+dialog {
+  --shade: rgb(27 35 45 / 28%);
+  --from: translateX(30px);
+
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  margin: auto;
+  color: var(--color-ink);
+  background: var(--color-white);
+  border: 0;
+  border-radius: 28px;
+  opacity: 0;
+  transform: var(--from);
+  transition:
+    transform 0.45s $ease,
+    opacity 0.35s,
+    overlay 0.45s allow-discrete,
+    display 0.45s allow-discrete;
+
+  &[open] {
+    opacity: 1;
+    transform: none;
+
+    @starting-style {
+      opacity: 0;
+      transform: var(--from);
+    }
+  }
+
+  &::backdrop {
+    background: var(--shade);
+    opacity: 0;
+    transition:
+      opacity 0.35s,
+      overlay 0.45s allow-discrete,
+      display 0.45s allow-discrete;
+  }
+
+  &[open]::backdrop {
+    opacity: 1;
+
+    @starting-style {
+      opacity: 0;
+    }
+  }
+}
+
+.close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--color-ink);
+  background: var(--color-white);
+  border: 1px solid var(--color-line);
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+}
+
+.side {
+  position: fixed;
+  inset: 12px 12px 12px auto;
+  width: min(480px, calc(100vw - 24px));
+  height: auto;
+  padding: clamp(24px, 3vw, 36px);
+  margin: 0;
+  overflow: auto;
+  box-shadow: 0 30px 80px -20px rgb(27 35 45 / 40%);
+}
+
+.window {
+  --shade: rgb(17 22 28 / 50%);
+  --from: translateY(18px) scale(0.98);
+
+  width: min(1120px, calc(100vw - 48px));
+  height: min(680px, calc(100dvh - 48px));
+  overflow: hidden;
+  box-shadow: 0 40px 100px -30px rgb(17 22 28 / 55%);
+
+  &::backdrop {
+    backdrop-filter: blur(4px);
+  }
+
+  .close {
+    top: 16px;
+    right: 16px;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+
+    .icon {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  @media (max-width: 900px) {
+    width: calc(100vw - 20px);
+    height: calc(100dvh - 20px);
+    overflow: auto;
+    border-radius: 22px;
+  }
+}
+
+.video {
+  --shade: rgb(17 22 28 / 82%);
+  --from: scale(0.96);
+
+  // The space for the close button is balanced, so the video stays centred.
+  width: min(1100px, 92vw);
+  padding: 56px 0 0;
+  overflow: visible;
+  background: none;
+  translate: 0 -28px;
+
+  .close {
+    top: 0;
+    right: 0;
+    border: 0;
+    box-shadow: none;
+
+    .icon {
+      width: 18px;
+      height: 18px;
+    }
+
+    &:focus-visible {
+      outline-color: var(--color-yellow);
+    }
+  }
+}

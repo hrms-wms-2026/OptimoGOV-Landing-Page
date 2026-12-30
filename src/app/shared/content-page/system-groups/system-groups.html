@@ -1,0 +1,14 @@
+@for (group of items(); track group.title) {
+  <article>
+    <div class="heading">
+      <span class="icon-square"><svg [appIcon]="group.icon"></svg></span>
+      <h3>{{ group.title }}</h3>
+    </div>
+    <p>{{ group.text }}</p>
+    <div class="chips">
+      @for (system of group.systems; track system) {
+        <span>{{ system }}</span>
+      }
+    </div>
+  </article>
+}

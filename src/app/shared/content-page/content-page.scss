@@ -1,0 +1,41 @@
+.close {
+  padding-top: clamp(28px, 4vw, 48px);
+}
+
+// Certifications: heading in the middle, above the badges.
+.centred {
+  h2,
+  .section-intro {
+    margin-inline: auto;
+    text-align: center;
+  }
+}
+
+.marked {
+  margin-top: clamp(36px, 5vw, 56px);
+}
+
+.steps {
+  margin-top: 44px;
+}
+
+.action {
+  margin-top: 36px;
+}
+
+.checklist {
+  max-width: 900px;
+  margin: 32px 0 28px;
+}
+
+.note {
+  margin-top: 18px;
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.published {
+  margin-top: 22px;
+  font-size: 13px;
+  color: var(--color-muted);
+}

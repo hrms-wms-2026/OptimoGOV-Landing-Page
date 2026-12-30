@@ -1,0 +1,61 @@
+<footer>
+  <div class="inner">
+    <div class="columns">
+      <div class="about">
+        <img
+          src="/assets/images/brand/optimogov-logo.png"
+          alt="OptimoGov"
+          width="150"
+          height="37"
+          loading="lazy"
+        />
+        <p>The ultimate platform. Purpose-built for government. Made by Programus.</p>
+        <a class="btn btn-primary" routerLink="/contact.html">Book a demo</a>
+      </div>
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          @for (link of solutions; track link.label) {
+            <li>
+              <a [routerLink]="link.path" [fragment]="link.fragment">{{ link.label }}</a>
+            </li>
+          }
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          @for (link of company; track link.label) {
+            <li>
+              <a [routerLink]="link.path">{{ link.label }}</a>
+            </li>
+          }
+        </ul>
+      </div>
+      <div>
+        <h2>Regions</h2>
+        <ul>
+          @for (region of regions; track region.id) {
+            <li>
+              <button
+                type="button"
+                [attr.aria-pressed]="region.id === current().id"
+                (click)="choose(region.id)"
+              >
+                {{ region.name }}
+              </button>
+            </li>
+          }
+        </ul>
+      </div>
+    </div>
+    <div class="base">
+      <span>© 2026 Programus Ltd. All rights reserved.</span>
+      <nav aria-label="Policies">
+        @for (link of policies; track link.label) {
+          <a [routerLink]="link.path">{{ link.label }}</a>
+        }
+      </nav>
+    </div>
+  </div>
+</footer>

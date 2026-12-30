@@ -1,0 +1,89 @@
+<section class="section" id="stories">
+  <div class="section-inner">
+    <div appRevealOnScroll>
+      <h2>Council stories</h2>
+      <p class="section-intro">Results from councils running on OptimoGov.</p>
+    </div>
+
+    <div
+      class="spotlight"
+      role="tabpanel"
+      id="featured-story"
+      aria-labelledby="featured-council"
+      appRevealOnScroll
+    >
+      <div class="photos">
+        @for (story of featured; track story.council) {
+          <img [src]="story.image" alt="" [class.current]="story === spotlight()" />
+        }
+      </div>
+      @for (story of [spotlight()]; track story.council) {
+        <div class="summary">
+          <span class="place">{{ story.place }}</span>
+          <h3 id="featured-council">{{ story.council }}</h3>
+          <div class="figure">
+            <strong>{{ story.figure.value }}</strong>{{ story.figure.label }}
+          </div>
+          <p>{{ story.summary }}</p>
+          <app-check-list [items]="highlights()" />
+          <button
+            type="button"
+            class="btn btn-primary"
+            aria-haspopup="dialog"
+            (click)="show(story)"
+          >
+            Read the story <svg appIcon="arrow-right"></svg>
+          </button>
+        </div>
+      }
+    </div>
+
+    <div class="tabs" appTabList aria-label="Featured council stories" appRevealOnScroll>
+      @for (story of featured; track story.council) {
+        <button
+          type="button"
+          role="tab"
+          aria-controls="featured-story"
+          [attr.aria-selected]="story === spotlight()"
+          [tabIndex]="story === spotlight() ? 0 : -1"
+          (click)="spotlight.set(story)"
+        >
+          <img [src]="story.thumbnail" alt="" />
+          <span
+            ><b>{{ story.council }}</b
+            ><small>{{ story.figure.value }} {{ story.figure.label }}</small></span
+          >
+        </button>
+      }
+    </div>
+
+    <h3 class="more-heading" appRevealOnScroll>More council stories</h3>
+    <div class="cards">
+      @for (story of more; track story.council) {
+        <button
+          type="button"
+          class="photo-card"
+          aria-haspopup="dialog"
+          appRevealOnScroll
+          (click)="show(story)"
+        >
+          <img [src]="story.image" alt="" loading="lazy" />
+          <small class="tag">{{ story.place }}</small>
+          <span class="text">
+            <span class="figure"
+              ><strong>{{ story.figure.value }}</strong
+              >{{ story.figure.label }}</span
+            >
+            <b>{{ story.council }}</b>
+            <span class="line">{{ story.summary }}</span>
+            <span class="open"
+              >Read the story<i><svg appIcon="plus"></svg></i
+            ></span>
+          </span>
+        </button>
+      }
+    </div>
+  </div>
+</section>
+
+<app-detail-panel [detail]="detail()" />

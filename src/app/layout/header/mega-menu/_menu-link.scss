@@ -1,0 +1,31 @@
+// The icon, name and description used in both the desktop panels and the phone menu.
+@mixin menu-link {
+  display: flex;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 18px;
+  transition: background 0.2s;
+
+  &:hover {
+    background: var(--color-surface);
+
+    .dot {
+      background: var(--color-yellow);
+    }
+  }
+
+  b {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  small {
+    display: block;
+    margin-top: 3px;
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: var(--color-muted);
+  }
+}

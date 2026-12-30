@@ -1,0 +1,12 @@
+@if (consent.needsAnswer()) {
+  <div class="banner" role="region" aria-label="Cookie consent">
+    <p>
+      We use cookies to understand how the site is used. Analytics only loads if you accept.
+      <a routerLink="/privacy.html">Privacy</a>
+    </p>
+    <div class="actions">
+      <button type="button" (click)="consent.answer('no')">Reject</button>
+      <button type="button" class="accept" (click)="consent.answer('yes')">Accept</button>
+    </div>
+  </div>
+}

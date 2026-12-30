@@ -1,0 +1,39 @@
+<section class="band band-grey" id="capabilities">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>Everything every service shares</h2>
+    <p class="section-intro" appRevealOnScroll>
+      Eight core capabilities sit under every solution you switch on. Select one to see what it
+      covers, or see the full feature list below.
+    </p>
+    <div class="cards">
+      @for (item of capabilities; track item.name; let index = $index) {
+        <button type="button" aria-haspopup="dialog" appRevealOnScroll (click)="picked.emit(index)">
+          <span class="photo"
+            ><img [src]="item.image" alt="" loading="lazy" [class.low]="item.icon === 'resources'"
+          /></span>
+          <span class="marks">
+            <span class="dot"><svg [appIcon]="item.icon"></svg></span>
+            <span class="plus"><svg appIcon="plus"></svg></span>
+          </span>
+          <b>{{ item.name }}</b><small>{{ item.summary }}</small>
+        </button>
+      }
+    </div>
+
+    <div class="heading" id="features" appRevealOnScroll>
+      <h3>{{ featureCount }} features, included with every solution</h3>
+      <p>
+        No add-on modules to buy for the basics. Each new service you switch on uses the same
+        features.
+      </p>
+    </div>
+    <div class="features" appRevealOnScroll>
+      @for (group of features; track group.title) {
+        <div>
+          <h3>{{ group.title }}</h3>
+          <app-check-list [items]="group.labels" />
+        </div>
+      }
+    </div>
+  </div>
+</section>

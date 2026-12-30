@@ -1,0 +1,61 @@
+<app-dialog labelledBy="detail-title">
+  @let content = detail();
+  <img [src]="content.image" alt="" loading="lazy" />
+  <h3 id="detail-title">{{ content.title }}</h3>
+  <small>{{ content.subtitle }}</small>
+  @if (content.figure; as figure) {
+    <div class="figure">
+      <strong>{{ figure.value }}</strong>{{ figure.label }}
+    </div>
+  }
+  <p>{{ content.intro }}</p>
+  <ul>
+    @for (item of content.items; track item.title) {
+      <li>
+        @if (item.href) {
+          <a [routerLink]="item.href | url">
+            <span
+              >{{ item.title }}
+              @if (item.text) {
+                <span class="text">{{ item.text }}</span>
+              }
+            </span>
+            <svg appIcon="arrow-right"></svg>
+          </a>
+        } @else {
+          <div class="ticked">
+            {{ item.title }}
+            @if (item.text) {
+              <span class="text">{{ item.text }}</span>
+            }
+          </div>
+        }
+      </li>
+    }
+  </ul>
+  @if (content.note) {
+    <p class="note">{{ content.note }}</p>
+  }
+  @if (content.related) {
+    <div class="related">
+      <span>Related solutions</span>
+      @for (link of content.related; track link.href) {
+        <a [routerLink]="link.href | url">{{ link.label }} <svg appIcon="arrow-right"></svg></a>
+      }
+    </div>
+  }
+  <div class="actions">
+    @for (link of content.actions; track link.label; let first = $first) {
+      <a
+        class="btn"
+        [class.btn-primary]="first"
+        [class.btn-outline]="!first"
+        [routerLink]="link.href | url"
+        >{{ link.label }}
+        @if (first) {
+          <svg appIcon="arrow-right"></svg>
+        }
+      </a>
+    }
+  </div>
+</app-dialog>

@@ -1,0 +1,40 @@
+:host {
+  display: block;
+}
+
+ul {
+  display: var(--check-layout, grid);
+  flex-wrap: wrap;
+  grid-template-columns: var(--check-columns, 1fr);
+  gap: var(--check-row-gap, 0) var(--check-column-gap, 28px);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  border-top: var(--check-line, 0);
+}
+
+li {
+  display: flex;
+  gap: var(--check-gap, 12px);
+  align-items: var(--check-align, center);
+  padding: var(--check-padding, 6px) 0;
+  border-bottom: var(--check-line, 0);
+}
+
+i {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--check-size, 26px);
+  height: var(--check-size, 26px);
+  margin-top: var(--check-offset, 0);
+  color: var(--check-colour, var(--color-ink));
+  background: var(--check-background, var(--color-yellow-tint));
+  border-radius: 50%;
+}
+
+.icon {
+  width: var(--check-mark, 13px);
+  height: var(--check-mark, 13px);
+  stroke-width: var(--check-stroke, 2.6);
+}

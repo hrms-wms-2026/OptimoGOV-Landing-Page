@@ -1,0 +1,9 @@
+<section [class]="band() ? 'band band-grey' : 'section'">
+  <div class="section-inner columns">
+    <h2 appRevealOnScroll>Questions, answered</h2>
+    <p class="section-intro" appRevealOnScroll>
+      Anything else? <a routerLink="/contact.html" fragment="enquire">Ask our team</a>.
+    </p>
+    <app-accordion appRevealOnScroll [items]="items()" />
+  </div>
+</section>

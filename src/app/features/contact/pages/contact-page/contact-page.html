@@ -1,0 +1,84 @@
+<section>
+  <div class="inner">
+    <div class="photo photo-card reveal">
+      <img
+        appMainPhoto="/assets/images/photos/a-smiling-support-team-member-wearing-a.webp"
+        alt="A smiling support team member wearing a headset"
+      />
+      <h1>Let's talk about <em>your council.</em></h1>
+      <p class="lead">Book a demo or ask us anything. We reply within one business day.</p>
+      <div class="ways">
+        @if (phone(); as phone) {
+          <a [href]="phone.link">
+            <span><svg appIcon="phone"></svg></span>{{ phone.text }}
+          </a>
+        }
+        <a [href]="'mailto:' + email">
+          <span><svg appIcon="mail"></svg></span>{{ email }}
+        </a>
+      </div>
+    </div>
+
+    <div class="forms reveal" id="enquire" style="--reveal-delay: 0.15s">
+      <h2>How can we help?</h2>
+      <p class="intro">Choose an option and tell us a little about your council.</p>
+
+      <div [hidden]="sentBy() !== null">
+        <div class="choices" appTabList="radiogroup" aria-label="Choose a form">
+          <button
+            type="button"
+            role="radio"
+            [attr.aria-checked]="choice() === 'demo'"
+            [tabIndex]="choice() === 'demo' ? 0 : -1"
+            (click)="choice.set('demo')"
+          >
+            <span><svg appIcon="demo"></svg></span>
+            <b>Book a demo</b><small>See it with your own venues and fees</small>
+          </button>
+          <button
+            type="button"
+            role="radio"
+            [attr.aria-checked]="choice() === 'enquiry'"
+            [tabIndex]="choice() === 'enquiry' ? 0 : -1"
+            (click)="choice.set('enquiry')"
+          >
+            <span><svg appIcon="chat"></svg></span>
+            <b>Make an enquiry</b><small>Questions, pricing, tenders or partnering</small>
+          </button>
+        </div>
+        <!-- Both stay on the page, so switching never loses what was typed. -->
+        <app-demo-form
+          [hidden]="choice() !== 'demo'"
+          [solution]="topic() ? undefined : solution()"
+          (sent)="finish($event)"
+        />
+        <app-enquiry-form
+          [hidden]="choice() !== 'enquiry'"
+          [topic]="enquiryTopic()"
+          (sent)="finish($event)"
+        />
+      </div>
+
+      @if (sentBy() !== null) {
+        <div class="thanks" role="status">
+          <span><svg appIcon="check"></svg></span>
+          <h2 #thanks tabindex="-1">Thank you{{ sentBy() ? ', ' + sentBy() : '' }}.</h2>
+          @if (choice() === 'demo') {
+            <p>
+              We have your demo request. A member of our team will be in touch within one business
+              day to find a time that suits you.
+            </p>
+          } @else {
+            <p>We have your message. A member of our team will reply within one business day.</p>
+          }
+          <div>
+            <a class="btn btn-primary" routerLink="/">Back to home</a>
+            <button class="btn btn-outline" type="button" (click)="sendAnother()">
+              Send another
+            </button>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

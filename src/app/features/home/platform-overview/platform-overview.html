@@ -1,0 +1,53 @@
+<section id="platform-overview">
+  <div class="inner">
+    <div class="heading" appRevealOnScroll>
+      <h2>
+        Specialist solutions for each service.
+        <span class="heading-muted">One connected platform.</span>
+      </h2>
+      <p>Different services need different journeys. The platform underneath stays the same.</p>
+    </div>
+
+    <div class="journeys" appRevealOnScroll>
+      @for (journey of journeys; track journey.name) {
+        <article>
+          <img [src]="journey.image" [alt]="journey.alt" loading="lazy" />
+          <h3>{{ journey.name }}</h3>
+          <ol>
+            @for (step of journey.steps; track step) {
+              <li>{{ step }}</li>
+            }
+          </ol>
+        </article>
+      }
+    </div>
+
+    <div class="shared" appRevealOnScroll>
+      <b>One shared platform</b><span>Customer records</span><span>Availability</span
+      ><span>Invoicing</span><span>Payments</span><span>Reporting</span><span>Integrations</span>
+    </div>
+
+    <dl appRevealOnScroll>
+      <div>
+        <dt>Start with what you need</dt>
+        <dd>
+          One solution, several services or a rollout across teams. Pay for the solutions you need.
+        </dd>
+      </div>
+      <div>
+        <dt>Add more on the same foundation</dt>
+        <dd>
+          Reuse your finance, CRM and document connections, subject to scope and configuration.
+        </dd>
+      </div>
+      <div>
+        <dt>See the whole picture</dt>
+        <dd>One customer view across services, with spaces and resources managed together.</dd>
+      </div>
+    </dl>
+
+    <a class="more" routerLink="/platform.html" appRevealOnScroll
+      >Explore the platform <svg appIcon="arrow-right"></svg
+    ></a>
+  </div>
+</section>

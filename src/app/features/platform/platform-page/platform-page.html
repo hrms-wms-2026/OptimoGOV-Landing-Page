@@ -1,0 +1,55 @@
+<app-platform-hero />
+<app-how-it-works />
+<app-capability-cards (picked)="capabilityWindow.open($event)" />
+
+<section class="band" id="scenario">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>One booking, start to finish</h2>
+    <p class="section-intro" appRevealOnScroll>
+      A community group books a hall for a Saturday fundraiser. Here is how the platform handles it.
+    </p>
+    <ol appRevealOnScroll>
+      @for (step of scenario; track step.title; let index = $index) {
+        <li>
+          <span class="dot">{{ index + 1 }}</span>
+          <b>{{ step.title }}</b>
+          <p>{{ step.text }}</p>
+          <button type="button" aria-haspopup="dialog" (click)="capabilityWindow.open(step.index)">
+            {{ step.name }} <svg appIcon="arrow-right"></svg>
+          </button>
+        </li>
+      }
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="integrations">
+  <div class="section-inner integrations">
+    <div appRevealOnScroll>
+      <h2>Connects to the systems around you</h2>
+      <p class="section-intro">Integration work is kept and reused as more departments go live.</p>
+      <div class="figures">
+        <div><b>~25</b><span>third-party integrations</span></div>
+        <div><b>Real time</b><span>data sync</span></div>
+      </div>
+      <a class="text-link" routerLink="/integrations.html"
+        >Explore more Integrations <svg appIcon="arrow-right"></svg
+      ></a>
+    </div>
+    <ul appRevealOnScroll>
+      @for (system of systems; track system.name) {
+        <li>
+          <span class="dot"><svg [appIcon]="system.icon"></svg></span>
+          <span
+            >{{ system.name }}<small>{{ system.text }}</small></span
+          >
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<app-requirements />
+<app-questions band [items]="questions()" />
+<app-cta-panel />
+<app-capability-window #capabilityWindow />

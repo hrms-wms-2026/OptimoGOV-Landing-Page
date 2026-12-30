@@ -1,7 +1,8 @@
 import { isBuiltin } from 'node:module';
 import { dirname, posix, relative, resolve, sep } from 'node:path';
 
-const SERVER_ONLY = /^(?:express|nodemailer|zod|helmet|@angular\/ssr\/node)(?:\/|$)/;
+const SERVER_ONLY =
+  /^(?:express|compression|express-rate-limit|nodemailer|zod|helmet|@angular\/ssr\/node)(?:\/|$)/;
 
 /**
  * The layers in docs/architecture.md. The first zone that holds a file applies to it.
@@ -36,8 +37,8 @@ const ZONES = [
   },
   {
     in: 'src/app/shared/',
-    allow: ['src/app/shared/', 'src/content/', 'src/shared/'],
-    why: 'Reusable UI must not depend on features, layout or core.',
+    allow: ['src/app/shared/', 'src/app/core/', 'src/content/', 'src/shared/'],
+    why: 'Reusable UI must not depend on features or layout.',
   },
   {
     in: 'src/app/core/',

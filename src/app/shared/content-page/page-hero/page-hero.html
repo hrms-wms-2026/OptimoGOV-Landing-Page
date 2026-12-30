@@ -1,0 +1,37 @@
+<section>
+  <div class="inner">
+    <nav class="reveal" aria-label="Breadcrumb">
+      @for (link of hero().breadcrumbs; track link.href) {
+        <a [routerLink]="link.href | url">{{ link.label }}</a>
+        <span aria-hidden="true">/</span>
+      }
+      <span aria-current="page">{{ hero().name ?? hero().title }}</span>
+    </nav>
+    <div class="columns">
+      <div class="reveal">
+        <ng-content select="[heroLabel]" />
+        <h1>
+          <span class="heading-muted">{{ hero().opening }}</span>&ngsp;{{ hero().title }}
+        </h1>
+        <p class="lead">{{ hero().lead }}</p>
+        @if (hero().actions; as actions) {
+          <div class="actions">
+            <a class="btn btn-primary" [routerLink]="actions[0].href | url"
+              >{{ actions[0].label }} <svg appIcon="arrow-right"></svg
+            ></a>
+            <a class="btn btn-outline" [routerLink]="actions[1].href | url">{{
+              actions[1].label
+            }}</a>
+          </div>
+        }
+        <ng-content />
+      </div>
+      <div class="reveal" [class.photo]="hero().image" style="--reveal-delay: 0.12s">
+        @if (hero().image; as image) {
+          <img [appMainPhoto]="image.src" [alt]="image.alt" />
+        }
+        <ng-content select="[heroPhotos]" />
+      </div>
+    </div>
+  </div>
+</section>

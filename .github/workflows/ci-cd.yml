@@ -14,7 +14,8 @@ concurrency:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    # A fixed version, because the stored test pictures depend on how the system draws text.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
@@ -25,6 +26,7 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - run: npm audit --omit=dev --audit-level=high
       - run: npm run format:check
       - run: npm run lint
       - run: npm run typecheck
@@ -33,6 +35,28 @@ jobs:
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+      - name: Make the release package
+        run: |
+          echo "$GITHUB_SHA" > dist/optimo-landing/release.txt
+          mkdir package
+          cp -r --parents dist/optimo-landing .env.example docs/operations.md package
+      - name: Start the package on its own and check it
+        run: |
+          cp -r package "$RUNNER_TEMP/site"
+          cd "$RUNNER_TEMP/site"
+          node dist/optimo-landing/server/server.mjs &
+          cd "$GITHUB_WORKSPACE"
+          curl --silent --retry 10 --retry-connrefused --retry-delay 1 http://localhost:3000/api/health
+          npm run smoke
+      # Kept for main, and for any branch when the workflow is started by hand.
+      - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch'
+        with:
+          name: optimogov-website
+          path: package/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         if: failure()
         with:

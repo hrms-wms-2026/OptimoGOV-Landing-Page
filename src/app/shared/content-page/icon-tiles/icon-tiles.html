@@ -1,0 +1,16 @@
+@for (item of items(); track item.title) {
+  <article [attr.id]="item.id">
+    <span class="icon-square"><svg [appIcon]="item.icon"></svg></span>
+    <h3>{{ item.title }}</h3>
+    <p>{{ item.text }}</p>
+    @if (item.points) {
+      <ul>
+        @for (point of item.points; track point) {
+          <li>
+            <svg appIcon="check"></svg><span>{{ point }}</span>
+          </li>
+        }
+      </ul>
+    }
+  </article>
+}

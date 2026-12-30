@@ -1,0 +1,20 @@
+<header [class.floating]="floating()" [class.home]="isHome()">
+  <div class="bar">
+    <a class="logo" routerLink="/" aria-label="OptimoGov home">
+      <img
+        src="/assets/images/brand/optimogov-logo.png"
+        alt="OptimoGov"
+        width="150"
+        height="37"
+        fetchpriority="high"
+      />
+    </a>
+    <app-mega-menu [currentGroup]="group()" />
+    <div class="actions">
+      <app-region-selector />
+      <a class="btn btn-outline" routerLink="/contact.html" fragment="enquire">Enquire</a>
+      <a class="btn btn-primary" routerLink="/contact.html">Book a demo</a>
+    </div>
+    <app-mobile-navigation />
+  </div>
+</header>

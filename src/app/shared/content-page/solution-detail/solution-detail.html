@@ -1,0 +1,23 @@
+<article>
+  <p class="summary">{{ summary() }}</p>
+  <h3>What it handles</h3>
+  <p class="context">{{ context() }}</p>
+  <div class="points">
+    @for (point of points(); track point.title) {
+      <div>
+        <span class="tick"><svg appIcon="check"></svg></span>
+        <div>
+          <b>{{ point.title }}</b>
+          <p>{{ point.text }}</p>
+        </div>
+      </div>
+    }
+  </div>
+  <h3>How it works</h3>
+  <app-step-list [items]="steps()" />
+  <div class="action">
+    <a class="btn btn-primary" [routerLink]="action().href | url"
+      >{{ action().label }} <svg appIcon="arrow-right"></svg
+    ></a>
+  </div>
+</article>

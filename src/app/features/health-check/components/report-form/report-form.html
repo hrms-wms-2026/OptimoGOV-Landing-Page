@@ -1,0 +1,78 @@
+<div>
+  <span class="badge"><svg appIcon="document"></svg></span>
+  <h3>Get your PDF report</h3>
+  <p>
+    Your score, quick wins and answers in a two-page report, ready to share with your team or
+    manager.
+  </p>
+</div>
+@if (!downloaded()) {
+  <form novalidate [formGroup]="form" (ngSubmit)="submit()">
+    <div class="field-row">
+      <app-field
+        name="fFirst"
+        label="First name"
+        [control]="form.controls.firstName"
+        autocomplete="given-name"
+      />
+      <app-field
+        name="fLast"
+        label="Last name"
+        [control]="form.controls.lastName"
+        autocomplete="family-name"
+      />
+    </div>
+    <div class="field-row">
+      <app-field
+        name="fEmail"
+        label="Work email"
+        type="email"
+        [control]="form.controls.email"
+        autocomplete="email"
+      />
+      <app-field
+        name="fOrg"
+        label="Council"
+        [control]="form.controls.council"
+        autocomplete="organization"
+      />
+    </div>
+    <app-field
+      name="fRole"
+      label="Your role"
+      optional="Optional"
+      [control]="form.controls.jobTitle"
+      autocomplete="organization-title"
+    />
+    <label class="agree">
+      <input type="checkbox" [formControl]="agreed" />
+      <span
+        >OptimoGov can email me about my report. We never share your details.
+        <a routerLink="/privacy.html">Privacy</a></span
+      >
+    </label>
+    <p class="form-error plain" role="alert" [hidden]="!problem()">{{ problem() }}</p>
+    <button class="btn btn-primary" type="submit" [disabled]="working()">
+      Download my report <svg appIcon="download"></svg>
+    </button>
+  </form>
+} @else {
+  <div class="done" role="status">
+    <b>Your report is downloading.</b>
+    <span
+      >Want to see what these quick wins look like in practice? Book a demo and we will set it up
+      with your own venues and fees.</span
+    >
+    @if (submission.failure(); as reason) {
+      <app-form-failure [reason]="reason" what="your details" />
+      <button
+        class="btn btn-outline"
+        type="button"
+        [disabled]="submission.sending()"
+        (click)="tellOurTeam()"
+      >
+        Send my details again
+      </button>
+    }
+  </div>
+}

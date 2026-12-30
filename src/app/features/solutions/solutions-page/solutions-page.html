@@ -1,0 +1,63 @@
+<section class="intro">
+  <h1 class="reveal">
+    <span class="heading-muted">Specialist knowledge.</span> Built into every solution.
+  </h1>
+  <p class="lead reveal" style="--reveal-delay: 0.1s">
+    26 specialist solutions in 9 areas, on one platform, each shaped around how that team actually
+    works. Venue hire, events, ticketing, permits, schools, iconic venues, waste, cemeteries and
+    staff appointments all share one customer record, one way to pay and one set of reports. Start
+    with one and add the rest when you are ready.
+  </p>
+  <nav #jumpLinks class="reveal" style="--reveal-delay: 0.2s" aria-label="Jump to a solution">
+    @for (area of areas; track area.id) {
+      <a
+        routerLink="/solutions.html"
+        [fragment]="area.id"
+        [class.current]="current() === area.id"
+        [attr.data-area]="area.id"
+        >{{ area.jumpLabel }}</a
+      >
+    }
+  </nav>
+</section>
+
+<section class="areas">
+  <div class="section-inner">
+    @for (area of areas; track area.id) {
+      @if (area.id === 'schools') {
+        <h2 appRevealOnScroll>Specialist solutions</h2>
+      }
+      <article #row [id]="area.id" [class.flipped]="area.flipped" appRevealOnScroll>
+        <div class="photo"><img [src]="area.photo" [alt]="area.name" loading="lazy" /></div>
+        <div>
+          <span class="dot"><svg [appIcon]="area.id"></svg></span>
+          <h3>{{ area.name }}</h3>
+          <p class="tagline">{{ area.tagline }}</p>
+          <p class="summary">{{ area.intro }}</p>
+          <ul [class.detailed]="area.detailed">
+            @for (solution of area.solutions; track solution.name) {
+              <li>
+                <a [routerLink]="solution.path"
+                  >{{ solution.name }}<svg appIcon="arrow-right"></svg
+                ></a>
+                @if (solution.description) {
+                  <span>{{ solution.description }}</span>
+                }
+              </li>
+            }
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" [routerLink]="area.path"
+              >Explore more {{ area.name }} <svg appIcon="arrow-right"></svg
+            ></a>
+            <a class="text-link" [routerLink]="area.demo | url"
+              >Book a demo <svg appIcon="arrow-right"></svg
+            ></a>
+          </div>
+        </div>
+      </article>
+    }
+  </div>
+</section>
+
+<app-cta-panel />

@@ -1,0 +1,8 @@
+<ol [style.--columns]="items().length" [class.three]="items().length === 3">
+  @for (item of items(); track item.title; let index = $index) {
+    <li>
+      <span>{{ index + 1 }}</span><b>{{ item.title }}</b>
+      <p>{{ item.text }}</p>
+    </li>
+  }
+</ol>

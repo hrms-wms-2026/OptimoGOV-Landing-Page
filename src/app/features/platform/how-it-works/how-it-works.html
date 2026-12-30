@@ -1,0 +1,104 @@
+<section class="band">
+  <div class="section-inner">
+    <h2 appRevealOnScroll>How the platform works</h2>
+    <p class="section-intro" appRevealOnScroll>
+      Specialist experiences on one shared foundation, adopted a department at a time.
+    </p>
+    <div class="columns" appRevealOnScroll>
+      <div class="ideas" appTabList aria-orientation="vertical" aria-label="How the platform works">
+        @for (idea of ideas; track idea.title; let index = $index) {
+          <button
+            type="button"
+            role="tab"
+            [id]="'idea-' + index"
+            [attr.aria-controls]="'idea-panel-' + index"
+            [attr.aria-selected]="index === current()"
+            [tabIndex]="index === current() ? 0 : -1"
+            (click)="current.set(index)"
+          >
+            <b>{{ idea.title }}</b><span>{{ idea.text }}</span>
+          </button>
+        }
+      </div>
+
+      <div class="screens">
+        <div
+          class="screen"
+          role="tabpanel"
+          id="idea-panel-0"
+          aria-labelledby="idea-0"
+          [class.current]="current() === 0"
+        >
+          @for (form of forms; track form.title) {
+            <div class="sheet form">
+              <div class="form-title">
+                <span class="dot"><svg [appIcon]="form.icon"></svg></span><b>{{ form.title }}</b>
+              </div>
+              @for (field of form.fields; track field[0]) {
+                <div class="field">
+                  {{ field[0] }}
+                  @if (field[1]) {
+                    <i>{{ field[1] }}</i>
+                  } @else {
+                    <i class="switched"><span class="switch on"></span></i>
+                  }
+                </div>
+              }
+              <span class="submit">Continue</span>
+            </div>
+          }
+        </div>
+
+        <div
+          class="screen joined"
+          role="tabpanel"
+          id="idea-panel-1"
+          aria-labelledby="idea-1"
+          [class.current]="current() === 1"
+        >
+          <div class="requests">
+            @for (request of requests; track request.name) {
+              <span
+                ><i class="mark"><svg [appIcon]="request.icon"></svg></i>{{ request.name }}</span
+              >
+            }
+          </div>
+          <svg class="lines" viewBox="0 0 300 50" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M50 0C50 30 150 20 150 50M150 0V50M250 0C250 30 150 20 150 50" />
+          </svg>
+          <div class="sheet record">
+            <div class="customer">
+              <span>PN</span>
+              <div><b>Priya N.</b><small>One record across services</small></div>
+            </div>
+            <ul>
+              @for (item of record; track item.name) {
+                <li>
+                  {{ item.name }}<em [class.settled]="item.settled">{{ item.status }}</em>
+                </li>
+              }
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="screen"
+          role="tabpanel"
+          id="idea-panel-2"
+          aria-labelledby="idea-2"
+          [class.current]="current() === 2"
+        >
+          <ul class="sheet departments">
+            @for (item of departments; track item.name) {
+              <li [class.later]="item.status === 'When ready'">
+                <i class="mark"><svg [appIcon]="item.icon"></svg></i><b>{{ item.name }}</b
+                ><em [class.next]="item.status === 'Next'">{{ item.status }}</em>
+                <span class="switch" [class.on]="item.status === 'Live'"></span>
+              </li>
+            }
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

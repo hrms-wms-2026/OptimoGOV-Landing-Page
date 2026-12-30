@@ -1,0 +1,143 @@
+section {
+  padding: clamp(80px, 11vw, 140px) var(--gutter);
+  background: var(--color-surface-warm);
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+
+  @media (min-width: 1800px) {
+    max-width: 1240px;
+  }
+}
+
+h2 {
+  margin: 0 0 16px;
+}
+
+.intro {
+  max-width: 30em;
+  margin: 0 auto clamp(48px, 6vw, 72px);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--color-muted);
+}
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  @media (max-width: 700px) {
+    grid-template-columns: 1fr;
+  }
+
+  div {
+    padding: 8px clamp(16px, 3vw, 40px);
+    border-left: 1px solid #e2e3e0;
+
+    &:first-child {
+      border-left: 0;
+    }
+
+    @media (max-width: 700px) {
+      padding: 28px 0;
+      border-top: 1px solid #e2e3e0;
+      border-left: 0;
+
+      &:first-child {
+        padding-top: 0;
+        border-top: 0;
+      }
+    }
+  }
+
+  b {
+    display: block;
+    font-size: clamp(44px, 5.4vw, 72px);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.05em;
+  }
+
+  span {
+    display: block;
+    max-width: 14em;
+    margin: 14px auto 0;
+    font-size: 15.5px;
+    line-height: 1.45;
+    color: var(--color-muted);
+  }
+}
+
+.awards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 28px;
+  align-items: center;
+  justify-content: center;
+  padding-top: clamp(28px, 3vw, 40px);
+  margin-top: clamp(36px, 4vw, 52px);
+  border-top: 1px solid var(--color-line);
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  a {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+
+    @media (max-width: 1023px) {
+      min-height: 44px;
+    }
+
+    &:hover .icon {
+      transform: translateX(3px);
+    }
+  }
+
+  .icon {
+    width: 15px;
+    height: 15px;
+    transition: transform 0.25s;
+  }
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.badges {
+  display: flex;
+  gap: clamp(18px, 3vw, 36px);
+  align-items: center;
+
+  @media (max-width: 640px) {
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: center;
+  }
+
+  img {
+    display: block;
+    width: auto;
+    height: 76px;
+    padding: 10px;
+    background: var(--color-white);
+    border: 1px solid var(--color-line);
+    border-radius: 16px;
+
+    @media (max-width: 640px) {
+      height: 64px;
+      padding: 8px;
+    }
+  }
+}

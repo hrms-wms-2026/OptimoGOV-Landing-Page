@@ -1,0 +1,65 @@
+<section>
+  <div class="columns">
+    <div>
+      <h1 class="reveal">
+        <span class="heading-muted">One platform.</span><br />Every service you run.
+      </h1>
+      <p class="lead reveal" style="--reveal-delay: 0.1s">
+        Hall hire, sport, events, tickets and classes, permits, schools, iconic venues, waste,
+        cemeteries and appointments each get a journey built for the team that runs them.
+        Underneath, they share one set of customer records, calendars, payments and integrations, so
+        adding a service is a setup job, not a new system.
+      </p>
+      <div class="actions reveal" style="--reveal-delay: 0.2s">
+        <a class="btn btn-primary" routerLink="/contact.html"
+          >Book a demo <svg appIcon="arrow-right"></svg
+        ></a>
+        <a class="btn btn-outline" routerLink="/platform.html" fragment="capabilities"
+          >See the capabilities</a
+        >
+      </div>
+      <div
+        class="services reveal"
+        style="--reveal-delay: 0.3s"
+        appTabList
+        aria-label="Council services"
+      >
+        @for (service of services; track service.label) {
+          <button
+            type="button"
+            role="tab"
+            aria-controls="service-photo"
+            [attr.aria-selected]="service === current()"
+            [tabIndex]="service === current() ? 0 : -1"
+            (click)="current.set(service)"
+            (pointerenter)="preview($event, service)"
+          >
+            {{ service.label }}
+          </button>
+        }
+      </div>
+    </div>
+    <div
+      class="photo reveal"
+      style="--reveal-delay: 0.25s"
+      role="tabpanel"
+      id="service-photo"
+      aria-labelledby="service-name"
+    >
+      @for (service of services; track service.label; let first = $first) {
+        <img
+          [src]="'/assets/images/photos/' + service.image + '.webp'"
+          [alt]="service.name"
+          [class.current]="service === current()"
+          [attr.aria-hidden]="service === current() ? null : true"
+          [attr.fetchpriority]="first ? 'high' : 'low'"
+        />
+      }
+      @for (service of [current()]; track service.label) {
+        <div class="caption">
+          <b id="service-name">{{ service.name }}</b><span>{{ service.text }}</span>
+        </div>
+      }
+    </div>
+  </div>
+</section>

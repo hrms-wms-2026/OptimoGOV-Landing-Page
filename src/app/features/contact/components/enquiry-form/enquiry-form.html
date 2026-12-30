@@ -1,0 +1,46 @@
+<form novalidate [formGroup]="form" (ngSubmit)="submit()">
+  <div class="field-row">
+    <app-field
+      name="eName"
+      label="Your name"
+      [control]="form.controls.name"
+      [checked]="checked()"
+      autocomplete="name"
+    />
+    <app-field
+      name="eEmail"
+      label="Work email"
+      [control]="form.controls.email"
+      [checked]="checked()"
+      type="email"
+      autocomplete="email"
+      error="Please enter a valid email address."
+    />
+  </div>
+  <div class="field-row">
+    <app-field
+      name="eOrg"
+      label="Council or organisation"
+      [control]="form.controls.organisation"
+      [checked]="checked()"
+      autocomplete="organization"
+    />
+    <app-field
+      name="eTopic"
+      label="What is it about?"
+      [control]="form.controls.topic"
+      [checked]="checked()"
+      [options]="topics"
+    />
+  </div>
+  <app-field
+    name="eMsg"
+    label="Your message"
+    [control]="form.controls.message"
+    [checked]="checked()"
+    type="long"
+    placeholder="How can we help?"
+    error="Please add a short message."
+  />
+  <app-submit-row label="Send message" [submission]="submission" />
+</form>

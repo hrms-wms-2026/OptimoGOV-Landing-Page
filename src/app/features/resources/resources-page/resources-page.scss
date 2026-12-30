@@ -1,0 +1,131 @@
+:host {
+  --section-space: clamp(96px, 11vw, 144px);
+  --heading-space: 14px;
+}
+
+.intro {
+  padding: clamp(128px, 15vh, 160px) var(--gutter) 0;
+  text-align: center;
+}
+
+h1 {
+  max-width: 760px;
+  margin: 0 auto 18px;
+  text-wrap: balance;
+}
+
+.lead {
+  margin: 0 auto;
+}
+
+app-photo-banner {
+  --photo-ratio: 2.75 / 1;
+  --bar-width: min(1000px, calc(100% - 40px));
+
+  margin-top: clamp(40px, 4.5vw, 56px);
+
+  @media (max-width: 1000px) {
+    --photo-ratio: 16 / 9;
+    --bar-columns: 1fr;
+    --bar-top: -40px;
+  }
+
+  @media (max-width: 640px) {
+    --photo-ratio: 4 / 3;
+    --photo-radius: 26px;
+    --bar-width: calc(100% - 24px);
+  }
+}
+
+.resource {
+  display: grid;
+  grid-template-columns: 48px 1fr 18px;
+  gap: 14px;
+  align-items: center;
+  padding: 22px 24px;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  transition: background 0.25s;
+
+  & + & {
+    border-left: 1px solid #eeefec;
+  }
+
+  &:first-child {
+    border-radius: 26px 0 0 26px;
+  }
+
+  &:last-child {
+    border-radius: 0 26px 26px 0;
+  }
+
+  @media (max-width: 1000px) {
+    & + & {
+      border-top: 1px solid #eeefec;
+      border-left: 0;
+    }
+
+    &:first-child {
+      border-radius: 26px 26px 0 0;
+    }
+
+    &:last-child {
+      border-radius: 0 0 26px 26px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    padding: 16px 18px;
+  }
+
+  &:focus-visible {
+    outline-offset: -3px;
+  }
+
+  .icon-square {
+    width: 48px;
+    height: 48px;
+    background: var(--color-surface-warm);
+    transition: background 0.3s;
+  }
+
+  > .icon {
+    width: 18px;
+    height: 18px;
+    color: var(--color-numeral);
+    transition:
+      transform 0.25s,
+      color 0.25s;
+  }
+
+  &:hover {
+    background: #fafaf8;
+
+    .icon-square {
+      background: var(--color-yellow);
+    }
+
+    > .icon {
+      color: var(--color-ink);
+      transform: translateX(3px);
+    }
+  }
+
+  b {
+    display: block;
+    font-size: 16.5px;
+    font-weight: 600;
+  }
+
+  small {
+    display: block;
+    font-size: 14px;
+    color: var(--color-muted);
+  }
+}
+
+app-health-check-banner {
+  --space-above: clamp(40px, 5vw, 72px);
+}

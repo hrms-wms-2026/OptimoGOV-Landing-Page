@@ -1,0 +1,7 @@
+<a class="skip-link" href="#content" (click)="skipToContent($event, content)">Skip to content</a>
+<app-header />
+<main id="content" #content tabindex="-1">
+  <router-outlet />
+</main>
+<app-footer />
+<app-cookie-banner />

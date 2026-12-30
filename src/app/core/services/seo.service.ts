@@ -10,7 +10,7 @@ export class SeoService {
   private readonly meta = inject(Meta);
   private readonly title = inject(Title);
 
-  apply(page: PageEntry): void {
+  apply(page: PageEntry, structuredData: readonly object[]): void {
     this.title.setTitle(page.title);
     this.meta.updateTag({ name: 'description', content: page.description });
     this.meta.updateTag({ property: 'og:image', content: SITE.shareImage.url });
@@ -23,6 +23,7 @@ export class SeoService {
     } else {
       this.applyHidden();
     }
+    this.applyStructuredData(structuredData);
   }
 
   private applyIndexable(page: PageEntry): void {
@@ -51,6 +52,20 @@ export class SeoService {
     }
     this.meta.removeTag('name="twitter:card"');
     this.canonicalLink()?.remove();
+  }
+
+  private applyStructuredData(items: readonly object[]): void {
+    const type = 'application/ld+json';
+    this.document.head
+      .querySelectorAll(`script[type="${type}"]`)
+      .forEach((script) => script.remove());
+    for (const data of items) {
+      const script = this.document.createElement('script');
+      script.type = type;
+      // "<" is escaped so that no value can close the script element.
+      script.textContent = JSON.stringify(data).replaceAll('<', '\\u003c');
+      this.document.head.appendChild(script);
+    }
   }
 
   private canonicalLink(): HTMLLinkElement | null {

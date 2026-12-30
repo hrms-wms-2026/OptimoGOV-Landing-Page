@@ -1,0 +1,34 @@
+<section id="results">
+  <div class="inner">
+    <div class="heading" appRevealOnScroll>
+      <div>
+        <h2>Results councils can point to</h2>
+        <p>Published results from councils running OptimoGov.</p>
+      </div>
+      <a class="all" routerLink="/resources.html" fragment="stories"
+        >All council stories <svg appIcon="arrow-right"></svg
+      ></a>
+    </div>
+    <div class="stories" appRevealOnScroll>
+      @for (story of stories; track story.path) {
+        <a class="story" [routerLink]="story.path">
+          <span class="photo">
+            <img
+              [src]="'/assets/images/photos/' + story.image + '.webp'"
+              [alt]="story.alt"
+              loading="lazy"
+            />
+          </span>
+          <span class="text">
+            <b>{{ story.figure }}</b>
+            <span class="result">{{ story.result }}</span>
+            <span class="council"
+              >{{ story.council }}<small>{{ story.place }}</small></span
+            >
+            <span class="more">Read the story <svg appIcon="arrow-right"></svg></span>
+          </span>
+        </a>
+      }
+    </div>
+  </div>
+</section>

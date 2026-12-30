@@ -1,0 +1,18 @@
+<app-dialog
+  look="video"
+  label="OptimoGov Ultimate platform video"
+  closeLabel="Close video"
+  (closed)="isOpen.set(false)"
+>
+  <div class="frame">
+    @if (isOpen()) {
+      <video
+        src="/media/optimogov-platform-explainer.mp4"
+        aria-label="OptimoGov Ultimate platform video"
+        controls
+        autoplay
+        playsinline
+      ></video>
+    }
+  </div>
+</app-dialog>

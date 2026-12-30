@@ -1,9 +1,9 @@
 import { DOCUMENT } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
-import { TitleStrategy, provideRouter } from '@angular/router';
+import { TitleStrategy, provideRouter, withComponentInputBinding } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 
-import { PAGES, ROUTED_PAGES } from '../content/page-registry';
+import { ROUTED_PAGES } from '../content/page-registry';
 import { routes } from './app.routes';
 import { PageMetadataStrategy } from './core/services/page-metadata.strategy';
 
@@ -11,7 +11,7 @@ describe('routes', () => {
   beforeEach(() => {
     TestBed.configureTestingModule({
       providers: [
-        provideRouter(routes),
+        provideRouter(routes, withComponentInputBinding()),
         { provide: TitleStrategy, useExisting: PageMetadataStrategy },
       ],
     });
@@ -41,8 +41,7 @@ describe('routes', () => {
 
   it('clears the metadata of the page before when an address is unknown', async () => {
     const harness = await RouterTestingHarness.create('/accessibility.html');
-    const planned = PAGES.find((page) => page.id === 'platform');
-    await harness.navigateByUrl(planned?.path ?? '');
+    await harness.navigateByUrl('/no-such-page.html');
     expect(harness.routeNativeElement?.querySelector('h1')?.textContent).toContain('This page');
     expect(attribute('meta[name="robots"]', 'content')).toBe('noindex');
     expect(attribute('link[rel="canonical"]', 'href')).toBeNull();

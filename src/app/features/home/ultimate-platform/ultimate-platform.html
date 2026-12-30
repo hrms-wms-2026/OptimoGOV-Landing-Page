@@ -1,0 +1,47 @@
+<section id="ultimate">
+  <div class="inner">
+    <h2 appRevealOnScroll>
+      Not just another booking system.<br /><span class="heading-muted"
+        >The ultimate platform.</span
+      >
+    </h2>
+    <p class="intro" appRevealOnScroll>
+      Many councils run a separate system for each service. OptimoGov brings the services you choose
+      onto one platform, purpose-built for government and live in more than 60 local governments.
+    </p>
+
+    <div #diagram class="diagram" [class.merged]="merged()" aria-hidden="true">
+      <div class="row">
+        <span class="platform"></span>
+        @for (service of services; track service.icon) {
+          <span
+            class="service"
+            [title]="service.name"
+            [style.--place]="service.place"
+            [style.--drift]="service.drift"
+            ><svg [appIcon]="service.icon"></svg
+          ></span>
+        }
+      </div>
+      <p>
+        <span class="apart">9 services, 9 separate systems</span>
+        <span class="together">9 services, <b>one platform</b></span>
+      </p>
+    </div>
+
+    <div class="comparison" appRevealOnScroll>
+      <div class="titles"><span>Separate systems</span><i></i><span>OptimoGov</span></div>
+      @for (row of comparison; track row.before) {
+        <div class="pair">
+          <span class="before">{{ row.before }}</span>
+          <i><svg appIcon="arrow-right"></svg></i>
+          <span class="after">{{ row.after }}</span>
+        </div>
+      }
+    </div>
+
+    <a class="more" routerLink="/why.html"
+      >Why we are the ultimate <svg appIcon="arrow-right"></svg
+    ></a>
+  </div>
+</section>

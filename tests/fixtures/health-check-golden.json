@@ -1,0 +1,2173 @@
+[
+ {
+  "name": "halls only, best answers",
+  "services": [
+   "halls"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 0,
+   "docs": 0,
+   "pay": 0,
+   "approve": 0,
+   "halls": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "finance"
+   ],
+   "score": 100,
+   "categories": {
+    "res": 100,
+    "pap": 100,
+    "sys": 100
+   },
+   "band": "Leading the way",
+   "quickWins": [],
+   "good": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "halls only, mixed answers",
+  "services": [
+   "halls"
+  ],
+  "answers": {
+   "avail": 2,
+   "book": 1,
+   "docs": 2,
+   "pay": 3,
+   "approve": 2,
+   "halls": 2,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "finance"
+   ],
+   "score": 38,
+   "categories": {
+    "res": 33,
+    "pap": 33,
+    "sys": 67
+   },
+   "band": "Ready to move online",
+   "quickWins": [
+    "pay",
+    "avail",
+    "docs"
+   ],
+   "good": [],
+   "peers": []
+  }
+ },
+ {
+  "name": "rooms only, best answers",
+  "services": [
+   "rooms"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 0,
+   "docs": 0,
+   "pay": 0,
+   "approve": 0,
+   "rooms": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "rooms",
+    "finance"
+   ],
+   "score": 100,
+   "categories": {
+    "res": 100,
+    "pap": 100,
+    "sys": 100
+   },
+   "band": "Leading the way",
+   "quickWins": [],
+   "good": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "rooms",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "rooms only, mixed answers",
+  "services": [
+   "rooms"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 0,
+   "docs": 2,
+   "pay": 3,
+   "approve": 3,
+   "rooms": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "rooms",
+    "finance"
+   ],
+   "score": 62,
+   "categories": {
+    "res": 75,
+    "pap": 17,
+    "sys": 100
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "pay",
+    "approve",
+    "docs"
+   ],
+   "good": [
+    "avail",
+    "book",
+    "rooms",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "sport only, best answers",
+  "services": [
+   "sport"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 0,
+   "docs": 0,
+   "pay": 0,
+   "approve": 0,
+   "sport": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "sport",
+    "finance"
+   ],
+   "score": 100,
+   "categories": {
+    "res": 100,
+    "pap": 100,
+    "sys": 100
+   },
+   "band": "Leading the way",
+   "quickWins": [],
+   "good": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "sport",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "sport only, mixed answers",
+  "services": [
+   "sport"
+  ],
+  "answers": {
+   "avail": 2,
+   "book": 2,
+   "docs": 3,
+   "pay": 3,
+   "approve": 3,
+   "sport": 1,
+   "finance": 3
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "sport",
+    "finance"
+   ],
+   "score": 19,
+   "categories": {
+    "res": 22,
+    "pap": 22,
+    "sys": 0
+   },
+   "band": "Ready to move online",
+   "quickWins": [
+    "docs",
+    "pay",
+    "approve"
+   ],
+   "good": [],
+   "peers": [
+    "4 in 47"
+   ]
+  }
+ },
+ {
+  "name": "parks only, best answers",
+  "services": [
+   "parks"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 0,
+   "docs": 0,
+   "pay": 0,
+   "approve": 0,
+   "parks": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "parks",
+    "finance"
+   ],
+   "score": 100,
+   "categories": {
+    "res": 100,
+    "pap": 100,
+    "sys": 100
+   },
+   "band": "Leading the way",
+   "quickWins": [],
+   "good": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "parks",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "parks only, mixed answers",
+  "services": [
+   "parks"
+  ],
+  "answers": {
+   "avail": 2,
+   "book": 0,
+   "docs": 1,
+   "pay": 2,
+   "approve": 1,
+   "parks": 1,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "parks",
+    "finance"
+   ],
+   "score": 67,
+   "categories": {
+    "res": 58,
+    "pap": 67,
+    "sys": 100
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "avail",
+    "pay",
+    "docs"
+   ],
+   "good": [
+    "book",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "events only, best answers",
+  "services": [
+   "events"
+  ],
+  "answers": {
+   "pay": 0,
+   "approve": 0,
+   "events": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "pay",
+    "approve",
+    "events",
+    "finance"
+   ],
+   "score": 100,
+   "categories": {
+    "res": 100,
+    "pap": 100,
+    "sys": 100
+   },
+   "band": "Leading the way",
+   "quickWins": [],
+   "good": [
+    "pay",
+    "approve",
+    "events",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "events only, mixed answers",
+  "services": [
+   "events"
+  ],
+  "answers": {
+   "pay": 1,
+   "approve": 1,
+   "events": 3,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "pay",
+    "approve",
+    "events",
+    "finance"
+   ],
+   "score": 50,
+   "categories": {
+    "res": 67,
+    "pap": 33,
+    "sys": 67
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "events",
+    "pay",
+    "approve"
+   ],
+   "good": [],
+   "peers": [
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "courses only, best answers",
+  "services": [
+   "courses"
+  ],
+  "answers": {
+   "pay": 0,
+   "approve": 0,
+   "courses": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "pay",
+    "approve",
+    "courses",
+    "finance"
+   ],
+   "score": 100,
+   "categories": {
+    "res": 100,
+    "pap": 100,
+    "sys": 100
+   },
+   "band": "Leading the way",
+   "quickWins": [],
+   "good": [
+    "pay",
+    "approve",
+    "courses",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "courses only, mixed answers",
+  "services": [
+   "courses"
+  ],
+  "answers": {
+   "pay": 0,
+   "approve": 0,
+   "courses": 1,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "pay",
+    "approve",
+    "courses",
+    "finance"
+   ],
+   "score": 83,
+   "categories": {
+    "res": 83,
+    "pap": 100,
+    "sys": 67
+   },
+   "band": "Well on the way",
+   "quickWins": [
+    "courses",
+    "finance"
+   ],
+   "good": [
+    "pay",
+    "approve"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "arts only, best answers",
+  "services": [
+   "arts"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 0,
+   "docs": 0,
+   "pay": 0,
+   "approve": 0,
+   "arts": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "arts",
+    "finance"
+   ],
+   "score": 100,
+   "categories": {
+    "res": 100,
+    "pap": 100,
+    "sys": 100
+   },
+   "band": "Leading the way",
+   "quickWins": [],
+   "good": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "arts",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "arts only, mixed answers",
+  "services": [
+   "arts"
+  ],
+  "answers": {
+   "avail": 3,
+   "book": 1,
+   "docs": 2,
+   "pay": 0,
+   "approve": 3,
+   "arts": 1,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "arts",
+    "finance"
+   ],
+   "score": 52,
+   "categories": {
+    "res": 56,
+    "pap": 17,
+    "sys": 83
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "avail",
+    "approve",
+    "docs"
+   ],
+   "good": [
+    "pay",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "waste only, best answers",
+  "services": [
+   "waste"
+  ],
+  "answers": {
+   "pay": 0,
+   "approve": 0,
+   "waste": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "pay",
+    "approve",
+    "waste",
+    "finance"
+   ],
+   "score": 100,
+   "categories": {
+    "res": 100,
+    "pap": 100,
+    "sys": 100
+   },
+   "band": "Leading the way",
+   "quickWins": [],
+   "good": [
+    "pay",
+    "approve",
+    "waste",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "waste only, mixed answers",
+  "services": [
+   "waste"
+  ],
+  "answers": {
+   "pay": 1,
+   "approve": 2,
+   "waste": 1,
+   "finance": 2
+  },
+  "expected": {
+   "questions": [
+    "pay",
+    "approve",
+    "waste",
+    "finance"
+   ],
+   "score": 50,
+   "categories": {
+    "res": 67,
+    "pap": 33,
+    "sys": 33
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "approve",
+    "finance",
+    "pay"
+   ],
+   "good": [],
+   "peers": []
+  }
+ },
+ {
+  "name": "every service, best answers",
+  "services": [
+   "halls",
+   "rooms",
+   "sport",
+   "parks",
+   "events",
+   "courses",
+   "arts",
+   "waste"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 0,
+   "docs": 0,
+   "pay": 0,
+   "approve": 0,
+   "halls": 0,
+   "rooms": 0,
+   "sport": 0,
+   "parks": 0,
+   "events": 0,
+   "courses": 0,
+   "arts": 0,
+   "waste": 0,
+   "teams": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "sport",
+    "parks",
+    "events",
+    "courses",
+    "arts",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 100,
+   "categories": {
+    "res": 100,
+    "pap": 100,
+    "sys": 100
+   },
+   "band": "Leading the way",
+   "quickWins": [],
+   "good": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "sport",
+    "parks",
+    "events",
+    "courses",
+    "arts",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "every service, worst answers",
+  "services": [
+   "halls",
+   "rooms",
+   "sport",
+   "parks",
+   "events",
+   "courses",
+   "arts",
+   "waste"
+  ],
+  "answers": {
+   "avail": 3,
+   "book": 3,
+   "docs": 3,
+   "pay": 3,
+   "approve": 3,
+   "halls": 3,
+   "rooms": 3,
+   "sport": 3,
+   "parks": 3,
+   "events": 3,
+   "courses": 3,
+   "arts": 3,
+   "waste": 3,
+   "teams": 3,
+   "finance": 3
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "sport",
+    "parks",
+    "events",
+    "courses",
+    "arts",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 0,
+   "categories": {
+    "res": 0,
+    "pap": 0,
+    "sys": 0
+   },
+   "band": "Ready to move online",
+   "quickWins": [
+    "avail",
+    "book",
+    "docs"
+   ],
+   "good": [],
+   "peers": [
+    "4 in 47",
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 1",
+  "services": [
+   "halls",
+   "rooms",
+   "sport",
+   "parks",
+   "courses",
+   "arts"
+  ],
+  "answers": {
+   "avail": 1,
+   "book": 2,
+   "docs": 3,
+   "pay": 3,
+   "approve": 0,
+   "halls": 0,
+   "rooms": 1,
+   "sport": 0,
+   "parks": 0,
+   "courses": 3,
+   "arts": 0,
+   "teams": 1,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "sport",
+    "parks",
+    "courses",
+    "arts",
+    "teams",
+    "finance"
+   ],
+   "score": 64,
+   "categories": {
+    "res": 44,
+    "pap": 75,
+    "sys": 89
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "docs",
+    "pay",
+    "courses"
+   ],
+   "good": [
+    "approve",
+    "halls",
+    "sport",
+    "parks",
+    "arts",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 2",
+  "services": [
+   "halls",
+   "rooms",
+   "sport",
+   "parks",
+   "courses",
+   "waste"
+  ],
+  "answers": {
+   "avail": 1,
+   "book": 1,
+   "docs": 2,
+   "pay": 0,
+   "approve": 3,
+   "halls": 1,
+   "rooms": 1,
+   "sport": 2,
+   "parks": 1,
+   "courses": 3,
+   "waste": 3,
+   "teams": 0,
+   "finance": 2
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "sport",
+    "parks",
+    "courses",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 49,
+   "categories": {
+    "res": 52,
+    "pap": 33,
+    "sys": 67
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "approve",
+    "courses",
+    "waste"
+   ],
+   "good": [
+    "pay",
+    "teams"
+   ],
+   "peers": [
+    "4 in 47"
+   ]
+  }
+ },
+ {
+  "name": "mixed 3",
+  "services": [
+   "halls",
+   "sport",
+   "parks",
+   "events",
+   "arts"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 1,
+   "docs": 1,
+   "pay": 0,
+   "approve": 1,
+   "halls": 0,
+   "sport": 0,
+   "parks": 0,
+   "events": 1,
+   "arts": 1,
+   "teams": 0,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "sport",
+    "parks",
+    "events",
+    "arts",
+    "teams",
+    "finance"
+   ],
+   "score": 83,
+   "categories": {
+    "res": 92,
+    "pap": 80,
+    "sys": 78
+   },
+   "band": "Well on the way",
+   "quickWins": [
+    "book",
+    "docs",
+    "approve"
+   ],
+   "good": [
+    "avail",
+    "pay",
+    "halls",
+    "sport",
+    "parks",
+    "teams"
+   ],
+   "peers": [
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 4",
+  "services": [
+   "events",
+   "courses",
+   "waste"
+  ],
+  "answers": {
+   "pay": 3,
+   "approve": 0,
+   "events": 2,
+   "courses": 0,
+   "waste": 0,
+   "teams": 0,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "pay",
+    "approve",
+    "events",
+    "courses",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 71,
+   "categories": {
+    "res": 67,
+    "pap": 67,
+    "sys": 83
+   },
+   "band": "Well on the way",
+   "quickWins": [
+    "pay",
+    "events",
+    "finance"
+   ],
+   "good": [
+    "approve",
+    "courses",
+    "waste",
+    "teams"
+   ],
+   "peers": [
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 5",
+  "services": [
+   "rooms",
+   "waste"
+  ],
+  "answers": {
+   "avail": 3,
+   "book": 2,
+   "docs": 2,
+   "pay": 0,
+   "approve": 1,
+   "rooms": 3,
+   "waste": 0,
+   "teams": 1,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "rooms",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 56,
+   "categories": {
+    "res": 47,
+    "pap": 50,
+    "sys": 83
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "avail",
+    "rooms",
+    "book"
+   ],
+   "good": [
+    "pay",
+    "waste",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 6",
+  "services": [
+   "rooms",
+   "sport",
+   "parks",
+   "events",
+   "courses",
+   "arts"
+  ],
+  "answers": {
+   "avail": 1,
+   "book": 1,
+   "docs": 1,
+   "pay": 1,
+   "approve": 1,
+   "rooms": 1,
+   "sport": 1,
+   "parks": 0,
+   "events": 1,
+   "courses": 0,
+   "arts": 1,
+   "teams": 1,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "rooms",
+    "sport",
+    "parks",
+    "events",
+    "courses",
+    "arts",
+    "teams",
+    "finance"
+   ],
+   "score": 72,
+   "categories": {
+    "res": 78,
+    "pap": 67,
+    "sys": 67
+   },
+   "band": "Well on the way",
+   "quickWins": [
+    "avail",
+    "book",
+    "docs"
+   ],
+   "good": [
+    "parks",
+    "courses"
+   ],
+   "peers": [
+    "4 in 47",
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 7",
+  "services": [
+   "halls",
+   "sport",
+   "events",
+   "arts"
+  ],
+  "answers": {
+   "avail": 3,
+   "book": 3,
+   "docs": 0,
+   "pay": 1,
+   "approve": 0,
+   "halls": 2,
+   "sport": 1,
+   "events": 1,
+   "arts": 3,
+   "teams": 1,
+   "finance": 3
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "sport",
+    "events",
+    "arts",
+    "teams",
+    "finance"
+   ],
+   "score": 45,
+   "categories": {
+    "res": 22,
+    "pap": 73,
+    "sys": 22
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "avail",
+    "book",
+    "arts"
+   ],
+   "good": [
+    "docs",
+    "approve"
+   ],
+   "peers": [
+    "4 in 47",
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 8",
+  "services": [
+   "halls",
+   "rooms",
+   "parks",
+   "events"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 1,
+   "docs": 1,
+   "pay": 2,
+   "approve": 3,
+   "halls": 2,
+   "rooms": 2,
+   "parks": 3,
+   "events": 3,
+   "teams": 0,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "parks",
+    "events",
+    "teams",
+    "finance"
+   ],
+   "score": 45,
+   "categories": {
+    "res": 47,
+    "pap": 25,
+    "sys": 83
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "approve",
+    "parks",
+    "events"
+   ],
+   "good": [
+    "avail",
+    "teams"
+   ],
+   "peers": [
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 9",
+  "services": [
+   "halls",
+   "rooms",
+   "events",
+   "courses",
+   "arts",
+   "waste"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 0,
+   "docs": 0,
+   "pay": 1,
+   "approve": 1,
+   "halls": 0,
+   "rooms": 1,
+   "events": 0,
+   "courses": 1,
+   "arts": 1,
+   "waste": 0,
+   "teams": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "events",
+    "courses",
+    "arts",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 87,
+   "categories": {
+    "res": 83,
+    "pap": 92,
+    "sys": 89
+   },
+   "band": "Well on the way",
+   "quickWins": [
+    "pay",
+    "approve",
+    "rooms"
+   ],
+   "good": [
+    "avail",
+    "book",
+    "docs",
+    "halls",
+    "events",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 10",
+  "services": [
+   "halls",
+   "rooms",
+   "courses",
+   "waste"
+  ],
+  "answers": {
+   "avail": 3,
+   "book": 0,
+   "docs": 2,
+   "pay": 3,
+   "approve": 3,
+   "halls": 2,
+   "rooms": 2,
+   "courses": 2,
+   "waste": 2,
+   "teams": 0,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "courses",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 39,
+   "categories": {
+    "res": 33,
+    "pap": 22,
+    "sys": 83
+   },
+   "band": "Ready to move online",
+   "quickWins": [
+    "avail",
+    "pay",
+    "approve"
+   ],
+   "good": [
+    "book",
+    "teams"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 11",
+  "services": [
+   "halls",
+   "rooms",
+   "sport",
+   "parks",
+   "courses",
+   "waste"
+  ],
+  "answers": {
+   "avail": 2,
+   "book": 0,
+   "docs": 3,
+   "pay": 2,
+   "approve": 0,
+   "halls": 3,
+   "rooms": 0,
+   "sport": 0,
+   "parks": 1,
+   "courses": 3,
+   "waste": 2,
+   "teams": 2,
+   "finance": 2
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "sport",
+    "parks",
+    "courses",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 49,
+   "categories": {
+    "res": 52,
+    "pap": 50,
+    "sys": 33
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "docs",
+    "halls",
+    "courses"
+   ],
+   "good": [
+    "book",
+    "approve",
+    "rooms",
+    "sport"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 12",
+  "services": [
+   "events"
+  ],
+  "answers": {
+   "pay": 1,
+   "approve": 1,
+   "events": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "pay",
+    "approve",
+    "events",
+    "finance"
+   ],
+   "score": 83,
+   "categories": {
+    "res": 67,
+    "pap": 83,
+    "sys": 100
+   },
+   "band": "Well on the way",
+   "quickWins": [
+    "pay",
+    "approve"
+   ],
+   "good": [
+    "events",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 13",
+  "services": [
+   "halls",
+   "rooms",
+   "sport",
+   "events"
+  ],
+  "answers": {
+   "avail": 2,
+   "book": 0,
+   "docs": 2,
+   "pay": 3,
+   "approve": 2,
+   "halls": 2,
+   "rooms": 0,
+   "sport": 0,
+   "events": 0,
+   "teams": 0,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "sport",
+    "events",
+    "teams",
+    "finance"
+   ],
+   "score": 64,
+   "categories": {
+    "res": 58,
+    "pap": 60,
+    "sys": 83
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "pay",
+    "avail",
+    "docs"
+   ],
+   "good": [
+    "book",
+    "rooms",
+    "sport",
+    "events",
+    "teams"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 14",
+  "services": [
+   "rooms",
+   "courses",
+   "arts"
+  ],
+  "answers": {
+   "avail": 1,
+   "book": 3,
+   "docs": 0,
+   "pay": 0,
+   "approve": 3,
+   "rooms": 1,
+   "courses": 2,
+   "arts": 2,
+   "teams": 3,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "rooms",
+    "courses",
+    "arts",
+    "teams",
+    "finance"
+   ],
+   "score": 50,
+   "categories": {
+    "res": 53,
+    "pap": 50,
+    "sys": 44
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "book",
+    "approve",
+    "teams"
+   ],
+   "good": [
+    "docs",
+    "pay",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 15",
+  "services": [
+   "rooms",
+   "sport",
+   "arts",
+   "waste"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 1,
+   "docs": 1,
+   "pay": 1,
+   "approve": 1,
+   "rooms": 0,
+   "sport": 0,
+   "arts": 0,
+   "waste": 0,
+   "teams": 1,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "rooms",
+    "sport",
+    "arts",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 82,
+   "categories": {
+    "res": 87,
+    "pap": 78,
+    "sys": 78
+   },
+   "band": "Well on the way",
+   "quickWins": [
+    "book",
+    "docs",
+    "pay"
+   ],
+   "good": [
+    "avail",
+    "rooms",
+    "sport",
+    "arts",
+    "waste"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 16",
+  "services": [
+   "halls",
+   "rooms",
+   "sport",
+   "events",
+   "courses"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 2,
+   "docs": 1,
+   "pay": 2,
+   "approve": 3,
+   "halls": 1,
+   "rooms": 0,
+   "sport": 1,
+   "events": 1,
+   "courses": 0,
+   "teams": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "sport",
+    "events",
+    "courses",
+    "teams",
+    "finance"
+   ],
+   "score": 69,
+   "categories": {
+    "res": 73,
+    "pap": 53,
+    "sys": 100
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "approve",
+    "book",
+    "pay"
+   ],
+   "good": [
+    "avail",
+    "rooms",
+    "courses",
+    "teams",
+    "finance"
+   ],
+   "peers": [
+    "4 in 47",
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 17",
+  "services": [
+   "halls",
+   "sport",
+   "parks",
+   "events",
+   "courses",
+   "waste"
+  ],
+  "answers": {
+   "avail": 2,
+   "book": 2,
+   "docs": 2,
+   "pay": 2,
+   "approve": 0,
+   "halls": 0,
+   "sport": 1,
+   "parks": 1,
+   "events": 3,
+   "courses": 1,
+   "waste": 3,
+   "teams": 1,
+   "finance": 2
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "sport",
+    "parks",
+    "events",
+    "courses",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 49,
+   "categories": {
+    "res": 39,
+    "pap": 60,
+    "sys": 50
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "events",
+    "waste",
+    "avail"
+   ],
+   "good": [
+    "approve",
+    "halls"
+   ],
+   "peers": [
+    "4 in 47",
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 18",
+  "services": [
+   "sport",
+   "parks",
+   "events",
+   "courses",
+   "arts"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 0,
+   "docs": 1,
+   "pay": 0,
+   "approve": 0,
+   "sport": 1,
+   "parks": 1,
+   "events": 1,
+   "courses": 0,
+   "arts": 0,
+   "teams": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "sport",
+    "parks",
+    "events",
+    "courses",
+    "arts",
+    "teams",
+    "finance"
+   ],
+   "score": 89,
+   "categories": {
+    "res": 93,
+    "pap": 75,
+    "sys": 100
+   },
+   "band": "Well on the way",
+   "quickWins": [
+    "docs",
+    "sport",
+    "parks"
+   ],
+   "good": [
+    "avail",
+    "book",
+    "pay",
+    "approve",
+    "courses",
+    "arts",
+    "teams",
+    "finance"
+   ],
+   "peers": [
+    "4 in 47",
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 19",
+  "services": [
+   "parks",
+   "events"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 2,
+   "docs": 2,
+   "pay": 2,
+   "approve": 1,
+   "parks": 2,
+   "events": 1,
+   "teams": 0,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "parks",
+    "events",
+    "teams",
+    "finance"
+   ],
+   "score": 59,
+   "categories": {
+    "res": 50,
+    "pap": 56,
+    "sys": 83
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "book",
+    "docs",
+    "pay"
+   ],
+   "good": [
+    "avail",
+    "teams"
+   ],
+   "peers": [
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 20",
+  "services": [
+   "courses",
+   "arts",
+   "waste"
+  ],
+  "answers": {
+   "avail": 1,
+   "book": 1,
+   "docs": 3,
+   "pay": 0,
+   "approve": 0,
+   "courses": 2,
+   "arts": 1,
+   "waste": 3,
+   "teams": 2,
+   "finance": 3
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "courses",
+    "arts",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 47,
+   "categories": {
+    "res": 53,
+    "pap": 50,
+    "sys": 33
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "docs",
+    "waste",
+    "finance"
+   ],
+   "good": [
+    "pay",
+    "approve"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 21",
+  "services": [
+   "rooms",
+   "parks",
+   "events",
+   "courses",
+   "arts"
+  ],
+  "answers": {
+   "avail": 1,
+   "book": 0,
+   "docs": 0,
+   "pay": 0,
+   "approve": 0,
+   "rooms": 1,
+   "parks": 0,
+   "events": 1,
+   "courses": 1,
+   "arts": 1,
+   "teams": 0,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "rooms",
+    "parks",
+    "events",
+    "courses",
+    "arts",
+    "teams",
+    "finance"
+   ],
+   "score": 83,
+   "categories": {
+    "res": 83,
+    "pap": 89,
+    "sys": 78
+   },
+   "band": "Well on the way",
+   "quickWins": [
+    "avail",
+    "rooms",
+    "events"
+   ],
+   "good": [
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "parks",
+    "teams"
+   ],
+   "peers": [
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 22",
+  "services": [
+   "halls",
+   "sport",
+   "courses"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 1,
+   "docs": 1,
+   "pay": 1,
+   "approve": 0,
+   "halls": 0,
+   "sport": 0,
+   "courses": 1,
+   "teams": 1,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "sport",
+    "courses",
+    "teams",
+    "finance"
+   ],
+   "score": 83,
+   "categories": {
+    "res": 75,
+    "pap": 92,
+    "sys": 83
+   },
+   "band": "Well on the way",
+   "quickWins": [
+    "book",
+    "docs",
+    "pay"
+   ],
+   "good": [
+    "avail",
+    "approve",
+    "halls",
+    "sport",
+    "finance"
+   ],
+   "peers": []
+  }
+ },
+ {
+  "name": "mixed 23",
+  "services": [
+   "halls",
+   "rooms",
+   "sport",
+   "events",
+   "arts",
+   "waste"
+  ],
+  "answers": {
+   "avail": 3,
+   "book": 0,
+   "docs": 0,
+   "pay": 0,
+   "approve": 0,
+   "halls": 1,
+   "rooms": 2,
+   "sport": 3,
+   "events": 1,
+   "arts": 1,
+   "waste": 2,
+   "teams": 0,
+   "finance": 0
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "halls",
+    "rooms",
+    "sport",
+    "events",
+    "arts",
+    "waste",
+    "teams",
+    "finance"
+   ],
+   "score": 67,
+   "categories": {
+    "res": 53,
+    "pap": 67,
+    "sys": 89
+   },
+   "band": "Halfway there",
+   "quickWins": [
+    "avail",
+    "sport",
+    "rooms"
+   ],
+   "good": [
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "teams",
+    "finance"
+   ],
+   "peers": [
+    "4 in 47",
+    "74%"
+   ]
+  }
+ },
+ {
+  "name": "mixed 24",
+  "services": [
+   "sport",
+   "events",
+   "courses",
+   "arts"
+  ],
+  "answers": {
+   "avail": 0,
+   "book": 1,
+   "docs": 0,
+   "pay": 0,
+   "approve": 0,
+   "sport": 1,
+   "events": 0,
+   "courses": 0,
+   "arts": 0,
+   "teams": 0,
+   "finance": 1
+  },
+  "expected": {
+   "questions": [
+    "avail",
+    "book",
+    "docs",
+    "pay",
+    "approve",
+    "sport",
+    "events",
+    "courses",
+    "arts",
+    "teams",
+    "finance"
+   ],
+   "score": 91,
+   "categories": {
+    "res": 92,
+    "pap": 92,
+    "sys": 89
+   },
+   "band": "Leading the way",
+   "quickWins": [
+    "book",
+    "sport",
+    "finance"
+   ],
+   "good": [
+    "avail",
+    "docs",
+    "pay",
+    "approve",
+    "events",
+    "courses",
+    "arts",
+    "teams"
+   ],
+   "peers": [
+    "4 in 47"
+   ]
+  }
+ }
+]

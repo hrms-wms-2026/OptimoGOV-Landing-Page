@@ -1,0 +1,60 @@
+<button
+  #button
+  type="button"
+  class="toggle"
+  aria-controls="mobile-menu"
+  [attr.aria-label]="isOpen() ? 'Close menu' : 'Open menu'"
+  [attr.aria-expanded]="isOpen()"
+  (click)="isOpen.set(!isOpen())"
+>
+  <svg appIcon="menu"></svg>
+</button>
+
+<nav id="mobile-menu" aria-label="Main" [class.open]="isOpen()">
+  @for (menu of menus; track menu.id) {
+    <a class="heading" [routerLink]="menu.path" (click)="isOpen.set(false)">{{ menu.label }}</a>
+    @if (menu.id === 'solutions') {
+      <div class="solutions">
+        @for (link of menu.links; track link.label) {
+          <a
+            class="link"
+            [routerLink]="link.path"
+            [fragment]="link.fragment"
+            (click)="isOpen.set(false)"
+          >
+            <span class="dot"><svg [appIcon]="link.icon"></svg></span>
+            <span
+              ><b>{{ link.label }}</b
+              ><small>{{ link.description }}</small></span
+            >
+          </a>
+        }
+      </div>
+    } @else {
+      <div class="group">
+        @if (menu.id === 'resources') {
+          <a [routerLink]="healthCheck.path" (click)="isOpen.set(false)">{{ healthCheck.label }}</a>
+        }
+        @for (link of menu.links; track link.label) {
+          @if (!link.desktopOnly) {
+            <a [routerLink]="link.path" [fragment]="link.fragment" (click)="isOpen.set(false)">{{
+              link.mobileLabel ?? link.label
+            }}</a>
+          }
+        }
+      </div>
+    }
+  }
+  <div class="actions">
+    <a class="btn btn-primary" routerLink="/contact.html" (click)="isOpen.set(false)"
+      >Book a demo</a
+    >
+    <a
+      class="btn btn-outline"
+      routerLink="/contact.html"
+      fragment="enquire"
+      (click)="isOpen.set(false)"
+      >Enquire</a
+    >
+  </div>
+</nav>
