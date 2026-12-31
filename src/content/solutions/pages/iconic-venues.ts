@@ -6,7 +6,7 @@ export const content: PageContent = {
     breadcrumbs: [{ label: 'Solutions', href: '/solutions.html' }],
     opening: 'Your flagship places, fully run.',
     title: 'Iconic Venues',
-    lead: 'Choose from four specialist solutions for landmark venues, supported by the same enterprise platform. Hire spaces, sell packages, run ticketing and deliver activities from one system, so your flagship places get the care they deserve.',
+    lead: 'Choose from five specialist solutions for landmark venues, supported by the same enterprise platform. Hire spaces, sell packages, run ticketing and deliver activities from one system, so your flagship places get the care they deserve.',
     actions: [
       { label: 'Book a demo', href: '/contact.html?solution=iconic' },
       { label: 'Enquire', href: '/contact.html#enquire' },
@@ -107,7 +107,7 @@ export const content: PageContent = {
         {
           question: 'What is Iconic Venues in OptimoGov?',
           answer:
-            'Iconic Venues is one of nine OptimoGov solutions. Choose from four specialist solutions for landmark venues, supported by the same enterprise platform.',
+            'Iconic Venues is one of nine OptimoGov solutions. Choose from five specialist solutions for landmark venues, supported by the same enterprise platform.',
         },
         {
           question: 'What does Iconic Venues include?',
