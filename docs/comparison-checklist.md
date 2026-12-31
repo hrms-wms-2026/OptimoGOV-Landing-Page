@@ -1,21 +1,23 @@
 # Comparison checklist
 
-The approved design is the handover website (59 HTML files), the same content as
-`OptimoGov Ultimate website.html`. The text of all 59 pages was compared between the two and matches.
+The approved design is the handover website (61 HTML files) as updated on 30 December 2026,
+when two pages were added: Leisure centre & membership and Membership management.
 
 ## Reference screenshots
 
-| Checkpoint            | File                                                                                   | Compared in    |
-| --------------------- | -------------------------------------------------------------------------------------- | -------------- |
-| Landing page, desktop | [landing-page-desktop.jpg](reference/screenshots/landing-page-desktop.jpg)             | P2.07 to P2.11 |
-| Landing page, phone   | [landing-page-phone.jpg](reference/screenshots/landing-page-phone.jpg)                 | P2.07 to P2.11 |
-| Service panel         | [landing-page-service-panel.jpg](reference/screenshots/landing-page-service-panel.jpg) | Phase 2        |
-| Platform              | [platform.jpg](reference/screenshots/platform.jpg)                                     | P3.01          |
-| Solutions             | [solutions.jpg](reference/screenshots/solutions.jpg)                                   | P3.02          |
-| Book a demo           | [form-book-a-demo.jpg](reference/screenshots/form-book-a-demo.jpg)                     | Phase 4        |
-| Enquire               | [form-enquire.jpg](reference/screenshots/form-enquire.jpg)                             | Phase 4        |
-| Thank you             | [form-thank-you.jpg](reference/screenshots/form-thank-you.jpg)                         | Phase 4        |
-| Health Check          | [health-check.jpg](reference/screenshots/health-check.jpg)                             | Phase 4        |
+| Checkpoint            | File                                                                                   | Compared in           |
+| --------------------- | -------------------------------------------------------------------------------------- | --------------------- |
+| Landing page, desktop | [landing-page-desktop.jpg](reference/screenshots/landing-page-desktop.jpg)             | P2.07 to P2.11        |
+| Landing page, phone   | [landing-page-phone.jpg](reference/screenshots/landing-page-phone.jpg)                 | P2.07 to P2.11        |
+| Service panel         | [landing-page-service-panel.jpg](reference/screenshots/landing-page-service-panel.jpg) | Phase 2               |
+| Platform              | [platform.jpg](reference/screenshots/platform.jpg)                                     | P3.01                 |
+| Solutions             | [solutions.jpg](reference/screenshots/solutions.jpg)                                   | P3.02                 |
+| Leisure centre        | [leisure-centre-membership.jpg](reference/screenshots/leisure-centre-membership.jpg)   | Update of 30 December |
+| Membership            | [membership-management.jpg](reference/screenshots/membership-management.jpg)           | Update of 30 December |
+| Book a demo           | [form-book-a-demo.jpg](reference/screenshots/form-book-a-demo.jpg)                     | Phase 4               |
+| Enquire               | [form-enquire.jpg](reference/screenshots/form-enquire.jpg)                             | Phase 4               |
+| Thank you             | [form-thank-you.jpg](reference/screenshots/form-thank-you.jpg)                         | Phase 4               |
+| Health Check          | [health-check.jpg](reference/screenshots/health-check.jpg)                             | Phase 4               |
 
 ## For every page
 
@@ -74,3 +76,5 @@ Look here before building anything new. Each of these exists once, in `src/app/s
 
 [asset-manifest.json](source/asset-manifest.json) records all 148 supplied files: original path, path
 here, size, checksum and the pages that use it. No page refers to a missing file.
+The overview video, the brochure and its cover picture were replaced on 31 December 2026 with newer files
+than those in the handover, so running `scripts/extract-handover.ts` on that handover would bring the old ones back.

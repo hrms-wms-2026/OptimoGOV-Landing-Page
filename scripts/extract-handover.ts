@@ -3,7 +3,7 @@
  *
  *   node scripts/extract-handover.ts <path to "OptimoGov website handover">
  *
- * Writes docs/source/source-manifest.json (59 pages) and docs/source/asset-manifest.json,
+ * Writes docs/source/source-manifest.json and docs/source/asset-manifest.json,
  * and copies the supplied assets into public/ under the project's folder names.
  * Only needed when the supplied handover changes.
  */

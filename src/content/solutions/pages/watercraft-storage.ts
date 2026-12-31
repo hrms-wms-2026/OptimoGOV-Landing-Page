@@ -15,7 +15,7 @@ export const content: PageContent = {
       { label: 'Enquire', href: '/contact.html#enquire' },
     ],
     image: {
-      src: '/assets/images/photos/venue-space-management-4.webp',
+      src: '/assets/images/photos/venue-space-management-3.webp',
       alt: 'Watercraft & storage',
     },
   },

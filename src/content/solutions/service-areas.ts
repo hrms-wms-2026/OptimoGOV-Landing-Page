@@ -93,7 +93,7 @@ export const SERVICE_AREAS: readonly ServiceArea[] = [
       },
       {
         name: 'Leisure centre & membership – Learn to Swim',
-        path: '/venue-space-management.html',
+        path: '/leisure-centre-membership.html',
       },
     ],
   },
@@ -214,7 +214,7 @@ export const SERVICE_AREAS: readonly ServiceArea[] = [
       },
       {
         name: 'Membership management',
-        path: '/iconic-venues.html',
+        path: '/membership-management.html',
       },
       {
         name: 'Ticketing',

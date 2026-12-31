@@ -105,6 +105,8 @@ export interface SolutionSummary {
   readonly text: string;
   readonly image: string;
   readonly points?: readonly string[];
+  /** Belongs to another service area. Listed last, without a number. */
+  readonly related?: true;
   /** Wording of the button. */
   readonly action: string;
 }

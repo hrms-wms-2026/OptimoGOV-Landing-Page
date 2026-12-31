@@ -86,7 +86,7 @@ export const PAGES = [
     indexable: true,
     title: 'Solutions | OptimoGov',
     description:
-      '26 specialist solutions in 9 areas, on one platform: venues, events, ticketing, permits, schools, iconic venues, waste, cemeteries and staff appointments.',
+      '28 specialist solutions in 9 areas, on one platform: venues, events, ticketing, permits, schools, iconic venues, waste, cemeteries and staff appointments.',
   },
   {
     id: 'venue-space-management',
@@ -115,6 +115,20 @@ export const PAGES = [
     title: 'Community venues | Venue & Space Management | OptimoGov',
     description:
       'Community venues on OptimoGov: Hire halls and rooms with the relevant policy, pricing and services built into the journey.',
+  },
+  {
+    id: 'leisure-centre-membership',
+    source: 'leisure-centre-membership.html',
+    path: '/leisure-centre-membership.html',
+    feature: 'solutions',
+    group: 'venue-space-management',
+    template: 'content-page',
+    task: 'P3.03',
+    status: 'migrated',
+    indexable: true,
+    title: 'Leisure centre & membership – Learn to Swim | Venue & Space Management | OptimoGov',
+    description:
+      'Leisure centre & membership – Learn to Swim on OptimoGov: Memberships and classes for your leisure centre, from Learn to Swim to acrobatics and other programs.',
   },
   {
     id: 'casual-sports',
@@ -437,6 +451,20 @@ export const PAGES = [
     title: 'Hospitality management | Iconic Venues | OptimoGov',
     description:
       'Hospitality management on OptimoGov: Connect the entire hospitality supply chain, including B2B and B2C. Create premium packages and connect inventory,...',
+  },
+  {
+    id: 'membership-management',
+    source: 'membership-management.html',
+    path: '/membership-management.html',
+    feature: 'solutions',
+    group: 'iconic-venues',
+    template: 'content-page',
+    task: 'P3.05',
+    status: 'migrated',
+    indexable: true,
+    title: 'Membership management | Iconic Venues | OptimoGov',
+    description:
+      'Membership management on OptimoGov: Memberships for your landmark venue, with members, their benefits, payments and renewals kept together.',
   },
   {
     id: 'iconic-ticketing',
