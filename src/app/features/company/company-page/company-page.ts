@@ -44,7 +44,7 @@ export class CompanyPage {
     {
       year: 'Today',
       title: '60+ local governments',
-      text: '9 business areas, 26 specialist solutions, four independent certifications and every implementation live.',
+      text: '9 business areas, 28 specialist solutions, four independent certifications and every implementation live.',
     },
     {
       year: 'Next',

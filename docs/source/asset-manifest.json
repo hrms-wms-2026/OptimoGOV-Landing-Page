@@ -60,29 +60,29 @@
     {
       "source": "assets/fonts/poppins-bold.woff2",
       "target": "assets/fonts/poppins-bold.woff2",
-      "bytes": 51016,
-      "sha256": "29492cd8336dbf87dc426d09f0174b844a0a1dd3042c2ebde96b57d167c695b7",
+      "bytes": 51028,
+      "sha256": "e027a9c57f0e1f70db95b023c682e24a6398b5f8338ae36cd7ae9982f6268de6",
       "usedBy": []
     },
     {
       "source": "assets/fonts/poppins-medium.woff2",
       "target": "assets/fonts/poppins-medium.woff2",
       "bytes": 50828,
-      "sha256": "b6a322f254546c61bad616828b0ee816afc826ff7fa75c73d4e18a8246b3ee0e",
+      "sha256": "e05c0d240e45e697be2cc934a844a1d83f0d73763eb9fbb39bf7635d194ebb79",
       "usedBy": []
     },
     {
       "source": "assets/fonts/poppins-regular.woff2",
       "target": "assets/fonts/poppins-regular.woff2",
-      "bytes": 51524,
-      "sha256": "c379ab96036d30057cd10619aac7cd8c93e5f1ee56388b7d11d48ba5a7d17190",
+      "bytes": 51612,
+      "sha256": "bc7e325282eaac4d2cfafa3daac27b980c057c7318be655b38fc5b0cabe60d4b",
       "usedBy": []
     },
     {
       "source": "assets/fonts/poppins-semibold.woff2",
       "target": "assets/fonts/poppins-semibold.woff2",
-      "bytes": 51488,
-      "sha256": "73b54284a44cd26b58f2cac820ecf4a26f39dbfd51f9a35e0a02f11eb9162291",
+      "bytes": 51464,
+      "sha256": "74cabf6ac9ac798e423d8f7ff744c5fb21fa76850e46679800f49438edbc5896",
       "usedBy": []
     },
     {
@@ -377,7 +377,9 @@
         "integrations.html",
         "internal-bookings.html",
         "investor-enquiries.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
+        "membership-management.html",
         "parks-open-spaces.html",
         "partners-ambassadors.html",
         "planning-approvals-permits.html",
@@ -603,6 +605,16 @@
       ]
     },
     {
+      "source": "assets/img/photos/an-indoor-leisure-centre-pool.webp",
+      "target": "assets/images/photos/an-indoor-leisure-centre-pool.webp",
+      "bytes": 189516,
+      "sha256": "368cfa4d4b40276911641d11f179f8e8b71b3b228a5442aa639321ee4f15328c",
+      "usedBy": [
+        "leisure-centre-membership.html",
+        "venue-space-management.html"
+      ]
+    },
+    {
       "source": "assets/img/photos/an-indoor-sports-hall-with-a-basketball-hoop.webp",
       "target": "assets/images/photos/an-indoor-sports-hall-with-a-basketball-hoop.webp",
       "bytes": 67186,
@@ -793,7 +805,8 @@
       "bytes": 364742,
       "sha256": "8491dadda05e88975a8a89d42e6e7198f4f72500bad814848751b3db2f1f4e48",
       "usedBy": [
-        "iconic-venues.html"
+        "iconic-venues.html",
+        "membership-management.html"
       ]
     },
     {
@@ -1183,15 +1196,6 @@
     {
       "source": "assets/img/photos/venue-space-management-3.webp",
       "target": "assets/images/photos/venue-space-management-3.webp",
-      "bytes": 189516,
-      "sha256": "368cfa4d4b40276911641d11f179f8e8b71b3b228a5442aa639321ee4f15328c",
-      "usedBy": [
-        "venue-space-management.html"
-      ]
-    },
-    {
-      "source": "assets/img/photos/venue-space-management-4.webp",
-      "target": "assets/images/photos/venue-space-management-4.webp",
       "bytes": 77970,
       "sha256": "2efd439834823cbc060d98de60eb17c07e8eee847c62c75bd816525db32a3f0b",
       "usedBy": [
@@ -1200,8 +1204,8 @@
       ]
     },
     {
-      "source": "assets/img/photos/venue-space-management-5.webp",
-      "target": "assets/images/photos/venue-space-management-5.webp",
+      "source": "assets/img/photos/venue-space-management-4.webp",
+      "target": "assets/images/photos/venue-space-management-4.webp",
       "bytes": 33024,
       "sha256": "b6571ef32206a21c5f715804f28699e75cb57791ea296ad72a631b7a3e148e57",
       "usedBy": [

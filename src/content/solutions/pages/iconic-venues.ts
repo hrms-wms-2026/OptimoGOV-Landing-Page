@@ -54,10 +54,17 @@ export const content: PageContent = {
         {
           id: 'p-membership',
           name: 'Membership management',
-          href: '/contact.html#enquire',
-          text: 'Memberships for your venue.',
+          href: '/membership-management.html',
+          text: 'Memberships for your landmark venue, with members, their benefits, payments and renewals kept together.',
           image: '/assets/images/photos/iconic-venues-2.webp',
-          action: 'Ask about memberships',
+          points: [
+            'Membership types and benefits',
+            'Joining and member details',
+            'Tickets, events and offers',
+            'Payments, renewals and changes',
+            'A clear view of your members',
+          ],
+          action: 'Explore more Membership management',
         },
         {
           id: 'p-iconic-ticketing',

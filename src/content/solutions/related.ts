@@ -10,7 +10,7 @@ const SOLUTIONS: Partial<Record<ServiceAreaId, readonly Link[]>> = {
   iconic: [
     { label: 'Venue & space management', href: '/iconic-venue-hire.html' },
     { label: 'Hospitality management', href: '/hospitality-management.html' },
-    { label: 'Membership management', href: '/contact.html#enquire' },
+    { label: 'Membership management', href: '/membership-management.html' },
     { label: 'Ticketing', href: '/iconic-ticketing.html' },
     { label: 'Activities & experiences', href: '/activities-experiences.html' },
   ],
@@ -27,7 +27,10 @@ const SOLUTIONS: Partial<Record<ServiceAreaId, readonly Link[]>> = {
   ],
   venues: [
     { label: 'Community venues', href: '/community-venues.html' },
-    { label: 'Leisure centre & membership – Learn to Swim', href: '/contact.html#enquire' },
+    {
+      label: 'Leisure centre & membership – Learn to Swim',
+      href: '/leisure-centre-membership.html',
+    },
     { label: 'Casual sports & recreation', href: '/casual-sports.html' },
     { label: 'Seasonal sports allocations', href: '/seasonal-sports.html' },
     { label: 'Internal bookings', href: '/internal-bookings.html' },

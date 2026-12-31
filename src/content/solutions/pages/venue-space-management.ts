@@ -19,7 +19,7 @@ export const content: PageContent = {
   sections: [
     {
       kind: 'solutions',
-      title: 'Thirteen solutions. One platform.',
+      title: 'Twelve solutions. One platform.',
       intro: 'Each one has its own customer and officer journey. Use one, or connect several.',
       demo: '/contact.html?solution=venues',
       items: [
@@ -41,10 +41,17 @@ export const content: PageContent = {
         {
           id: 'p-leisure',
           name: 'Leisure centre & membership – Learn to Swim',
-          href: '/contact.html#enquire',
-          text: 'Leisure centre memberships, including Learn to Swim.',
-          image: '/assets/images/photos/venue-space-management-3.webp',
-          action: 'Ask about Learn to Swim',
+          href: '/leisure-centre-membership.html',
+          text: 'Memberships and classes for your leisure centre, from Learn to Swim to acrobatics and other programs.',
+          image: '/assets/images/photos/an-indoor-leisure-centre-pool.webp',
+          points: [
+            'Memberships for your centre',
+            'Learn to Swim classes',
+            'Acrobatics and other programs',
+            'Pools, courts and rooms',
+            'Fees, renewals and changes',
+          ],
+          action: 'Explore more Leisure centre & membership',
         },
         {
           id: 'p-casual-sports',
@@ -153,7 +160,7 @@ export const content: PageContent = {
           name: 'Watercraft & storage',
           href: '/watercraft-storage.html',
           text: 'Craft and location requirements, available storage or docking, permits, charges and renewal communications.',
-          image: '/assets/images/photos/venue-space-management-4.webp',
+          image: '/assets/images/photos/venue-space-management-3.webp',
           points: [
             'Craft and location requirements',
             'Applications and allocation',
@@ -178,14 +185,6 @@ export const content: PageContent = {
           action: 'Explore more Camping',
         },
         {
-          id: 'p-permits',
-          name: 'Permits (site and venue permits)',
-          href: '/planning-approvals-permits.html',
-          text: 'Permit-specific questions, evidence, officer review and decisions, with conditions, issued documents, charges and ongoing validity.',
-          image: '/assets/images/photos/venue-space-management-5.webp',
-          action: 'Explore more Planning, Approvals & Permits',
-        },
-        {
           id: 'p-theatre-venue-hire',
           name: 'Performing arts & theatre – venue hire',
           href: '/theatre-venue-hire.html',
@@ -201,6 +200,15 @@ export const content: PageContent = {
           ],
           action: 'Explore more Performing arts & theatre – venue hire',
         },
+        {
+          id: 'p-permits',
+          name: 'Permits (site and venue permits)',
+          href: '/planning-approvals-permits.html',
+          text: 'Permit-specific questions, evidence, officer review and decisions, with conditions, issued documents, charges and ongoing validity.',
+          image: '/assets/images/photos/venue-space-management-4.webp',
+          related: true,
+          action: 'Explore more Planning, Approvals & Permits',
+        },
       ],
     },
     { kind: 'platform' },
@@ -215,7 +223,7 @@ export const content: PageContent = {
         {
           question: 'What does Venue & Space Management include?',
           answer:
-            'Thirteen parts: community venues; leisure centre & membership – Learn to Swim; casual sports & recreation; seasonal sports allocations; internal bookings; library rooms; parks & open spaces; banners & advertisements; railway storage; watercraft & storage; camping; permits (site and venue permits); performing arts & theatre – venue hire.',
+            'Twelve solutions: community venues; leisure centre & membership – Learn to Swim; casual sports & recreation; seasonal sports allocations; internal bookings; library rooms; parks & open spaces; banners & advertisements; railway storage; watercraft & storage; camping; performing arts & theatre – venue hire. Site and venue permits are part of Planning, Approvals & Permits.',
         },
         {
           question: 'Can each part be used on its own?',

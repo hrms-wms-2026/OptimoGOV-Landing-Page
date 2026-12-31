@@ -1,5 +1,5 @@
 {
-  "count": 59,
+  "count": 61,
   "pages": [
     {
       "file": "404.html",
@@ -96,6 +96,7 @@
         "iconic-venue-hire.html",
         "iconic-venues.html",
         "mailto:enquiry@optimogov.com",
+        "membership-management.html",
         "platform.html#capabilities",
         "solutions.html",
         "tel:+61390154566"
@@ -139,6 +140,7 @@
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
@@ -233,6 +235,7 @@
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
@@ -285,6 +288,7 @@
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
@@ -384,6 +388,7 @@
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
@@ -789,6 +794,7 @@
         "iconic-venue-hire.html",
         "iconic-venues.html",
         "mailto:enquiry@optimogov.com",
+        "membership-management.html",
         "platform.html#capabilities",
         "solutions.html",
         "tel:+61390154566"
@@ -876,6 +882,7 @@
         "iconic-venue-hire.html",
         "iconic-venues.html",
         "mailto:enquiry@optimogov.com",
+        "membership-management.html",
         "platform.html#capabilities",
         "solutions.html",
         "tel:+61390154566"
@@ -920,6 +927,7 @@
         "iconic-ticketing.html",
         "iconic-venues.html",
         "mailto:enquiry@optimogov.com",
+        "membership-management.html",
         "platform.html#capabilities",
         "solutions.html",
         "tel:+61390154566"
@@ -965,6 +973,7 @@
         "iconic-ticketing.html",
         "iconic-venue-hire.html",
         "mailto:enquiry@optimogov.com",
+        "membership-management.html",
         "planning-approvals-permits.html",
         "platform.html#capabilities",
         "schools-education.html",
@@ -1196,6 +1205,7 @@
         "contact.html#enquire",
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
@@ -1255,6 +1265,59 @@
       ]
     },
     {
+      "file": "leisure-centre-membership.html",
+      "title": "Leisure centre & membership – Learn to Swim | Venue & Space Management | OptimoGov",
+      "description": "Leisure centre & membership – Learn to Swim on OptimoGov: Memberships and classes for your leisure centre, from Learn to Swim to acrobatics and other programs.",
+      "canonical": "https://optimogov.com/leisure-centre-membership.html",
+      "noindex": false,
+      "h1": "Hire the place. Leisure centre & membership – Learn to Swim",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "banners-advertisements.html",
+        "camping.html",
+        "casual-sports.html",
+        "community-venues.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=venues",
+        "contact.html?topic=pricing#enquire",
+        "internal-bookings.html",
+        "library-rooms.html",
+        "mailto:enquiry@optimogov.com",
+        "parks-open-spaces.html",
+        "planning-approvals-permits.html",
+        "platform.html#capabilities",
+        "railway-storage.html",
+        "seasonal-sports.html",
+        "solutions.html",
+        "tel:+61390154566",
+        "theatre-venue-hire.html",
+        "venue-space-management.html",
+        "watercraft-storage.html"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/an-indoor-leisure-centre-pool.webp"
+      ]
+    },
+    {
       "file": "library-rooms.html",
       "title": "Library rooms | Venue & Space Management | OptimoGov",
       "description": "Library rooms on OptimoGov: Specialist room booking that respects each library branch and its operating rules.",
@@ -1289,6 +1352,7 @@
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
         "planning-approvals-permits.html",
@@ -1304,6 +1368,51 @@
       "assets": [
         "assets/img/logo/optimogov-logo.png",
         "assets/img/photos/library-rooms.webp"
+      ]
+    },
+    {
+      "file": "membership-management.html",
+      "title": "Membership management | Iconic Venues | OptimoGov",
+      "description": "Membership management on OptimoGov: Memberships for your landmark venue, with members, their benefits, payments and renewals kept together.",
+      "canonical": "https://optimogov.com/membership-management.html",
+      "noindex": false,
+      "h1": "Your flagship places, fully run. Membership management",
+      "sections": [
+        "sdh",
+        "sec pqs",
+        "sec pjs",
+        "sec sdpl",
+        "sec",
+        "sec sdot",
+        "cta"
+      ],
+      "faqSchema": true,
+      "interactions": [
+        "region selector",
+        "mega menus",
+        "cookie consent",
+        "video modal",
+        "FAQ accordion",
+        "scroll reveal"
+      ],
+      "mainLinks": [
+        "activities-experiences.html",
+        "contact.html",
+        "contact.html#enquire",
+        "contact.html?solution=iconic",
+        "contact.html?topic=pricing#enquire",
+        "hospitality-management.html",
+        "iconic-ticketing.html",
+        "iconic-venue-hire.html",
+        "iconic-venues.html",
+        "mailto:enquiry@optimogov.com",
+        "platform.html#capabilities",
+        "solutions.html",
+        "tel:+61390154566"
+      ],
+      "assets": [
+        "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/iconic-venues-2.webp"
       ]
     },
     {
@@ -1341,6 +1450,7 @@
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "planning-approvals-permits.html",
@@ -1572,6 +1682,7 @@
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
@@ -1814,6 +1925,7 @@
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
@@ -1880,7 +1992,7 @@
     {
       "file": "solutions.html",
       "title": "Solutions | OptimoGov",
-      "description": "26 specialist solutions in 9 areas, on one platform: venues, events, ticketing, permits, schools, iconic venues, waste, cemeteries and staff appointments.",
+      "description": "28 specialist solutions in 9 areas, on one platform: venues, events, ticketing, permits, schools, iconic venues, waste, cemeteries and staff appointments.",
       "canonical": "https://optimogov.com/solutions.html",
       "noindex": false,
       "h1": "Specialist knowledge. Built into every solution.",
@@ -1934,8 +2046,10 @@
         "iconic-venue-hire.html",
         "iconic-venues.html",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
+        "membership-management.html",
         "parks-open-spaces.html",
         "planning-approvals-permits.html",
         "railway-storage.html",
@@ -2483,6 +2597,7 @@
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
@@ -2630,6 +2745,7 @@
         "event-management.html",
         "iconic-venues.html",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
@@ -2648,6 +2764,7 @@
       ],
       "assets": [
         "assets/img/logo/optimogov-logo.png",
+        "assets/img/photos/an-indoor-leisure-centre-pool.webp",
         "assets/img/photos/banners-advertisements.jpg",
         "assets/img/photos/camping.jpg",
         "assets/img/photos/casual-sports-recreation.webp",
@@ -2660,8 +2777,7 @@
         "assets/img/photos/seasonal-sports-allocations.webp",
         "assets/img/photos/venue-space-management-2.webp",
         "assets/img/photos/venue-space-management-3.webp",
-        "assets/img/photos/venue-space-management-4.webp",
-        "assets/img/photos/venue-space-management-5.webp"
+        "assets/img/photos/venue-space-management-4.webp"
       ]
     },
     {
@@ -2750,6 +2866,7 @@
         "contact.html?solution=venues",
         "contact.html?topic=pricing#enquire",
         "internal-bookings.html",
+        "leisure-centre-membership.html",
         "library-rooms.html",
         "mailto:enquiry@optimogov.com",
         "parks-open-spaces.html",
@@ -2764,7 +2881,7 @@
       ],
       "assets": [
         "assets/img/logo/optimogov-logo.png",
-        "assets/img/photos/venue-space-management-4.webp"
+        "assets/img/photos/venue-space-management-3.webp"
       ]
     },
     {

@@ -2,7 +2,7 @@
   <article [id]="item.id" appRevealOnScroll>
     <div class="photo"><img [src]="item.image" alt="" loading="lazy" /></div>
     <div>
-      <span class="number">{{ index + 1 | number: '2.0' }}</span>
+      <span class="number">{{ item.related ? 'Related' : (index + 1 | number: '2.0') }}</span>
       <h3>
         <a [routerLink]="item.href | url">{{ item.name }}</a>
       </h3>

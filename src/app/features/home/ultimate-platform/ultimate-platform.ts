@@ -42,7 +42,7 @@ const SERVICES: readonly { icon: ServiceAreaId; name: string; place: number; dri
 export class UltimatePlatform {
   protected readonly services = SERVICES;
   protected readonly comparison = [
-    { before: 'One system for each service', after: '26 ready-made solutions, one platform' },
+    { before: 'One system for each service', after: '28 ready-made solutions, one platform' },
     { before: 'Customer records in every system', after: 'One customer record and one way to pay' },
     { before: 'Generic software, adapted for councils', after: 'Purpose-built for government' },
     { before: 'Go-live dates that move', after: '100% go-live record' },
