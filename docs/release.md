@@ -13,6 +13,9 @@ It holds the pages, the server, `.env.example`, the operations guide and `releas
 was made from, which the logs repeat. It needs Node 24 and nothing else. Use the same package for the test
 environment and for the public site. Only the settings differ.
 
+For the App Service on Azure there is a second package on the same page, `optimogov-website-azure`, with the
+same pages and server. How to put it online is in [Azure](azure.md).
+
 ## Put a version online
 
 1. Download the package from the run on GitHub and unpack it into a new folder. Keep the folder of the
