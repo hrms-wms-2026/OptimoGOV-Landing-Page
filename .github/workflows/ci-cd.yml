@@ -48,6 +48,24 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           curl --silent --retry 10 --retry-connrefused --retry-delay 1 http://localhost:3000/api/health
           npm run smoke
+      # The same site for a Windows App Service on Azure. It brings its own Node.
+      - name: Make the Azure package
+        run: |
+          mkdir -p azure-package/1-site azure-package/2-switch
+          cp -r package/dist hosting/azure/server.js hosting/azure/package.json azure-package/1-site
+          cp hosting/azure/web.config azure-package/2-switch
+          cp docs/azure.md azure-package
+          node_url="https://nodejs.org/dist/v$(cat .nvmrc)"
+          curl -sSf --retry 3 --output azure-package/1-site/node.exe "$node_url/win-x64/node.exe"
+          curl -sSf --retry 3 "$node_url/SHASUMS256.txt" | grep ' win-x64/node.exe$' \
+            | sed 's#win-x64/#azure-package/1-site/#' | sha256sum --check
+      - name: Start the Azure package the way Azure does and check it
+        run: |
+          PORT=%HTTP_PLATFORM_PORT% HTTP_PLATFORM_PORT=3001 WEBSITE_HOSTNAME=site.example \
+            node azure-package/1-site/server.js &
+          curl -s --retry 10 --retry-connrefused --retry-delay 1 http://localhost:3001/api/health
+          npm run smoke -- http://localhost:3001
+          curl -sSf --output /dev/null --header 'Host: site.example' http://localhost:3001/
       # Kept for main, and for any branch when the workflow is started by hand.
       - uses: actions/upload-artifact@v4
         if: github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch'
@@ -55,6 +73,13 @@ jobs:
           name: optimogov-website
           path: package/
           include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch'
+        with:
+          name: optimogov-website-azure
+          path: azure-package/
           if-no-files-found: error
           retention-days: 30
       - uses: actions/upload-artifact@v4
