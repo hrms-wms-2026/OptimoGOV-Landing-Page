@@ -76,3 +76,5 @@ Look here before building anything new. Each of these exists once, in `src/app/s
 
 [asset-manifest.json](source/asset-manifest.json) records all 148 supplied files: original path, path
 here, size, checksum and the pages that use it. No page refers to a missing file.
+The overview video, the brochure and its cover picture were replaced on 31 December 2026 with newer files
+than those in the handover, so running `scripts/extract-handover.ts` on that handover would bring the old ones back.

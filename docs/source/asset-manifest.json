@@ -724,8 +724,8 @@
     {
       "source": "assets/img/photos/cover-of-the-optimogov-platform-overview.webp",
       "target": "assets/images/photos/cover-of-the-optimogov-platform-overview.webp",
-      "bytes": 61636,
-      "sha256": "db1715e92de9e7910a3e365ae67a501f64beceedab6faa19ee23dbc7ab1b363f",
+      "bytes": 94160,
+      "sha256": "540ebd05323a6eb61a81155115355e723c037e46cb3d349367d9dd85dde014fe",
       "usedBy": [
         "resources.html"
       ]
@@ -1458,8 +1458,8 @@
     {
       "source": "media/optimogov-platform-explainer.mp4",
       "target": "media/optimogov-platform-explainer.mp4",
-      "bytes": 20830835,
-      "sha256": "14c137138d33717e3056bc5f59c7714630942bbce88c85545f7ed777fdd11492",
+      "bytes": 60399351,
+      "sha256": "d692a1e9d7143d024025381f745ddcbe94323d021a13c7680b4fd690aa4c2ab7",
       "usedBy": [
         "resources.html"
       ]
@@ -1467,8 +1467,8 @@
     {
       "source": "media/optimogov-platform-overview.pdf",
       "target": "media/optimogov-platform-overview.pdf",
-      "bytes": 1848292,
-      "sha256": "46f3828e2bbd1885735a23c382990bc0f70a0082cfdeb402c3b0fd46175531f0",
+      "bytes": 1864430,
+      "sha256": "3b999ce33b5d2f3c722049754a96ced6c2c9e526624f43cd2bb9ced98df3fcf3",
       "usedBy": [
         "resources.html"
       ]
